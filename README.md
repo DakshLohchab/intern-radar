@@ -18,26 +18,7 @@ The dashboard fetches the public **main** branch's `data/jobs.json` when hosted 
 
 1. Open the verified [@BotFather](https://t.me/BotFather) in Telegram. Send `/newbot`, choose a display name and a unique username ending in `bot`. Copy the token privately. Anyone with this token can control the bot.
 2. Open the new bot, press **Start**, and send it a message. Do this before looking up your ID.
-3. In a local terminal with Python 3, run the following. Paste your token only at the hidden prompt. The script asks the Telegram Bot API for recent updates and prints only the most recent private chat ID. Use a dedicated bot and verify that you were the last sender.
-
-```sh
-python - <<'PY'
-from getpass import getpass
-from json import load
-from urllib.request import urlopen
-
-token = getpass("Bot token (hidden) ").strip()
-try:
-    with urlopen(f"https://api.telegram.org/bot{token}/getUpdates", timeout=15) as r:
-        updates = load(r)["result"]
-    chats = [u.get("message", {}).get("chat", {}) for u in reversed(updates)]
-    print(next((c["id"] for c in chats if c.get("type") == "private"),
-               "No private message found. Send /start to your bot and try again."))
-except Exception:
-    print("Unable to read updates. Check your token and any existing webhook.")
-PY
-```
-
+3. **Already have your numeric private chat ID?** Skip to step 4. Otherwise download [telegram_chat_id.py](telegram_chat_id.py) using GitHub's **Download raw file** button. Open a private terminal in the download folder. Run `py telegram_chat_id.py` on Windows or `python3 telegram_chat_id.py` on macOS or Linux. No packages are required. Send the one-time code it displays to your own bot in Telegram, then paste the BotFather token at the hidden terminal prompt. The helper reads recent bot updates directly from Telegram and prints only the ID for the matching private message. Run it once. You do not need a Telegram API ID or API hash.
 4. Open **Settings → Secrets and variables → Actions → New repository secret**. Add `TELEGRAM_BOT_TOKEN` with the token and `TELEGRAM_CHAT_ID` with the numeric ID. Use secrets, never public variables, commits, chat messages or screenshots. Revoke a leaked token using BotFather.
 5. To verify, run the workflow with **Send a test Telegram alert before scanning** checked. Alternatively run `python notifier.py --test` with both environment variables set locally. A test does not change the saved alert IDs. A manual workflow also performs a normal scan.
 
