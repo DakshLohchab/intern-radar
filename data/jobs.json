@@ -14,7 +14,8 @@
       "eligibility": "Role Summary: We are looking for a Bachelor/Master degree student with Electronics and Communication Engineering, or related field.",
       "first_seen": "2026-12-14T11:52:00+00:00",
       "id": "a576a5acc2b7b1c2387f4103e38d9b2e24190e11095b34fea40df5735474c9e2",
-      "last_seen": "2026-12-14T11:57:56+00:00",
+      "last_seen": "2026-12-14T12:01:01+00:00",
+      "listed_locations": "Bangalore Noida",
       "location": "Noida",
       "match_score": 86,
       "needs_dates": true,
@@ -119,7 +120,7 @@
       "name": "GAIL",
       "program": "",
       "status": "HTTP 404",
-      "url": "https://www.gailonline.com/CRApplyingGail.html"
+      "url": "https://www.gailonline.com/CRCurrentOpenings.html"
     },
     {
       "category": "PSU",
@@ -356,111 +357,112 @@
       "url": "https://gevernova.wd5.myworkdayjobs.com/wday/cxs/gevernova/Vernova_ExternalSite/jobs"
     },
     {
-      "category": "DRDO",
+      "category": "IIT/NIT/NSUT",
       "city": "",
       "kind": "rss",
-      "name": "DRDO",
+      "name": "Academic",
       "program": "",
       "status": "ok",
+      "url": "https://news.google.com/rss/search?q=%28%22IIT+Delhi%22+OR+%22NIT+Delhi%22+OR+%22IIIT+Delhi%22+OR+NSUT%29+%22summer+internship%22+when%3A60d&hl=en-IN&gl=IN&ceid=IN%3Aen"
+    },
+    {
+      "category": "IIT/NIT/NSUT",
+      "city": "",
+      "kind": "rss",
+      "name": "Academic",
+      "program": "",
+      "status": "HTTP 429",
+      "url": "https://news.google.com/rss/search?q=%28%22IIT+Roorkee%22+OR+%22IIT+Madras%22+OR+%22IIT+Kanpur%22+OR+%22IIT+Kharagpur%22%29+%28internship+OR+%22summer+fellowship%22%29+when%3A60d&hl=en-IN&gl=IN&ceid=IN%3Aen"
+    },
+    {
+      "category": "MNC/Startup",
+      "kind": "rss",
+      "name": "AICTE",
+      "status": "Rate limited",
+      "url": "https://news.google.com/rss/search?q=AICTE+internship+%28Delhi+OR+Noida+OR+Gurugram%29+%28electrical+OR+embedded+OR+VLSI%29+when%3A60d&hl=en-IN&gl=IN&ceid=IN%3Aen"
+    },
+    {
+      "category": "DRDO",
+      "kind": "rss",
+      "name": "DRDO",
+      "status": "Rate limited",
       "url": "https://news.google.com/rss/search?q=%28DRDO+OR+SSPL+OR+SAG+OR+INMAS+OR+DIPAS+OR+ISSA+OR+CFEES+OR+DTRL+OR+LASTEC%29+internship+when%3A60d&hl=en-IN&gl=IN&ceid=IN%3Aen"
     },
     {
       "category": "PSU",
-      "city": "",
       "kind": "rss",
       "name": "PSU",
-      "program": "",
-      "status": "ok",
+      "status": "Rate limited",
       "url": "https://news.google.com/rss/search?q=%28NTPC+OR+POWERGRID+OR+BHEL+OR+IOCL+OR+ONGC+OR+GAIL%29+%28internship+OR+%22summer+training%22%29+when%3A60d&hl=en-IN&gl=IN&ceid=IN%3Aen"
     },
     {
       "category": "PSU",
-      "city": "",
       "kind": "rss",
       "name": "PSU",
-      "program": "",
-      "status": "ok",
+      "status": "Rate limited",
       "url": "https://news.google.com/rss/search?q=%28Grid-India+OR+DMRC+OR+EIL+OR+NPCIL+OR+PGCIL+OR+POSOCO%29+%28internship+OR+%22summer+training%22%29+when%3A60d&hl=en-IN&gl=IN&ceid=IN%3Aen"
     },
     {
       "category": "MNC/Startup",
-      "city": "",
       "kind": "rss",
       "name": "Industry",
-      "program": "",
-      "status": "ok",
+      "status": "Rate limited",
       "url": "https://news.google.com/rss/search?q=%28%22Texas+Instruments%22+OR+%22Qualcomm%22+OR+%22AMD%22+OR+%22Intel%22+OR+%22NVIDIA%22%29+%28intern+OR+internship%29+%28Delhi+OR+Noida+OR+Gurgaon+OR+Gurugram+OR+NCR%29+when%3A60d&hl=en-IN&gl=IN&ceid=IN%3Aen"
     },
     {
       "category": "MNC/Startup",
-      "city": "",
       "kind": "rss",
       "name": "Industry",
-      "program": "",
-      "status": "ok",
+      "status": "Rate limited",
       "url": "https://news.google.com/rss/search?q=%28%22Synopsys%22+OR+%22Cadence%22+OR+%22NXP%22+OR+%22STMicroelectronics%22+OR+%22MediaTek%22%29+%28intern+OR+internship%29+%28Delhi+OR+Noida+OR+Gurgaon+OR+Gurugram+OR+NCR%29+when%3A60d&hl=en-IN&gl=IN&ceid=IN%3Aen"
     },
     {
       "category": "MNC/Startup",
-      "city": "",
       "kind": "rss",
       "name": "Industry",
-      "program": "",
-      "status": "ok",
+      "status": "Rate limited",
       "url": "https://news.google.com/rss/search?q=%28%22Samsung+Semiconductor%22+OR+%22Renesas%22+OR+%22Infineon%22+OR+%22Analog+Devices%22+OR+%22Microchip%22%29+%28intern+OR+internship%29+%28Delhi+OR+Noida+OR+Gurgaon+OR+Gurugram+OR+NCR%29+when%3A60d&hl=en-IN&gl=IN&ceid=IN%3Aen"
     },
     {
       "category": "MNC/Startup",
-      "city": "",
       "kind": "rss",
       "name": "Industry",
-      "program": "",
-      "status": "ok",
+      "status": "Rate limited",
       "url": "https://news.google.com/rss/search?q=%28%22Siemens%22+OR+%22Schneider+Electric%22+OR+%22ABB%22+OR+%22GE+Vernova%22+OR+%22Hitachi+Energy%22%29+%28intern+OR+internship%29+%28Delhi+OR+Noida+OR+Gurgaon+OR+Gurugram+OR+NCR%29+when%3A60d&hl=en-IN&gl=IN&ceid=IN%3Aen"
     },
     {
       "category": "MNC/Startup",
-      "city": "",
       "kind": "rss",
       "name": "Industry",
-      "program": "",
-      "status": "ok",
+      "status": "Rate limited",
       "url": "https://news.google.com/rss/search?q=%28%22Euler+Motors%22+OR+%22Exicom%22+OR+%22Okinawa%22+OR+%22Vecmocon%22+OR+%22Battery+Smart%22%29+%28intern+OR+internship%29+%28Delhi+OR+Noida+OR+Gurgaon+OR+Gurugram+OR+NCR%29+when%3A60d&hl=en-IN&gl=IN&ceid=IN%3Aen"
     },
     {
       "category": "MNC/Startup",
-      "city": "",
       "kind": "rss",
       "name": "Industry",
-      "program": "",
-      "status": "ok",
+      "status": "Rate limited",
       "url": "https://news.google.com/rss/search?q=%28%22Addverb%22+OR+%22ideaForge%22+OR+%22Havells%22%29+%28intern+OR+internship%29+%28Delhi+OR+Noida+OR+Gurgaon+OR+Gurugram+OR+NCR%29+when%3A60d&hl=en-IN&gl=IN&ceid=IN%3Aen"
     },
     {
       "category": "MNC/Startup",
-      "city": "",
       "kind": "rss",
       "name": "Industry",
-      "program": "",
-      "status": "ok",
+      "status": "Rate limited",
       "url": "https://news.google.com/rss/search?q=%28VLSI+OR+RTL+OR+Verilog+OR+ASIC+OR+FPGA%29+%28intern+OR+internship%29+%28Delhi+OR+Noida+OR+Gurgaon+OR+Gurugram+OR+NCR%29+when%3A60d&hl=en-IN&gl=IN&ceid=IN%3Aen"
     },
     {
       "category": "MNC/Startup",
-      "city": "",
       "kind": "rss",
       "name": "Industry",
-      "program": "",
-      "status": "ok",
+      "status": "Rate limited",
       "url": "https://news.google.com/rss/search?q=%28Embedded+OR+firmware+OR+hardware+OR+%22EV+startup%22%29+%28intern+OR+internship%29+%28Delhi+OR+Noida+OR+Gurgaon+OR+Gurugram+OR+NCR%29+when%3A60d&hl=en-IN&gl=IN&ceid=IN%3Aen"
     },
     {
       "category": "MNC/Startup",
-      "city": "",
       "kind": "rss",
       "name": "Industry",
-      "program": "",
-      "status": "ok",
+      "status": "Rate limited",
       "url": "https://news.google.com/rss/search?q=%28%22power+systems%22+OR+electrical%29+%28intern+OR+internship%29+%28Delhi+OR+Noida+OR+Gurgaon+OR+Gurugram+OR+NCR%29+when%3A60d&hl=en-IN&gl=IN&ceid=IN%3Aen"
     },
     {
@@ -473,5 +475,5 @@
       "url": "https://jobicy.com/?feed=job_feed&job_categories=engineering"
     }
   ],
-  "updated_at": "2026-12-14T11:57:56+00:00"
+  "updated_at": "2026-12-14T12:01:01+00:00"
 }
