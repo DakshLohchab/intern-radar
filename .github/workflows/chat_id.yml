@@ -1,0 +1,29 @@
+name: Private Telegram ID lookup
+on:
+  workflow_dispatch:
+    inputs:
+      code_sha256:
+        description: SHA-256 of the private pairing message (never enter a token or chat ID)
+        required: true
+        type: string
+
+permissions:
+  contents: read
+concurrency:
+  group: telegram-lookup
+  cancel-in-progress: false
+
+jobs:
+  lookup:
+    if: github.ref == 'refs/heads/main'
+    runs-on: ubuntu-latest
+    timeout-minutes: 3
+    steps:
+      - uses: actions/checkout@v6
+        with:
+          persist-credentials: false
+      - name: Return the ID to the matching private chat
+        env:
+          TELEGRAM_BOT_TOKEN: ${{ secrets.TELEGRAM_BOT_TOKEN }}
+          CODE_SHA256: ${{ inputs.code_sha256 }}
+        run: python3 telegram_chat_id.py --reply-privately
