@@ -11,10 +11,10 @@
         "Embedded",
         "Power/EE"
       ],
-      "eligibility": "",
+      "eligibility": "Role Summary: We are looking for a Bachelor/Master degree student with Electronics and Communication Engineering, or related field.",
       "first_seen": "2026-12-14T11:52:00+00:00",
       "id": "a576a5acc2b7b1c2387f4103e38d9b2e24190e11095b34fea40df5735474c9e2",
-      "last_seen": "2026-12-14T11:52:00+00:00",
+      "last_seen": "2026-12-14T11:57:56+00:00",
       "location": "Noida",
       "match_score": 86,
       "needs_dates": true,
@@ -37,7 +37,7 @@
       "kind": "html",
       "name": "DRDO",
       "program": "",
-      "status": "HTTP 503",
+      "status": "ConnectionError",
       "url": "https://www.drdo.gov.in/drdo/whats-new"
     },
     {
@@ -46,7 +46,7 @@
       "kind": "html",
       "name": "DRDO",
       "program": "",
-      "status": "HTTP 503",
+      "status": "ConnectionError",
       "url": "https://www.drdo.gov.in/drdo/careers"
     },
     {
@@ -55,7 +55,7 @@
       "kind": "html",
       "name": "DRDO",
       "program": "",
-      "status": "gaierror",
+      "status": "ConnectionError",
       "url": "https://www.drdo.gov.in/drdo/offerings/vacancies"
     },
     {
@@ -64,7 +64,7 @@
       "kind": "html",
       "name": "RAC",
       "program": "",
-      "status": "HTTP 503",
+      "status": "ConnectionError",
       "url": "https://rac.gov.in/"
     },
     {
@@ -73,7 +73,7 @@
       "kind": "html",
       "name": "NTPC",
       "program": "",
-      "status": "ok",
+      "status": "HTTP 403",
       "url": "https://careers.ntpc.co.in/recruitment/"
     },
     {
@@ -127,7 +127,7 @@
       "kind": "html",
       "name": "Grid-India",
       "program": "",
-      "status": "HTTP 403",
+      "status": "ConnectionError",
       "url": "https://grid-india.in/careers/"
     },
     {
@@ -154,7 +154,7 @@
       "kind": "html",
       "name": "NPCIL",
       "program": "",
-      "status": "ok",
+      "status": "ConnectTimeout",
       "url": "https://www.npcilcareers.co.in/"
     },
     {
@@ -172,7 +172,7 @@
       "kind": "html",
       "name": "NSUT",
       "program": "Summer Internship",
-      "status": "HTTP 503",
+      "status": "SSLError",
       "url": "https://www.nsut.ac.in/en"
     },
     {
@@ -190,7 +190,7 @@
       "kind": "html",
       "name": "IIIT Delhi",
       "program": "Summer Internship",
-      "status": "HTTP 503",
+      "status": "SSLError",
       "url": "https://www.iiitd.ac.in/placement/summer-internships"
     },
     {
@@ -244,7 +244,7 @@
       "kind": "html",
       "name": "IIT Roorkee",
       "program": "SPARK",
-      "status": "HTTP 503",
+      "status": "SSLError",
       "url": "https://spark.iitr.ac.in/"
     },
     {
@@ -307,7 +307,7 @@
       "kind": "workday",
       "name": "NVIDIA",
       "program": "",
-      "status": "ok",
+      "status": "HTTP 429",
       "url": "https://nvidia.wd5.myworkdayjobs.com/wday/cxs/nvidia/NVIDIAExternalCareerSite/jobs"
     },
     {
@@ -316,7 +316,7 @@
       "kind": "workday",
       "name": "Intel",
       "program": "",
-      "status": "ok",
+      "status": "HTTP 429",
       "url": "https://intel.wd1.myworkdayjobs.com/wday/cxs/intel/External/jobs"
     },
     {
@@ -325,7 +325,7 @@
       "kind": "workday",
       "name": "Cadence",
       "program": "",
-      "status": "ok",
+      "status": "HTTP 429",
       "url": "https://cadence.wd1.myworkdayjobs.com/wday/cxs/cadence/External_Careers/jobs"
     },
     {
@@ -334,7 +334,7 @@
       "kind": "workday",
       "name": "Analog Devices",
       "program": "",
-      "status": "ok",
+      "status": "HTTP 429",
       "url": "https://analogdevices.wd1.myworkdayjobs.com/wday/cxs/analogdevices/External/jobs"
     },
     {
@@ -343,7 +343,7 @@
       "kind": "workday",
       "name": "Microchip",
       "program": "",
-      "status": "ok",
+      "status": "HTTP 429",
       "url": "https://microchiphr.wd5.myworkdayjobs.com/wday/cxs/microchiphr/External/jobs"
     },
     {
@@ -352,7 +352,7 @@
       "kind": "workday",
       "name": "GE Vernova",
       "program": "",
-      "status": "ok",
+      "status": "HTTP 429",
       "url": "https://gevernova.wd5.myworkdayjobs.com/wday/cxs/gevernova/Vernova_ExternalSite/jobs"
     },
     {
@@ -473,5 +473,5 @@
       "url": "https://jobicy.com/?feed=job_feed&job_categories=engineering"
     }
   ],
-  "updated_at": "2026-12-14T11:52:00+00:00"
+  "updated_at": "2026-12-14T11:57:56+00:00"
 }
