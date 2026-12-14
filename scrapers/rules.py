@@ -155,6 +155,12 @@ def assess(n: Notice, today: date, *, review=False):
         r"\b(?:winter|autumn|spring|fall|20(?:1\d|2[0-689]))\b", title, re.IGNORECASE
     ) and not re.search(r"summer.{0,25}2027|2027.{0,25}summer", title, re.IGNORECASE):
         return None
+    if re.search(
+        r"\b(?:[4-9]|1[0-2]|four|five|six|nine|twelve)[- ]months? (?:long )?(?:paid )?internship|\b(?:internship )?duration\s*[:=-]?\s*(?:[4-9]|1[0-2]|four|five|six|nine|twelve)[- ]months?\b",
+        text,
+        re.I,
+    ):
+        return None
     due = deadline(text)
     if due and (due < today or due > END):
         return None
@@ -267,6 +273,7 @@ def assess(n: Notice, today: date, *, review=False):
         title=title[:260],
         category=s.category,
         location=", ".join(cities) or n.location or s.city or "See notice",
+        listed_locations=clean(n.location),
         domain_tags=tags,
         match_score=score,
         cost_hostel_status=status,

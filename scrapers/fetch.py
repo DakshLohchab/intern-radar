@@ -90,7 +90,9 @@ def official(s):
     base, data = download(s.url)
     doc = soup(data)
     body = visible(soup(data))
-    if len(body) < 90 or "enable javascript" in body.lower()[:200]:
+    if (
+        len(body) < 90 and not INTERN.search(body)
+    ) or "enable javascript" in body.lower()[:200]:
         raise ValueError("empty or script-only page")
     # Dedicated portals often announce the cycle in the body instead of a linked notice.
     if (
@@ -168,9 +170,11 @@ def aicte(s):
         if not a:
             continue
         text = clean(card.get_text(" ", strip=True))
-        if not NCR.search(text) or not INTERN.search(text):
+        if not NCR.search(text):
             continue
         title = clean((card.select_one("h2,h3,h4") or a).get_text(" ", strip=True))
+        if not INTERN.search(title):
+            title = title + " Internship"
         company = card.select_one(".company, .company-name, [data-company]")
         url = urljoin(base, a["href"])
         count += 1
@@ -210,6 +214,18 @@ def feed(s):
             ),
             "",
         )
+        if s.category == "IIT/NIT/NSUT":
+            org = next(
+                (
+                    school.org
+                    for school in SOURCES
+                    if school.program
+                    and re.search(rf"\b{re.escape(school.org)}\b", title, re.I)
+                ),
+                "",
+            )
+            if not org:
+                continue
         if not org and s.org == "PSU":
             continue
         yield Notice(
@@ -218,6 +234,7 @@ def feed(s):
             e.link,
             html_text(e.get("summary", "")),
             organization=org
+            or (s.org if s.org in ("DRDO", "AICTE") else "")
             or e.get("job_company", "")
             or e.get("source", {}).get("title", ""),
         )
@@ -337,16 +354,18 @@ def collect(s):
 
 
 def collect_all(sources=SOURCES):
-    # Serialize requests to the same host, particularly the news feeds.
+    # Space out shared Workday infrastructure even when tenants have different hosts.
     groups = {}
     for source in sources:
-        groups.setdefault(urlsplit(source.url).hostname, []).append(source)
+        group = "workday" if source.kind == "workday" else urlsplit(source.url).hostname
+        groups.setdefault(group, []).append(source)
 
     def per_host(group):
-        limited = False
+        limited = set()
         records = []
         for i, s in enumerate(group):
-            if limited:
+            host = urlsplit(s.url).hostname
+            if host in limited:
                 records.append(
                     (
                         [],
@@ -361,9 +380,10 @@ def collect_all(sources=SOURCES):
                 )
                 continue
             if i:
-                time.sleep(1)
+                time.sleep(2 if s.kind == "workday" else 1)
             rows, meta = collect(s)
-            limited = meta["status"] == "HTTP 429"
+            if meta["status"] == "HTTP 429":
+                limited.add(host)
             records.append((rows, meta))
         return records
 

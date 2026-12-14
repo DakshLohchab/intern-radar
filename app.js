@@ -100,11 +100,12 @@ function jobCard(j){
     <span>${icon("clock")}Found ${date(j.first_seen)}</span></div>
     <div class="jobfoot"><div class="tags">
     ${j.stale?'<span class="tag warm">Source unavailable</span>':""}
-    ${j.needs_dates?`<span class="tag warm">${icon("info")}Dates to verify</span>`:`<span class="tag green">${j.match_score}% match</span>`}
+    ${j.needs_dates?`<span class="tag warm">${icon("info")}Dates to verify</span>`:`<span class="tag green">${j.match_score}/100 match</span>`}
     ${j.domain_tags.map(t=>`<span class="tag">${esc(t)}</span>`).join("")}
     <span class="tag green">${esc(j.cost_hostel_status)}</span></div>
     <a class="cta" ${link(j.apply_url)}>View posting ${icon("arrow")}</a></div>
     <details class="detail"><summary>Eligibility, fees &amp; accommodation</summary>
+    ${j.listed_locations?`<p><strong>All listed locations</strong> · ${esc(j.listed_locations)}</p>`:""}
     ${j.needs_dates?"<p>Check that the employer offers a May–July placement before applying.</p>":""}
     ${Object.entries({Eligibility:j.eligibility,Fees:j.terms.fees,Hostel:j.terms.hostel,Stipend:j.terms.stipend}).map(([k,v])=>`<p><strong>${k}</strong> · ${esc(v||"Not stated in the extracted text")}</p>`).join("")}
     ${j.review?`<p><strong>AI notes · verify with the source</strong> ${esc(j.review)}</p>`:""}</details></article>`;
@@ -122,7 +123,7 @@ function empty(title,info,clear=false){
 function sourceCard(s){
   const u=new URL(s.url);
   const label=u.searchParams.get("q")||u.hostname+((s.kind==="html"||s.kind==="aicte")?u.pathname:"");
-  return `<div class="source"><div><a ${link(s.url)}>${esc(s.name)} · ${esc(s.kind.toUpperCase())} ${icon("arrow")}</a><small>${esc(label)}</small></div><span class="tag ${s.status==="ok"?"green":"warm"}">${s.status==="ok"?"Checked":"Unavailable"}</span></div>`;
+  return `<div class="source"><div><a ${link(s.url)}>${esc(s.name)} · ${esc(s.kind.toUpperCase())} ${icon("arrow")}</a><small>${esc(label)}</small></div><span class="tag ${s.status==="ok"?"green":"warm"}">${s.status==="ok"?"Checked":esc(s.status==="ValueError"?"Unreadable":s.status)}</span></div>`;
 }
 function render(){
   if(!data)return;

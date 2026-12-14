@@ -280,3 +280,49 @@ class State(TestCase):
         os.environ["GEMINI_API_KEY"] = "dummy"
         post.side_effect = requests.Timeout()
         self.assertEqual(summarize(role()), "")
+
+
+class AdditionalChecks(TestCase):
+    def test_long_placement(self):
+        self.assertIsNone(assess(role(text="Duration: 6 months"), TODAY))
+
+    @patch("scrapers.fetch.download")
+    def test_pdf(self, get):
+        import io
+        from pypdf import PdfWriter
+        from pypdf.generic import DecodedStreamObject, DictionaryObject, NameObject
+
+        writer = PdfWriter()
+        page = writer.add_blank_page(width=600, height=800)
+        font = DictionaryObject(
+            {
+                NameObject("/Type"): NameObject("/Font"),
+                NameObject("/Subtype"): NameObject("/Type1"),
+                NameObject("/BaseFont"): NameObject("/Helvetica"),
+            }
+        )
+        page[NameObject("/Resources")] = DictionaryObject(
+            {NameObject("/Font"): DictionaryObject({NameObject("/F1"): font})}
+        )
+        stream = DecodedStreamObject()
+        stream.set_data(
+            b"BT /F1 12 Tf 12 700 Td (Summer 2027 RTL internship. No fees.) Tj ET"
+        )
+        page[NameObject("/Contents")] = stream
+        buf = io.BytesIO()
+        writer.write(buf)
+        get.return_value = URL, buf.getvalue()
+        self.assertIn("Summer 2027 RTL internship", fetch.detail(URL)[0])
+
+    @patch("scrapers.fetch.detail", return_value=("Summer 2027", URL))
+    @patch("scrapers.fetch.download")
+    def test_aicte(self, get, _):
+        get.return_value = (
+            URL,
+            b'<article><h3>Embedded firmware</h3><span class="company">Chip Co</span>Delhi<a href="/job">View</a></article>',
+        )
+        item = assess(
+            next(fetch.aicte(Source("AICTE", INDUSTRY, URL, kind="aicte"))), TODAY
+        )
+        self.assertEqual(item["organization"], "Chip Co")
+        self.assertEqual(item["domain_tags"], ["Embedded"])

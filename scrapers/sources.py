@@ -28,7 +28,7 @@ for org, url in [
     ("BHEL", "https://careers.bhel.in/"),
     ("IOCL", "https://iocl.com/latest-job-opening"),
     ("ONGC", "https://ongcindia.com/web/eng/career/recruitment-notice"),
-    ("GAIL", "https://www.gailonline.com/CRApplyingGail.html"),
+    ("GAIL", "https://www.gailonline.com/CRCurrentOpenings.html"),
     ("Grid-India", "https://grid-india.in/careers/"),
     ("DMRC", "https://delhimetrorail.com/pages/en/career"),
     ("EIL", "https://recruitment.eil.co.in/"),
@@ -157,6 +157,21 @@ def news(label, category, query):
     )
 
 
+news(
+    "Academic",
+    ACADEMIC,
+    '("IIT Delhi" OR "NIT Delhi" OR "IIIT Delhi" OR NSUT) "summer internship"',
+)
+news(
+    "Academic",
+    ACADEMIC,
+    '("IIT Roorkee" OR "IIT Madras" OR "IIT Kanpur" OR "IIT Kharagpur") (internship OR "summer fellowship")',
+)
+news(
+    "AICTE",
+    INDUSTRY,
+    "AICTE internship (Delhi OR Noida OR Gurugram) (electrical OR embedded OR VLSI)",
+)
 news("DRDO", "DRDO", "(" + " OR ".join(["DRDO"] + LABS) + ") internship")
 for group in (PSUS[:6], PSUS[6:]):
     news("PSU", "PSU", "(" + " OR ".join(group) + ') (internship OR "summer training")')
