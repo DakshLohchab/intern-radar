@@ -19,20 +19,40 @@ def message(job):
     def field(key):
         return html.escape(str(job.get(key) or "Not stated")[:290])
 
+    schedule = []
+    if job.get("sort_date"):
+        label = "Posted" if job.get("posted_on") else "Found"
+        schedule.append(f"{label} · {field('sort_date')}")
+    if job.get("linkedin"):
+        schedule.append(
+            "LinkedIn · Verify the recruiter and opening in the original post."
+        )
+        if job.get("application_note"):
+            schedule.append(field("application_note"))
+    if job.get("duration"):
+        schedule.append(f"🗓 Duration · {field('duration')}")
+    if job.get("needs_dates"):
+        schedule.append(
+            "⚠️ <b>Schedule to verify</b> · Ask whether May–July 2027 and your working days are possible."
+        )
     terms = [
         f"<b>{name.title()}</b> {html.escape(value[:230])}"
         for name, value in job.get("terms", {}).items()
         if value
     ]
+    link_label = (
+        "Open LinkedIn post" if job.get("linkedin") else "Open application or notice"
+    )
     return "\n".join(
         [
             f"📡 <b>{field('organization')}</b>",
             f"<b>{field('title')}</b>",
             f"{field('category')} · {field('location')}",
             f"🏷 {field('cost_hostel_status')}",
+            *schedule,
             *terms,
             f"📅 Deadline · {field('deadline')}",
-            f'<a href="{html.escape(job["apply_url"], quote=True)}">Open application or notice ↗</a>',
+            f'<a href="{html.escape(job["apply_url"], quote=True)}">{link_label} ↗</a>',
         ]
     )
 

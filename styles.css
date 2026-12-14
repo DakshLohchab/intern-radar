@@ -133,3 +133,5 @@ footer.wrap{margin:40px auto 0;border-top:1px solid var(--line);padding:24px 0 3
 @media(max-width:480px){.facts{display:grid}.eyebrow{font-size:10px}#map{right:-294px;opacity:.33}.actions b{display:none}.intro{max-width:90%}h1{font-size:35px}#filters button{font-size:12px}}
 
 #watchnote{font-size:13px;color:var(--muted)}
+
+.apply-note{color:var(--green);font-size:14px;margin-bottom:12px}.jobhead>div{overflow-wrap:anywhere;min-width:0}

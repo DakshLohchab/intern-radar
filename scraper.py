@@ -42,7 +42,7 @@ def scan(results, now):
         sources.append(source)
         for n in notices:
             try:
-                job = assess(n, today, review=True)
+                job = assess(n, today)
                 if not job:
                     continue
                 key = job["id"]
@@ -50,6 +50,7 @@ def scan(results, now):
                     continue
                 old = previous.get(key, {})
                 job.update(
+                    posted_on=job.get("posted_on") or old.get("posted_on"),
                     first_seen=old.get("first_seen", stamp),
                     last_seen=stamp,
                     review=old.get("review") or summarize(n),
@@ -70,14 +71,22 @@ def scan(results, now):
             continue
         if now - datetime.fromisoformat(old["last_seen"]) < timedelta(days=3):
             current[key] = dict(old, stale=True)
+    for job in current.values():
+        found = (
+            datetime.fromisoformat(job["first_seen"]).astimezone(IST).date().isoformat()
+        )
+        job["sort_date"] = job.get("posted_on") or found
     jobs = sorted(
         current.values(),
-        key=lambda j: (j["first_seen"], j["match_score"]),
+        key=lambda j: (
+            j["sort_date"],
+            bool(j.get("posted_on")),
+            j["first_seen"],
+            j["match_score"],
+        ),
         reverse=True,
     )
-    leads = [j for j in jobs if j["needs_dates"]]
-    jobs = [j for j in jobs if not j["needs_dates"]]
-    save("jobs.json", dict(updated_at=stamp, jobs=jobs, review=leads, sources=sources))
+    save("jobs.json", dict(updated_at=stamp, jobs=jobs, review=[], sources=sources))
     logging.info(
         "%d/%d source checks succeeded. %d active matches.",
         len(sources) - len(offline),
@@ -113,7 +122,9 @@ def deliver(claims):
         if i:
             time.sleep(1.1)
         state = notifier.send(jobs[key])
-        if state != "accepted":
+        if state == "accepted":
+            logging.info("Telegram accepted alert %s", key)
+        else:
             logging.error("Alert %s: %s", key, state)
             failed = True
         if state == "rejected":

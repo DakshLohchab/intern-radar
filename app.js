@@ -97,16 +97,18 @@ function jobCard(j){
     <div class="jobhead">${brand}<div><p>${esc(j.organization)} · ${esc(j.category)}</p><h3>${esc(j.title)}</h3></div>
     <button class="save" data-save="${esc(j.id)}" aria-pressed="${isSaved}" aria-label="${isSaved?"Unsave":"Save"} ${esc(j.title)}">${icon("save")}</button></div>
     <div class="meta"><span>${icon("pin")}${esc(j.location)}</span><span>${icon("calendar")}${j.deadline?"Apply by "+date(j.deadline):"Deadline not stated"}</span>
-    <span>${icon("clock")}Found ${date(j.first_seen)}</span></div>
+    <span>${icon("clock")}${j.posted_on?"Posted "+date(j.posted_on):"Found "+date(j.first_seen)}</span></div>
+    ${j.application_note?`<p class="apply-note">${esc(j.application_note)}</p>`:""}
     <div class="jobfoot"><div class="tags">
     ${j.stale?'<span class="tag warm">Source unavailable</span>':""}
-    ${j.needs_dates?`<span class="tag warm">${icon("info")}Dates to verify</span>`:`<span class="tag green">${j.match_score}/100 match</span>`}
+    ${j.needs_dates?`<span class="tag warm">${icon("info")}Schedule to verify</span>`:`<span class="tag green">${j.match_score}/100 match</span>`}
     ${j.domain_tags.map(t=>`<span class="tag">${esc(t)}</span>`).join("")}
     <span class="tag green">${esc(j.cost_hostel_status)}</span></div>
-    <a class="cta" ${link(j.apply_url)}>View posting ${icon("arrow")}</a></div>
+    <a class="cta" ${link(j.apply_url)}>${j.linkedin?"LinkedIn post":"View posting"} ${icon("arrow")}</a></div>
     <details class="detail"><summary>Eligibility, fees &amp; accommodation</summary>
     ${j.listed_locations?`<p><strong>All listed locations</strong> · ${esc(j.listed_locations)}</p>`:""}
-    ${j.needs_dates?"<p>Check that the employer offers a May–July placement before applying.</p>":""}
+    ${j.duration?`<p><strong>Duration</strong> · ${esc(j.duration)}</p>`:""}
+    ${j.needs_dates?"<p>Ask the employer about a May–July 2027 placement and your preferred working days.</p>":""}
     ${Object.entries({Eligibility:j.eligibility,Fees:j.terms.fees,Hostel:j.terms.hostel,Stipend:j.terms.stipend}).map(([k,v])=>`<p><strong>${k}</strong> · ${esc(v||"Not stated in the extracted text")}</p>`).join("")}
     ${j.review?`<p><strong>AI notes · verify with the source</strong> ${esc(j.review)}</p>`:""}</details></article>`;
 }
@@ -134,7 +136,7 @@ function render(){
   $("savedCount").textContent=jobs.filter(j=>saved.has(j.id)).length;
   const filter=j=>(!chosen.Category||j.category===chosen.Category)&&(!chosen.Domain||j.domain_tags.includes(chosen.Domain))&&
     (!chosen.Location||(chosen.Location==="Zero-Hostel Campus"?j.zero_hostel_campus:j.location.split(", ").includes(chosen.Location)))&&
-    [j.organization,j.title,j.category,j.location,j.domain_tags?.join(" "),j.name,j.program,j.city,sources?decodeURIComponent(j.url).replaceAll("+"," "):""].join(" ").toLowerCase().includes(q);
+    [j.organization,j.title,j.category,j.location,j.domain_tags?.join(" "),j.name,j.program,j.city,j.linkedin?"LinkedIn":"",j.application_note,sources?decodeURIComponent(j.url).replaceAll("+"," "):""].join(" ").toLowerCase().includes(q);
   let rows=(sources?data.sources:jobs).filter(j=>filter(j)&&(view!=="saved"||saved.has(j.id)));
   const label=sources?"Sources":view==="saved"?"Saved opportunities":"Opportunities";
   $("heading").innerHTML=`${label} <b>${rows.length}</b>`;
@@ -147,11 +149,11 @@ function render(){
   if(!rows.length){
     $("results").innerHTML=filtered?empty("No results for these filters","Try another location, domain or search term.",true):view==="saved"?empty("No saved opportunities","Use the bookmark on a listing to save it on this device."):empty("No confirmed openings yet","Check the official programs below. New matches appear after each scan.");
   } else {
-    rows.sort((a,b)=>sort==="Best match"?b.match_score-a.match_score:sort==="Deadline first"?(a.deadline||"9999").localeCompare(b.deadline||"9999"):b.first_seen.localeCompare(a.first_seen));
+    rows.sort((a,b)=>sort==="Best match"?b.match_score-a.match_score:sort==="Deadline first"?(a.deadline||"9999").localeCompare(b.deadline||"9999"):(b.sort_date||b.first_seen).localeCompare(a.sort_date||a.first_seen));
     const active=rows.filter(j=>!j.needs_dates), leads=rows.filter(j=>j.needs_dates);
-    $("results").innerHTML=`<div class="toolbar"><p>${icon("info")}${active.length?active.length+" with summer dates":"No confirmed summer dates yet"}${leads.length?" · "+leads.length+" to verify":""}</p>
+    $("results").innerHTML=`<div class="toolbar"><p>${icon("info")}${active.length?active.length+" with summer dates":"No confirmed summer schedules yet"}${leads.length?" · "+leads.length+" to verify":""}</p>
     <label class="sort">${icon("sort")}<select aria-label="Sort listings" id="order">${["Newest first","Best match","Deadline first"].map(o=>`<option ${sort===o?"selected":""}>${o}</option>`).join("")}</select></label></div>`
-      + [...active,...leads].map(jobCard).join("");
+      + rows.map(jobCard).join("");
     $("order").onchange=e=>{sort=e.target.value;render()};
   }
   if(view==="all"&&!filtered){

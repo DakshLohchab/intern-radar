@@ -36,6 +36,9 @@ class Notice:
     text: str = ""
     location: str = ""
     organization: str = ""
+    posted_on: str = ""
+    linkedin: bool = False
+    application_note: str = ""
 
 
 def clean(value):
@@ -106,7 +109,7 @@ def evidence(text, pattern):
     return " … ".join(snippets)
 
 
-def assess(n: Notice, today: date, *, review=False):
+def assess(n: Notice, today: date):
     s = n.source
     title = clean(n.title)
     text = clean(title + ". " + n.text)
@@ -140,28 +143,45 @@ def assess(n: Notice, today: date, *, review=False):
         intake,
         re.IGNORECASE,
     )
-    if not window and not (
-        review
-        and s.kind in {"workday", "greenhouse", "lever"}
-        and "2027" in title
-        and INTERN.search(title)
-    ):
+    industry = s.category == INDUSTRY
+    if not industry and not window:
         return None
     if s.category == INDUSTRY and not re.search(
         r"\bintern(?:s|ships?)?\b", title, re.IGNORECASE
     ):
         return None
-    if re.search(
-        r"\b(?:winter|autumn|spring|fall|20(?:1\d|2[0-689]))\b", title, re.IGNORECASE
-    ) and not re.search(r"summer.{0,25}2027|2027.{0,25}summer", title, re.IGNORECASE):
+    other_year = re.search(r"\b20(?:1\d|2[0-689])\b", title)
+    other_season = re.search(r"\b(?:winter|autumn|spring|fall)\b", title, re.IGNORECASE)
+    if (other_year or (other_season and not industry)) and not re.search(
+        r"summer.{0,25}2027|2027.{0,25}summer", title, re.IGNORECASE
+    ):
         return None
-    if re.search(
+    if not industry and re.search(
         r"\b(?:[4-9]|1[0-2]|four|five|six|nine|twelve)[- ]months? (?:long )?(?:paid )?internship|\b(?:internship )?duration\s*[:=-]?\s*(?:[4-9]|1[0-2]|four|five|six|nine|twelve)[- ]months?\b",
         text,
         re.I,
     ):
         return None
+    # Flag longer terms without assuming the employer will negotiate them.
+    duration = None
+    if industry:
+        duration = re.search(
+            r"\b(?:\d{1,2}\s*(?:to|[-–—])\s*)?(?P<months>\d{1,2}|one|two|three|four|five|six|seven|eight|nine|ten|eleven|twelve)"
+            r"\+?[ -]+(?:months?|mos?)\b(?! (?:ago|of experience|experience))",
+            text,
+            re.IGNORECASE,
+        )
+    longer_term = bool(
+        duration
+        and duration["months"].lower() not in {"1", "2", "3", "one", "two", "three"}
+    )
     due = deadline(text)
+    if (
+        n.linkedin
+        and n.posted_on
+        and (today - date.fromisoformat(n.posted_on)).days > 30
+    ):
+        return None
     if due and (due < today or due > END):
         return None
     academic = s.category == ACADEMIC
@@ -201,6 +221,11 @@ def assess(n: Notice, today: date, *, review=False):
             for m in NCR.finditer(area)
         )
     )
+    # "Noida, Delhi NCR" identifies one office within the metro area.
+    if industry and re.search(
+        r"\b(?:Noida|Gurugram|Gurgaon)[, /-]+(?:Delhi[ -])?NCR\b", area, re.I
+    ):
+        cities = [c for c in cities if c not in ("Delhi", "NCR")]
     if lab and not cities and not n.location and area == text:
         cities = ["Delhi"]
     local = any(c in ("Delhi", "Noida", "Gurugram") for c in cities)
@@ -286,5 +311,11 @@ def assess(n: Notice, today: date, *, review=False):
             r"\b(?:eligibility|bachelor|third year|3rd year|B\.?\s?Tech|undergraduates?)\b",
         ),
         source=s.url,
-        needs_dates=not bool(window),
+        posted_on=n.posted_on
+        if n.posted_on and n.posted_on <= today.isoformat()
+        else None,
+        linkedin=n.linkedin,
+        application_note=n.application_note,
+        needs_dates=not window or longer_term,
+        duration=duration[0] if duration else "",
     )

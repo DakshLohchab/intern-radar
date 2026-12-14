@@ -148,14 +148,24 @@ LABS = ["SSPL", "SAG", "INMAS", "DIPAS", "ISSA", "CFEES", "DTRL", "LASTEC"]
 PSUS = [s.org for s in SOURCES if s.category == "PSU"] + ["PGCIL", "POSOCO"]
 
 
-def news(label, category, query):
-    params = urlencode(dict(q=query + " when:60d", hl="en-IN", gl="IN", ceid="IN:en"))
+def news(label, category, query, days=60):
+    params = urlencode(dict(q=query + f" when:{days}d", hl="en-IN", gl="IN", ceid="IN:en"))
     SOURCES.append(
         Source(
             label, category, "https://news.google.com/rss/search?" + params, kind="rss"
         )
     )
 
+
+# Public post excerpts only. No LinkedIn login, private messages or contact data.
+for keywords in [
+    '("VLSI" OR "embedded" OR "electrical" OR "FPGA")',
+    '(RTL OR Verilog OR ASIC OR firmware OR hardware OR "power electronics")',
+    '(electronics OR electrical OR embedded OR VLSI) (resume OR CV OR email)',
+]:
+    news("LinkedIn", INDUSTRY,
+         f'site:linkedin.com/posts/ ("intern" OR "internship") {keywords} ("Delhi" OR "Noida" OR "Gurugram" OR "Gurgaon")',
+         days=30)
 
 news(
     "Academic",

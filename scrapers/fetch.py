@@ -1,5 +1,6 @@
 """Bounded downloads from public boards, official notices and RSS."""
 
+import calendar
 import html
 import io
 import ipaddress
@@ -9,7 +10,9 @@ import re
 import socket
 import time
 from concurrent.futures import ThreadPoolExecutor
+from datetime import datetime
 from urllib.parse import urljoin, urlsplit
+from zoneinfo import ZoneInfo
 
 import feedparser
 import requests
@@ -17,7 +20,7 @@ from bs4 import BeautifulSoup
 from pypdf import PdfReader
 
 from .rules import INTERN, NCR, Notice, clean
-from .sources import COMPANIES, PSUS, SOURCES
+from .sources import COMPANIES, INDUSTRY, PSUS, SOURCES
 
 log = logging.getLogger(__name__)
 MAX_BYTES = 10 * 1024 * 1024
@@ -188,6 +191,9 @@ def aicte(s):
             url,
             text + " " + extra,
             organization=clean(company.get_text()) if company else "",
+            posted_on=posting_day(
+                card.get("data-posted-on") or card.get("data-date-posted")
+            ),
         )
         if count >= 12:
             break
@@ -195,6 +201,75 @@ def aicte(s):
         "article, .internship-card, .internship-item, [data-internship-id], a[href*='/internship/']"
     ):
         raise ValueError("no server-rendered listings")
+
+
+def posting_day(value):
+    """Convert board timestamps, including Lever milliseconds, to an IST calendar day."""
+    if not value:
+        return ""
+    try:
+        zone = ZoneInfo("Asia/Kolkata")
+        if isinstance(value, (float, int)):
+            dt = datetime.fromtimestamp(value / 1000, zone)
+        elif isinstance(value, tuple):
+            dt = datetime.fromtimestamp(calendar.timegm(value), zone)
+        else:
+            dt = datetime.fromisoformat(value)
+            if dt.tzinfo:
+                dt = dt.astimezone(zone)
+        return dt.date().isoformat()
+    except (ValueError, TypeError, OSError, OverflowError):
+        return ""
+
+
+def public_post(s, entry, org):
+    """Keep recruiting posts and exclude job seekers and retrospective posts."""
+    title = clean(re.sub(r"\s*- LinkedIn\s*$", "", entry.title, flags=re.I))
+    if re.search(
+        r"\b(?:closed|filled|completed|concluded|selected for|secured|joined|I(?: am|[’\x27]m) thrilled to share|"
+        r"I(?: am|[’\x27]m) excited to share|I(?: am|[’\x27]m) happy to share|my internship|open to work|looking for an? internship|"
+        r"seeking an? internship|seeking opportunities|internship experience|internship journey|"
+        r"internship certificate|congratulations|success story|no longer accepting)\b",
+        title,
+        re.I,
+    ):
+        return None
+    if not re.search(
+        r"\b(?:hiring|openings?|vacanc(?:y|ies)|apply|recruiting|applications?|"
+        r"looking for (?:an? )?(?:\w+ ){0,4}interns?|interns? (?:at|role|needed|required|wanted)|"
+        r"internship (?:opportunit(?:y|ies)|at|program)|send|share your|resume|cv|join our team)\b",
+        title,
+        re.I,
+    ):
+        return None
+    email = re.search(r"[\w.+-]+@[\w.-]+\.\w+", title)
+    resume = re.search(r"\b(?:r[eé]sum[eé]s?|cvs?)\b", title, re.I)
+    note = ""
+    if resume and (email or re.search(r"\b(?:e-?mail|mail)\b", title, re.I)):
+        note = "Email application · Check the original post for the résumé address and subject."
+    elif resume:
+        note = "Résumé requested · Check the original post for submission instructions."
+    # Avoid publishing email addresses or phone numbers from snippets in the public repo.
+    title = re.sub(r"[\w.+-]+@[\w.-]+", "[see post]", title)
+    title = re.sub(
+        r"(?<!\d)(?:\+?91[ -]?)?[6-9](?:[ -]?\d){9}(?!\d)", "[see post]", title
+    )
+    if not org:
+        employer = re.search(
+            r"\b(?:intern(?:ship)? at|company\s*:)\s+(.{2,65}?)(?: in | [|•]|,|$)",
+            title,
+            re.I,
+        )
+        org = employer[1] if employer else "LinkedIn hiring post"
+    return Notice(
+        s,
+        title,
+        entry.link,
+        organization=org,
+        linkedin=True,
+        posted_on=posting_day(entry.get("published_parsed")),
+        application_note=note,
+    )
 
 
 def feed(s):
@@ -214,6 +289,14 @@ def feed(s):
             ),
             "",
         )
+        linkedin = e.get("source", {}).get("title", "").lower() == "linkedin"
+        if s.org == "LinkedIn" and not linkedin:
+            continue
+        if linkedin and s.category == INDUSTRY:
+            post = public_post(s, e, org)
+            if post:
+                yield post
+            continue
         if s.category == "IIT/NIT/NSUT":
             org = next(
                 (
@@ -233,6 +316,7 @@ def feed(s):
             title,
             e.link,
             html_text(e.get("summary", "")),
+            posted_on=posting_day(e.get("published_parsed")),
             organization=org
             or (s.org if s.org in ("DRDO", "AICTE") else "")
             or e.get("job_company", "")
@@ -251,6 +335,7 @@ def board(s):
                     item["absolute_url"],
                     html_text(item.get("content")),
                     item["location"]["name"],
+                    posted_on=posting_day(item.get("first_published")),
                 )
     else:
         for item in raw:
@@ -261,6 +346,7 @@ def board(s):
                     item["hostedUrl"],
                     item.get("descriptionPlain", ""),
                     item["categories"].get("location", ""),
+                    posted_on=posting_day(item.get("createdAt")),
                 )
 
 
@@ -317,6 +403,9 @@ def workday(s):
                     info.get("externalUrl") or public + path,
                     text,
                     " ".join(locations),
+                    posted_on=posting_day(
+                        info.get("datePosted") or info.get("startDate")
+                    ),
                 )
             except Exception as exc:
                 log.warning("%s listing unavailable (%s)", s.org, type(exc).__name__)
@@ -380,7 +469,7 @@ def collect_all(sources=SOURCES):
                 )
                 continue
             if i:
-                time.sleep(2 if s.kind == "workday" else 1)
+                time.sleep(3 if s.kind == "rss" else 2 if s.kind == "workday" else 1)
             rows, meta = collect(s)
             if meta["status"] == "HTTP 429":
                 limited.add(host)

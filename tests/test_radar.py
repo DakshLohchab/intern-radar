@@ -59,17 +59,38 @@ class Rules(TestCase):
         self.assertIsNone(assess(role(text="Applications are closed"), TODAY))
 
     def test_intake(self):
-        for bad in (
-            "Electrical Intern Summer 2026",
-            "Power systems intern winter 2027",
-            "FPGA intern 2027",
-        ):
-            self.assertIsNone(assess(role(bad), TODAY))
-        self.assertIsNone(assess(role("FPGA intern", "Apply by 1 May 2027"), TODAY))
+        self.assertIsNone(assess(role("Electrical Intern Summer 2026"), TODAY))
+        for title in [
+            "Power Systems Intern Spring 2027",
+            "FPGA Intern 2027",
+            "Firmware Intern",
+        ]:
+            self.assertTrue(assess(role(title), TODAY)["needs_dates"])
         self.assertTrue(
-            assess(role("RTL Intern 2027"), TODAY, review=True)["needs_dates"]
+            assess(role("FPGA intern", "Apply by 1 May 2027"), TODAY)["needs_dates"]
         )
-        self.assertIsNotNone(assess(role("Firmware intern", "May–July 2027"), TODAY))
+        self.assertFalse(
+            assess(role("Firmware intern", "May–July 2027"), TODAY)["needs_dates"]
+        )
+
+    def test_non_industry_window_unchanged(self):
+        for category in ("DRDO", "PSU", ACADEMIC):
+            s = Source("Institute", category, URL, "Delhi")
+            for title, text in [
+                ("RTL Internship", "No fees"),
+                ("RTL Internship Summer 2027", "No fees. Duration: 6 months"),
+            ]:
+                self.assertIsNone(assess(Notice(s, title, URL, text), TODAY))
+
+    def test_flexible_still_requires_location_fit_and_opening(self):
+        for n in [
+            role("FPGA Intern", location="Pune"),
+            role("Accounting Intern"),
+            role("FPGA Intern", "Deadline 01/01/2027"),
+            role("FPGA Intern", "Applications closed"),
+            role("RTL Intern", "Fee: INR 800"),
+        ]:
+            self.assertIsNone(assess(n, TODAY))
 
     def test_ncr(self):
         self.assertEqual(
@@ -224,15 +245,21 @@ class State(TestCase):
         matches = scraper.scan(
             [([role(), role(), role("FPGA intern 2027")], self.meta)], NOW
         )
-        self.assertEqual(len(matches), 1)
-        self.assertEqual(len(scraper.read("jobs.json", {})["review"]), 1)
+        self.assertEqual(len(matches), 2)
+        self.assertEqual(len(scraper.read("jobs.json", {})["review"]), 0)
         self.assertEqual(scraper.reserve(matches), [])
         os.environ.update(TELEGRAM_BOT_TOKEN="dummy", TELEGRAM_CHAT_ID="dummy")
         ids = scraper.reserve(matches)
-        self.assertEqual(len(ids), 1)
-        with patch("notifier.send", return_value="accepted") as send:
+        self.assertEqual(len(ids), 2)
+        with (
+            patch("notifier.send", return_value="accepted") as send,
+            patch("scraper.time.sleep"),
+        ):
             scraper.deliver(ids)
-            send.assert_called_once()
+            self.assertEqual(send.call_count, 2)
+            self.assertEqual(
+                sum(call.args[0]["needs_dates"] for call in send.call_args_list), 1
+            )
         self.assertEqual(scraper.reserve(matches), [])
         self.assertEqual(
             scraper.scan(
@@ -246,6 +273,36 @@ class State(TestCase):
             ),
             [],
         )
+
+    def test_recency_and_first_seen(self):
+        old = role("FPGA intern")
+        old.posted_on = "2026-12-03"
+        fresh = role("RTL intern")
+        fresh.posted_on = "2027-01-15"
+        unknown = role("Embedded systems intern")
+        matches = scraper.scan([([old, unknown, fresh], self.meta)], NOW)
+        self.assertEqual(
+            [job["title"] for job in matches], [fresh.title, unknown.title, old.title]
+        )
+        self.assertIn("Posted · 2027-01-15", notifier.message(matches[0]))
+        self.assertIn("Found · 2027-01-15", notifier.message(matches[1]))
+        self.assertEqual(
+            scraper.scan([([unknown], self.meta)], NOW + timedelta(days=1))[0][
+                "sort_date"
+            ],
+            "2027-01-15",
+        )
+
+    def test_previous_review_lead_becomes_alert(self):
+        job = role("Technical Internship 2027", "ASIC design")
+        prior = assess(job, TODAY)
+        prior.update(first_seen=NOW.isoformat(), last_seen=NOW.isoformat())
+        scraper.save("jobs.json", {"jobs": [], "review": [prior]})
+        os.environ.update(TELEGRAM_BOT_TOKEN="dummy", TELEGRAM_CHAT_ID="dummy")
+        result = scraper.scan([([job], self.meta)], NOW + timedelta(hours=2))
+        self.assertEqual(result[0]["first_seen"], NOW.isoformat())
+        self.assertEqual(scraper.reserve(result), [prior["id"]])
+        self.assertEqual(scraper.reserve(result), [])
 
     def test_delivery_failure(self):
         matches = scraper.scan([([role()], self.meta)], NOW)
@@ -284,7 +341,45 @@ class State(TestCase):
 
 class AdditionalChecks(TestCase):
     def test_long_placement(self):
-        self.assertIsNone(assess(role(text="Duration: 6 months"), TODAY))
+        for term in ["6 months", "four months", "3–6 months", "12-month"]:
+            job = assess(role(text="Duration: " + term), TODAY)
+            self.assertEqual(job["duration"], term)
+            self.assertIn("Schedule to verify", notifier.message(job))
+        self.assertNotIn(
+            "Schedule to verify",
+            notifier.message(assess(role(text="Duration: 3 months"), TODAY)),
+        )
+
+    def test_post_dates(self):
+        self.assertEqual(fetch.posting_day("2027-01-14T22:00:00Z"), "2027-01-15")
+        self.assertEqual(fetch.posting_day(int(NOW.timestamp() * 1000)), "2027-01-15")
+        self.assertEqual(fetch.posting_day("unknown"), "")
+
+    @patch("scrapers.fetch.download")
+    def test_public_posts(self, get):
+        titles = [
+            "Hiring RTL Intern at Chip Co in Noida. Email your CV to hr@example.org",
+            "Completed my summer internship at Chip Co in Noida",
+            "I am looking for an internship in Noida. My resume for FPGA design",
+            "Closed: Hiring FPGA interns in Delhi",
+        ]
+        items = "".join(
+            f"<item><title>{title} - LinkedIn</title><link>https://example.org/{i}</link>"
+            '<source url="https://www.linkedin.com">LinkedIn</source><pubDate>Thu, 14 Jan 2027 12:30:00 GMT</pubDate></item>'
+            for i, title in enumerate(titles)
+        )
+        get.return_value = (
+            URL,
+            f'<rss version="2.0"><channel>{items}</channel></rss>'.encode(),
+        )
+        rows = list(fetch.feed(Source("LinkedIn", INDUSTRY, URL, kind="rss")))
+        self.assertEqual(len(rows), 1)
+        job = assess(rows[0], TODAY)
+        self.assertEqual(job["organization"], "Chip Co")
+        self.assertNotIn("hr@example.org", json.dumps(job))
+        self.assertIn("Email application", notifier.message(job))
+        self.assertIn("Open LinkedIn post", notifier.message(job))
+        self.assertIsNone(assess(rows[0], TODAY + timedelta(days=32)))
 
     @patch("scrapers.fetch.download")
     def test_pdf(self, get):
