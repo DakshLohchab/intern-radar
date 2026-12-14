@@ -1,0 +1,477 @@
+{
+  "jobs": [],
+  "review": [
+    {
+      "apply_url": "https://nxp.myworkdayjobs.com/careers/job/Bangalore/Technical-Internship-2027_R-10066434",
+      "category": "MNC/Startup",
+      "cost_hostel_status": "Delhi NCR commute",
+      "deadline": "2026-12-31",
+      "domain_tags": [
+        "VLSI/RTL",
+        "Embedded",
+        "Power/EE"
+      ],
+      "eligibility": "",
+      "first_seen": "2026-12-14T11:52:00+00:00",
+      "id": "a576a5acc2b7b1c2387f4103e38d9b2e24190e11095b34fea40df5735474c9e2",
+      "last_seen": "2026-12-14T11:52:00+00:00",
+      "location": "Noida",
+      "match_score": 86,
+      "needs_dates": true,
+      "organization": "NXP",
+      "review": "",
+      "source": "https://nxp.myworkdayjobs.com/wday/cxs/nxp/careers/jobs",
+      "terms": {
+        "fees": "",
+        "hostel": "",
+        "stipend": ""
+      },
+      "title": "Technical Internship 2027",
+      "zero_hostel_campus": false
+    }
+  ],
+  "sources": [
+    {
+      "category": "DRDO",
+      "city": "",
+      "kind": "html",
+      "name": "DRDO",
+      "program": "",
+      "status": "HTTP 503",
+      "url": "https://www.drdo.gov.in/drdo/whats-new"
+    },
+    {
+      "category": "DRDO",
+      "city": "",
+      "kind": "html",
+      "name": "DRDO",
+      "program": "",
+      "status": "HTTP 503",
+      "url": "https://www.drdo.gov.in/drdo/careers"
+    },
+    {
+      "category": "DRDO",
+      "city": "",
+      "kind": "html",
+      "name": "DRDO",
+      "program": "",
+      "status": "gaierror",
+      "url": "https://www.drdo.gov.in/drdo/offerings/vacancies"
+    },
+    {
+      "category": "DRDO",
+      "city": "",
+      "kind": "html",
+      "name": "RAC",
+      "program": "",
+      "status": "HTTP 503",
+      "url": "https://rac.gov.in/"
+    },
+    {
+      "category": "PSU",
+      "city": "",
+      "kind": "html",
+      "name": "NTPC",
+      "program": "",
+      "status": "ok",
+      "url": "https://careers.ntpc.co.in/recruitment/"
+    },
+    {
+      "category": "PSU",
+      "city": "",
+      "kind": "html",
+      "name": "POWERGRID",
+      "program": "",
+      "status": "ok",
+      "url": "https://www.powergrid.in/job-opportunities"
+    },
+    {
+      "category": "PSU",
+      "city": "",
+      "kind": "html",
+      "name": "BHEL",
+      "program": "",
+      "status": "HTTP 403",
+      "url": "https://careers.bhel.in/"
+    },
+    {
+      "category": "PSU",
+      "city": "",
+      "kind": "html",
+      "name": "IOCL",
+      "program": "",
+      "status": "ValueError",
+      "url": "https://iocl.com/latest-job-opening"
+    },
+    {
+      "category": "PSU",
+      "city": "",
+      "kind": "html",
+      "name": "ONGC",
+      "program": "",
+      "status": "ok",
+      "url": "https://ongcindia.com/web/eng/career/recruitment-notice"
+    },
+    {
+      "category": "PSU",
+      "city": "",
+      "kind": "html",
+      "name": "GAIL",
+      "program": "",
+      "status": "HTTP 404",
+      "url": "https://www.gailonline.com/CRApplyingGail.html"
+    },
+    {
+      "category": "PSU",
+      "city": "",
+      "kind": "html",
+      "name": "Grid-India",
+      "program": "",
+      "status": "HTTP 403",
+      "url": "https://grid-india.in/careers/"
+    },
+    {
+      "category": "PSU",
+      "city": "",
+      "kind": "html",
+      "name": "DMRC",
+      "program": "",
+      "status": "ValueError",
+      "url": "https://delhimetrorail.com/pages/en/career"
+    },
+    {
+      "category": "PSU",
+      "city": "",
+      "kind": "html",
+      "name": "EIL",
+      "program": "",
+      "status": "ok",
+      "url": "https://recruitment.eil.co.in/"
+    },
+    {
+      "category": "PSU",
+      "city": "",
+      "kind": "html",
+      "name": "NPCIL",
+      "program": "",
+      "status": "ok",
+      "url": "https://www.npcilcareers.co.in/"
+    },
+    {
+      "category": "IIT/NIT/NSUT",
+      "city": "Delhi",
+      "kind": "html",
+      "name": "IIT Delhi",
+      "program": "Summer Research Fellowship",
+      "status": "ok",
+      "url": "https://home.iitd.ac.in/"
+    },
+    {
+      "category": "IIT/NIT/NSUT",
+      "city": "Delhi",
+      "kind": "html",
+      "name": "NSUT",
+      "program": "Summer Internship",
+      "status": "HTTP 503",
+      "url": "https://www.nsut.ac.in/en"
+    },
+    {
+      "category": "IIT/NIT/NSUT",
+      "city": "Delhi",
+      "kind": "html",
+      "name": "NIT Delhi",
+      "program": "Summer Internship",
+      "status": "ok",
+      "url": "https://nitdelhi.ac.in/"
+    },
+    {
+      "category": "IIT/NIT/NSUT",
+      "city": "Delhi",
+      "kind": "html",
+      "name": "IIIT Delhi",
+      "program": "Summer Internship",
+      "status": "HTTP 503",
+      "url": "https://www.iiitd.ac.in/placement/summer-internships"
+    },
+    {
+      "category": "IIT/NIT/NSUT",
+      "city": "Kanpur",
+      "kind": "html",
+      "name": "IIT Kanpur",
+      "program": "SURGE",
+      "status": "ok",
+      "url": "https://surge.iitk.ac.in/"
+    },
+    {
+      "category": "IIT/NIT/NSUT",
+      "city": "Chennai",
+      "kind": "html",
+      "name": "IIT Madras",
+      "program": "Summer Fellowship Programme",
+      "status": "HTTP 403",
+      "url": "https://ssp.iitm.ac.in/"
+    },
+    {
+      "category": "IIT/NIT/NSUT",
+      "city": "Hyderabad",
+      "kind": "html",
+      "name": "IIT Hyderabad",
+      "program": "SURE",
+      "status": "ok",
+      "url": "https://iith.ac.in/research/SURE/"
+    },
+    {
+      "category": "IIT/NIT/NSUT",
+      "city": "Gandhinagar",
+      "kind": "html",
+      "name": "IIT Gandhinagar",
+      "program": "SRIP",
+      "status": "ok",
+      "url": "https://srip.iitgn.ac.in/portal/"
+    },
+    {
+      "category": "IIT/NIT/NSUT",
+      "city": "Kharagpur",
+      "kind": "html",
+      "name": "IIT Kharagpur",
+      "program": "GRISHMA",
+      "status": "ok",
+      "url": "https://kriti.iitkgp.ac.in/"
+    },
+    {
+      "category": "IIT/NIT/NSUT",
+      "city": "Roorkee",
+      "kind": "html",
+      "name": "IIT Roorkee",
+      "program": "SPARK",
+      "status": "HTTP 503",
+      "url": "https://spark.iitr.ac.in/"
+    },
+    {
+      "category": "IIT/NIT/NSUT",
+      "city": "Tiruchirappalli",
+      "kind": "html",
+      "name": "NIT Trichy",
+      "program": "Summer Internship",
+      "status": "ok",
+      "url": "https://www.nitt.edu/home/other/jobs/"
+    },
+    {
+      "category": "IIT/NIT/NSUT",
+      "city": "Multiple campuses",
+      "kind": "html",
+      "name": "NPTEL",
+      "program": "Summer Internship",
+      "status": "ok",
+      "url": "https://nptel.ac.in/internship"
+    },
+    {
+      "category": "MNC/Startup",
+      "city": "",
+      "kind": "aicte",
+      "name": "AICTE",
+      "program": "",
+      "status": "ValueError",
+      "url": "https://internship.aicte-india.org/internships?sort=newest"
+    },
+    {
+      "category": "MNC/Startup",
+      "city": "",
+      "kind": "greenhouse",
+      "name": "Astera Labs",
+      "program": "",
+      "status": "ok",
+      "url": "https://boards-api.greenhouse.io/v1/boards/asteralabs/jobs?content=true"
+    },
+    {
+      "category": "MNC/Startup",
+      "city": "",
+      "kind": "lever",
+      "name": "Aeva",
+      "program": "",
+      "status": "ok",
+      "url": "https://api.lever.co/v0/postings/aeva?mode=json"
+    },
+    {
+      "category": "MNC/Startup",
+      "city": "",
+      "kind": "workday",
+      "name": "NXP",
+      "program": "",
+      "status": "ok",
+      "url": "https://nxp.myworkdayjobs.com/wday/cxs/nxp/careers/jobs"
+    },
+    {
+      "category": "MNC/Startup",
+      "city": "",
+      "kind": "workday",
+      "name": "NVIDIA",
+      "program": "",
+      "status": "ok",
+      "url": "https://nvidia.wd5.myworkdayjobs.com/wday/cxs/nvidia/NVIDIAExternalCareerSite/jobs"
+    },
+    {
+      "category": "MNC/Startup",
+      "city": "",
+      "kind": "workday",
+      "name": "Intel",
+      "program": "",
+      "status": "ok",
+      "url": "https://intel.wd1.myworkdayjobs.com/wday/cxs/intel/External/jobs"
+    },
+    {
+      "category": "MNC/Startup",
+      "city": "",
+      "kind": "workday",
+      "name": "Cadence",
+      "program": "",
+      "status": "ok",
+      "url": "https://cadence.wd1.myworkdayjobs.com/wday/cxs/cadence/External_Careers/jobs"
+    },
+    {
+      "category": "MNC/Startup",
+      "city": "",
+      "kind": "workday",
+      "name": "Analog Devices",
+      "program": "",
+      "status": "ok",
+      "url": "https://analogdevices.wd1.myworkdayjobs.com/wday/cxs/analogdevices/External/jobs"
+    },
+    {
+      "category": "MNC/Startup",
+      "city": "",
+      "kind": "workday",
+      "name": "Microchip",
+      "program": "",
+      "status": "ok",
+      "url": "https://microchiphr.wd5.myworkdayjobs.com/wday/cxs/microchiphr/External/jobs"
+    },
+    {
+      "category": "MNC/Startup",
+      "city": "",
+      "kind": "workday",
+      "name": "GE Vernova",
+      "program": "",
+      "status": "ok",
+      "url": "https://gevernova.wd5.myworkdayjobs.com/wday/cxs/gevernova/Vernova_ExternalSite/jobs"
+    },
+    {
+      "category": "DRDO",
+      "city": "",
+      "kind": "rss",
+      "name": "DRDO",
+      "program": "",
+      "status": "ok",
+      "url": "https://news.google.com/rss/search?q=%28DRDO+OR+SSPL+OR+SAG+OR+INMAS+OR+DIPAS+OR+ISSA+OR+CFEES+OR+DTRL+OR+LASTEC%29+internship+when%3A60d&hl=en-IN&gl=IN&ceid=IN%3Aen"
+    },
+    {
+      "category": "PSU",
+      "city": "",
+      "kind": "rss",
+      "name": "PSU",
+      "program": "",
+      "status": "ok",
+      "url": "https://news.google.com/rss/search?q=%28NTPC+OR+POWERGRID+OR+BHEL+OR+IOCL+OR+ONGC+OR+GAIL%29+%28internship+OR+%22summer+training%22%29+when%3A60d&hl=en-IN&gl=IN&ceid=IN%3Aen"
+    },
+    {
+      "category": "PSU",
+      "city": "",
+      "kind": "rss",
+      "name": "PSU",
+      "program": "",
+      "status": "ok",
+      "url": "https://news.google.com/rss/search?q=%28Grid-India+OR+DMRC+OR+EIL+OR+NPCIL+OR+PGCIL+OR+POSOCO%29+%28internship+OR+%22summer+training%22%29+when%3A60d&hl=en-IN&gl=IN&ceid=IN%3Aen"
+    },
+    {
+      "category": "MNC/Startup",
+      "city": "",
+      "kind": "rss",
+      "name": "Industry",
+      "program": "",
+      "status": "ok",
+      "url": "https://news.google.com/rss/search?q=%28%22Texas+Instruments%22+OR+%22Qualcomm%22+OR+%22AMD%22+OR+%22Intel%22+OR+%22NVIDIA%22%29+%28intern+OR+internship%29+%28Delhi+OR+Noida+OR+Gurgaon+OR+Gurugram+OR+NCR%29+when%3A60d&hl=en-IN&gl=IN&ceid=IN%3Aen"
+    },
+    {
+      "category": "MNC/Startup",
+      "city": "",
+      "kind": "rss",
+      "name": "Industry",
+      "program": "",
+      "status": "ok",
+      "url": "https://news.google.com/rss/search?q=%28%22Synopsys%22+OR+%22Cadence%22+OR+%22NXP%22+OR+%22STMicroelectronics%22+OR+%22MediaTek%22%29+%28intern+OR+internship%29+%28Delhi+OR+Noida+OR+Gurgaon+OR+Gurugram+OR+NCR%29+when%3A60d&hl=en-IN&gl=IN&ceid=IN%3Aen"
+    },
+    {
+      "category": "MNC/Startup",
+      "city": "",
+      "kind": "rss",
+      "name": "Industry",
+      "program": "",
+      "status": "ok",
+      "url": "https://news.google.com/rss/search?q=%28%22Samsung+Semiconductor%22+OR+%22Renesas%22+OR+%22Infineon%22+OR+%22Analog+Devices%22+OR+%22Microchip%22%29+%28intern+OR+internship%29+%28Delhi+OR+Noida+OR+Gurgaon+OR+Gurugram+OR+NCR%29+when%3A60d&hl=en-IN&gl=IN&ceid=IN%3Aen"
+    },
+    {
+      "category": "MNC/Startup",
+      "city": "",
+      "kind": "rss",
+      "name": "Industry",
+      "program": "",
+      "status": "ok",
+      "url": "https://news.google.com/rss/search?q=%28%22Siemens%22+OR+%22Schneider+Electric%22+OR+%22ABB%22+OR+%22GE+Vernova%22+OR+%22Hitachi+Energy%22%29+%28intern+OR+internship%29+%28Delhi+OR+Noida+OR+Gurgaon+OR+Gurugram+OR+NCR%29+when%3A60d&hl=en-IN&gl=IN&ceid=IN%3Aen"
+    },
+    {
+      "category": "MNC/Startup",
+      "city": "",
+      "kind": "rss",
+      "name": "Industry",
+      "program": "",
+      "status": "ok",
+      "url": "https://news.google.com/rss/search?q=%28%22Euler+Motors%22+OR+%22Exicom%22+OR+%22Okinawa%22+OR+%22Vecmocon%22+OR+%22Battery+Smart%22%29+%28intern+OR+internship%29+%28Delhi+OR+Noida+OR+Gurgaon+OR+Gurugram+OR+NCR%29+when%3A60d&hl=en-IN&gl=IN&ceid=IN%3Aen"
+    },
+    {
+      "category": "MNC/Startup",
+      "city": "",
+      "kind": "rss",
+      "name": "Industry",
+      "program": "",
+      "status": "ok",
+      "url": "https://news.google.com/rss/search?q=%28%22Addverb%22+OR+%22ideaForge%22+OR+%22Havells%22%29+%28intern+OR+internship%29+%28Delhi+OR+Noida+OR+Gurgaon+OR+Gurugram+OR+NCR%29+when%3A60d&hl=en-IN&gl=IN&ceid=IN%3Aen"
+    },
+    {
+      "category": "MNC/Startup",
+      "city": "",
+      "kind": "rss",
+      "name": "Industry",
+      "program": "",
+      "status": "ok",
+      "url": "https://news.google.com/rss/search?q=%28VLSI+OR+RTL+OR+Verilog+OR+ASIC+OR+FPGA%29+%28intern+OR+internship%29+%28Delhi+OR+Noida+OR+Gurgaon+OR+Gurugram+OR+NCR%29+when%3A60d&hl=en-IN&gl=IN&ceid=IN%3Aen"
+    },
+    {
+      "category": "MNC/Startup",
+      "city": "",
+      "kind": "rss",
+      "name": "Industry",
+      "program": "",
+      "status": "ok",
+      "url": "https://news.google.com/rss/search?q=%28Embedded+OR+firmware+OR+hardware+OR+%22EV+startup%22%29+%28intern+OR+internship%29+%28Delhi+OR+Noida+OR+Gurgaon+OR+Gurugram+OR+NCR%29+when%3A60d&hl=en-IN&gl=IN&ceid=IN%3Aen"
+    },
+    {
+      "category": "MNC/Startup",
+      "city": "",
+      "kind": "rss",
+      "name": "Industry",
+      "program": "",
+      "status": "ok",
+      "url": "https://news.google.com/rss/search?q=%28%22power+systems%22+OR+electrical%29+%28intern+OR+internship%29+%28Delhi+OR+Noida+OR+Gurgaon+OR+Gurugram+OR+NCR%29+when%3A60d&hl=en-IN&gl=IN&ceid=IN%3Aen"
+    },
+    {
+      "category": "MNC/Startup",
+      "city": "",
+      "kind": "rss",
+      "name": "Jobicy",
+      "program": "",
+      "status": "ok",
+      "url": "https://jobicy.com/?feed=job_feed&job_categories=engineering"
+    }
+  ],
+  "updated_at": "2026-12-14T11:52:00+00:00"
+}
