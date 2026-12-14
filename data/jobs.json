@@ -14,7 +14,7 @@
       "eligibility": "Role Summary: We are looking for a Bachelor/Master degree student with Electronics and Communication Engineering, or related field.",
       "first_seen": "2026-12-14T11:52:00+00:00",
       "id": "a576a5acc2b7b1c2387f4103e38d9b2e24190e11095b34fea40df5735474c9e2",
-      "last_seen": "2026-12-14T15:49:07+00:00",
+      "last_seen": "2026-12-14T16:04:39+00:00",
       "listed_locations": "Bangalore Noida",
       "location": "Noida",
       "match_score": 86,
@@ -353,7 +353,7 @@
       "kind": "workday",
       "name": "GE Vernova",
       "program": "",
-      "status": "HTTP 429",
+      "status": "ConnectTimeout",
       "url": "https://gevernova.wd5.myworkdayjobs.com/wday/cxs/gevernova/Vernova_ExternalSite/jobs"
     },
     {
@@ -501,5 +501,5 @@
       "url": "https://jobicy.com/?feed=job_feed&job_categories=engineering"
     }
   ],
-  "updated_at": "2026-12-14T15:49:07+00:00"
+  "updated_at": "2026-12-14T16:04:39+00:00"
 }
