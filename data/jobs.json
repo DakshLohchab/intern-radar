@@ -13,7 +13,7 @@
       "eligibility": "",
       "first_seen": "2026-12-16T04:43:56+00:00",
       "id": "8abf661d390c5aa8781c79665af206994c0770bcc3a7e708a36d45c6ed22268d",
-      "last_seen": "2026-12-16T04:43:56+00:00",
+      "last_seen": "2026-12-16T16:57:56+00:00",
       "linkedin": true,
       "listed_locations": "",
       "location": "Gurugram",
@@ -46,7 +46,7 @@
       "eligibility": "",
       "first_seen": "2026-12-14T16:14:34+00:00",
       "id": "a54d05c39e82f901bae753d788de59ad608cc2722a3b0d98c6594399fe7f57a8",
-      "last_seen": "2026-12-16T04:43:56+00:00",
+      "last_seen": "2026-12-16T16:57:56+00:00",
       "linkedin": true,
       "listed_locations": "",
       "location": "Noida",
@@ -79,7 +79,7 @@
       "eligibility": "",
       "first_seen": "2026-12-14T16:14:34+00:00",
       "id": "698bc84eac7e3b70b17fc4e9cf6fc69e66a8a3b0e8a303c2a6f47405bd41bd94",
-      "last_seen": "2026-12-16T04:43:56+00:00",
+      "last_seen": "2026-12-16T16:57:56+00:00",
       "linkedin": true,
       "listed_locations": "",
       "location": "Noida",
@@ -286,7 +286,7 @@
       "kind": "html",
       "name": "NIT Delhi",
       "program": "Summer Internship",
-      "status": "ok",
+      "status": "ConnectTimeout",
       "url": "https://nitdelhi.ac.in/"
     },
     {
@@ -632,5 +632,5 @@
       "url": "https://jobicy.com/?feed=job_feed&job_categories=engineering"
     }
   ],
-  "updated_at": "2026-12-16T04:43:56+00:00"
+  "updated_at": "2026-12-16T16:57:56+00:00"
 }
