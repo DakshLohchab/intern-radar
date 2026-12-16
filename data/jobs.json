@@ -13,7 +13,7 @@
       "eligibility": "",
       "first_seen": "2026-12-16T04:43:56+00:00",
       "id": "8abf661d390c5aa8781c79665af206994c0770bcc3a7e708a36d45c6ed22268d",
-      "last_seen": "2026-12-16T16:57:56+00:00",
+      "last_seen": "2026-12-16T23:54:56+00:00",
       "linkedin": true,
       "listed_locations": "",
       "location": "Gurugram",
@@ -34,39 +34,6 @@
     },
     {
       "application_note": "",
-      "apply_url": "https://news.google.com/rss/articles/CBMiwwFBVV95cUxNUXNSdEF4T1l6NDJtRm90aS1kci00UXNseVRqUkl3VVJsQUJLOUNTRG1rbmZFX3lqdHdjSkh2MmlITzF1MWlENl9QM24xUXdacnRfM1BWMktIRzZRUHB1S1RHRjcyXzJjdXNGbmJIdi1ybWZZTl8xSFJReGhVYnk2VGk2ZmpNTnZZWHBfalN0UzdKZ09PTC1wMERPMm1mQjlZcW93YS03VXQyZGpxdTctOVU2bnh3dWw1M19IZHJNbWFYeG8?oc=5",
-      "category": "MNC/Startup",
-      "cost_hostel_status": "Delhi NCR commute",
-      "deadline": null,
-      "domain_tags": [
-        "VLSI/RTL",
-        "Embedded"
-      ],
-      "duration": "",
-      "eligibility": "",
-      "first_seen": "2026-12-14T16:14:34+00:00",
-      "id": "a54d05c39e82f901bae753d788de59ad608cc2722a3b0d98c6594399fe7f57a8",
-      "last_seen": "2026-12-16T16:57:56+00:00",
-      "linkedin": true,
-      "listed_locations": "",
-      "location": "Noida",
-      "match_score": 81,
-      "needs_dates": true,
-      "organization": "Champion Semiconductor LLP",
-      "posted_on": "2026-12-11",
-      "review": "",
-      "sort_date": "2026-12-11",
-      "source": "https://news.google.com/rss/search?q=site%3Alinkedin.com%2Fposts%2F+%28%22intern%22+OR+%22internship%22%29+%28%22VLSI%22+OR+%22embedded%22+OR+%22electrical%22+OR+%22FPGA%22%29+%28%22Delhi%22+OR+%22Noida%22+OR+%22Gurugram%22+OR+%22Gurgaon%22%29+when%3A30d&hl=en-IN&gl=IN&ceid=IN%3Aen",
-      "terms": {
-        "fees": "",
-        "hostel": "",
-        "stipend": ""
-      },
-      "title": "Embedded Firmware Intern at Champion Semiconductor LLP in Noida, Delhi NCR | JobRinger",
-      "zero_hostel_campus": false
-    },
-    {
-      "application_note": "",
       "apply_url": "https://news.google.com/rss/articles/CBMitwFBVV95cUxQZGRWTENhbVJVSldkbHFsYk1qMXVHVm9CZHpULVlNTk16Y1FDMHNOcUhza0lsMVJFTjV6V0xNdlo0WEpsTUlzNmlXTHZoeHdwN0NlLXMzdk9uRFVab1RIOEkwZndsc0pHWkVLdG5YMy0teUpFV3VSRWNqeVdtSFRJNVA4akl5TElnT0h4SFNydEVOWWM3RmVvOXBQMjBqVmNEUjFuNUxma0VtWHpHMUs0dHdZQXlyb3c?oc=5",
       "category": "MNC/Startup",
       "cost_hostel_status": "Delhi NCR commute",
@@ -79,7 +46,7 @@
       "eligibility": "",
       "first_seen": "2026-12-14T16:14:34+00:00",
       "id": "698bc84eac7e3b70b17fc4e9cf6fc69e66a8a3b0e8a303c2a6f47405bd41bd94",
-      "last_seen": "2026-12-16T16:57:56+00:00",
+      "last_seen": "2026-12-16T23:54:56+00:00",
       "linkedin": true,
       "listed_locations": "",
       "location": "Noida",
@@ -113,7 +80,7 @@
       "eligibility": "Role Summary: We are looking for a Bachelor/Master degree student with Electronics and Communication Engineering, or related field.",
       "first_seen": "2026-12-14T11:52:00+00:00",
       "id": "a576a5acc2b7b1c2387f4103e38d9b2e24190e11095b34fea40df5735474c9e2",
-      "last_seen": "2026-12-15T09:58:50+00:00",
+      "last_seen": "2026-12-16T23:54:56+00:00",
       "linkedin": false,
       "listed_locations": "Bangalore Noida",
       "location": "Noida",
@@ -124,7 +91,6 @@
       "review": "",
       "sort_date": "2026-09-07",
       "source": "https://nxp.myworkdayjobs.com/wday/cxs/nxp/careers/jobs",
-      "stale": true,
       "terms": {
         "fees": "",
         "hostel": "",
@@ -286,7 +252,7 @@
       "kind": "html",
       "name": "NIT Delhi",
       "program": "Summer Internship",
-      "status": "ConnectTimeout",
+      "status": "ok",
       "url": "https://nitdelhi.ac.in/"
     },
     {
@@ -403,7 +369,7 @@
       "kind": "workday",
       "name": "NXP",
       "program": "",
-      "status": "HTTP 429",
+      "status": "ok",
       "url": "https://nxp.myworkdayjobs.com/wday/cxs/nxp/careers/jobs"
     },
     {
@@ -412,7 +378,7 @@
       "kind": "workday",
       "name": "NVIDIA",
       "program": "",
-      "status": "HTTP 429",
+      "status": "ok",
       "url": "https://nvidia.wd5.myworkdayjobs.com/wday/cxs/nvidia/NVIDIAExternalCareerSite/jobs"
     },
     {
@@ -421,7 +387,7 @@
       "kind": "workday",
       "name": "Intel",
       "program": "",
-      "status": "HTTP 429",
+      "status": "ok",
       "url": "https://intel.wd1.myworkdayjobs.com/wday/cxs/intel/External/jobs"
     },
     {
@@ -430,7 +396,7 @@
       "kind": "workday",
       "name": "Cadence",
       "program": "",
-      "status": "HTTP 429",
+      "status": "ok",
       "url": "https://cadence.wd1.myworkdayjobs.com/wday/cxs/cadence/External_Careers/jobs"
     },
     {
@@ -439,7 +405,7 @@
       "kind": "workday",
       "name": "Analog Devices",
       "program": "",
-      "status": "HTTP 429",
+      "status": "ok",
       "url": "https://analogdevices.wd1.myworkdayjobs.com/wday/cxs/analogdevices/External/jobs"
     },
     {
@@ -448,7 +414,7 @@
       "kind": "workday",
       "name": "Microchip",
       "program": "",
-      "status": "HTTP 429",
+      "status": "ok",
       "url": "https://microchiphr.wd5.myworkdayjobs.com/wday/cxs/microchiphr/External/jobs"
     },
     {
@@ -632,5 +598,5 @@
       "url": "https://jobicy.com/?feed=job_feed&job_categories=engineering"
     }
   ],
-  "updated_at": "2026-12-16T16:57:56+00:00"
+  "updated_at": "2026-12-16T23:54:56+00:00"
 }
