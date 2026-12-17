@@ -13,7 +13,7 @@
       "eligibility": "",
       "first_seen": "2026-12-16T04:43:56+00:00",
       "id": "8abf661d390c5aa8781c79665af206994c0770bcc3a7e708a36d45c6ed22268d",
-      "last_seen": "2026-12-17T12:44:50+00:00",
+      "last_seen": "2026-12-17T18:54:06+00:00",
       "linkedin": true,
       "listed_locations": "",
       "location": "Gurugram",
@@ -46,7 +46,7 @@
       "eligibility": "",
       "first_seen": "2026-12-14T16:14:34+00:00",
       "id": "698bc84eac7e3b70b17fc4e9cf6fc69e66a8a3b0e8a303c2a6f47405bd41bd94",
-      "last_seen": "2026-12-17T12:44:50+00:00",
+      "last_seen": "2026-12-17T18:54:06+00:00",
       "linkedin": true,
       "listed_locations": "",
       "location": "Noida",
@@ -67,6 +67,38 @@
     },
     {
       "application_note": "",
+      "apply_url": "https://news.google.com/rss/articles/CBMiygFBVV95cUxQaDM1NnFPLVgwWWNXU1dpWUhJWHZJbUg4Z1hZU0EtMVpIdGo0Ry1mZmZBOF9vZ0x0YUIzVkdodWJKRHl2b2ZKSHcyMVJMMVJMbmt3S2hOWm9lRW9OODVFSFFVNUh0NHRMalQtLWphdU12eTRIa2dnV1ZLWF96MTZVclpzdTE3Ti1yT1VUZENTUm9VTldkR2xuejVnclZxMHRYSUNzV0lBRV80TGxfZVNSYk54QmZuX1l6dWFEeE1kUEJsaGFlRW1fdHRn?oc=5",
+      "category": "MNC/Startup",
+      "cost_hostel_status": "Delhi NCR commute",
+      "deadline": null,
+      "domain_tags": [
+        "VLSI/RTL"
+      ],
+      "duration": "",
+      "eligibility": "",
+      "first_seen": "2026-12-17T18:54:06+00:00",
+      "id": "2182199ee016b47b761e434c997d5e3ba0cd05658f4d7ae1c334f903ed17159d",
+      "last_seen": "2026-12-17T18:54:06+00:00",
+      "linkedin": true,
+      "listed_locations": "",
+      "location": "Noida",
+      "match_score": 69,
+      "needs_dates": true,
+      "organization": "LinkedIn hiring post",
+      "posted_on": "2026-11-21",
+      "review": "",
+      "sort_date": "2026-11-21",
+      "source": "https://news.google.com/rss/search?q=site%3Alinkedin.com%2Fposts%2F+%28%22intern%22+OR+%22internship%22%29+%28RTL+OR+Verilog+OR+ASIC+OR+firmware+OR+hardware+OR+%22power+electronics%22%29+%28%22Delhi%22+OR+%22Noida%22+OR+%22Gurugram%22+OR+%22Gurgaon%22%29+when%3A30d&hl=en-IN&gl=IN&ceid=IN%3Aen",
+      "terms": {
+        "fees": "",
+        "hostel": "",
+        "stipend": ""
+      },
+      "title": "Online Internship/Training Program – VLSI Design Flow (RTL to GDS-II) NIELIT Centre of Excellence in Chip Design, Noida invites applications for the Online Internship/Training Program on VLSI Design Flow (RTL to GDS-II). 📅 Batch Start Date: • 01st Dec 202",
+      "zero_hostel_campus": false
+    },
+    {
+      "application_note": "",
       "apply_url": "https://nxp.myworkdayjobs.com/careers/job/Bangalore/Technical-Internship-2027_R-10066434",
       "category": "MNC/Startup",
       "cost_hostel_status": "Delhi NCR commute",
@@ -80,7 +112,7 @@
       "eligibility": "Role Summary: We are looking for a Bachelor/Master degree student with Electronics and Communication Engineering, or related field.",
       "first_seen": "2026-12-14T11:52:00+00:00",
       "id": "a576a5acc2b7b1c2387f4103e38d9b2e24190e11095b34fea40df5735474c9e2",
-      "last_seen": "2026-12-17T12:44:50+00:00",
+      "last_seen": "2026-12-17T18:54:06+00:00",
       "linkedin": false,
       "listed_locations": "Bangalore Noida",
       "location": "Noida",
@@ -598,5 +630,5 @@
       "url": "https://jobicy.com/?feed=job_feed&job_categories=engineering"
     }
   ],
-  "updated_at": "2026-12-17T12:44:50+00:00"
+  "updated_at": "2026-12-17T18:54:06+00:00"
 }
