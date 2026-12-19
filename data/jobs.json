@@ -2,6 +2,38 @@
   "jobs": [
     {
       "application_note": "",
+      "apply_url": "https://news.google.com/rss/articles/CBMiuwFBVV95cUxNb2pUX2VURnk2bnVScTVTX2tSQmpnNHNmczV6NnlFcUFqd3BsQlpZbW5nM003cWVRQUlZZWpIM0s2aDQxLVh2Ym1wc0t3XzgzamdBd00zLVBtejkwWkVpbWIwMmR0OUoxajZUekYyWXlFR0JDWmVKWWlvWTZQQXZfei1xc01xUWVhaFlTSUZFYnZLNTVrZVJpVldIQUtkSW9iakNaTUc2Nk5udWRuUnJicTVJQncweVI3WFVv?oc=5",
+      "category": "MNC/Startup",
+      "cost_hostel_status": "Delhi NCR commute",
+      "deadline": null,
+      "domain_tags": [
+        "Power/EE"
+      ],
+      "duration": "",
+      "eligibility": "📍 Location: Noida, Uttar Pradesh 🎓 Qualification: Bachelor’s in CS, IT, Electronics, Electrical, Instrumentation or Power Engineeri.",
+      "first_seen": "2026-12-19T11:46:09+00:00",
+      "id": "e922f51ddd7e3ff14dc517ca37d349a59dc7fd524791212132f30c79610ba7c6",
+      "last_seen": "2026-12-19T11:46:09+00:00",
+      "linkedin": true,
+      "listed_locations": "",
+      "location": "Noida",
+      "match_score": 69,
+      "needs_dates": true,
+      "organization": "LinkedIn hiring post",
+      "posted_on": "2026-12-16",
+      "review": "",
+      "sort_date": "2026-12-16",
+      "source": "https://news.google.com/rss/search?q=site%3Alinkedin.com%2Fposts%2F+%28%22intern%22+OR+%22internship%22%29+%28%22VLSI%22+OR+%22embedded%22+OR+%22electrical%22+OR+%22FPGA%22%29+%28%22Delhi%22+OR+%22Noida%22+OR+%22Gurugram%22+OR+%22Gurgaon%22%29+when%3A30d&hl=en-IN&gl=IN&ceid=IN%3Aen",
+      "terms": {
+        "fees": "",
+        "hostel": "",
+        "stipend": ""
+      },
+      "title": "🚀 Hiring Alert | Emerson – Intern, Technology Emerson is hiring interns for its technology and industrial automation team in Noida. 📍 Location: Noida, Uttar Pradesh 🎓 Qualification: Bachelor’s in CS, IT, Electronics, Electrical, Instrumentation or Power Engine",
+      "zero_hostel_campus": false
+    },
+    {
+      "application_note": "",
       "apply_url": "https://news.google.com/rss/articles/CBMiswFBVV95cUxNQUxodmdlcTdzb2ZnOWprNjlHdEJQR1dVb0lCMW1uVV9MLTZPWFFYQ0FKb19wbE1RWTlhbzFQSGZHOWM2cV9XLVlKSTNIdUo1T1R4NlF0SURyQzhvYUQtVjBTMHJJNmJwQnhTWE41MG5hakcxMmhyZlVzdWJaWjJPTXlXdm9KYTVtRXBBVjJPdFdUei05VGxRQl9idmx2bUp5ME9MVjVOdjZ6TlkyQUJwZGk1SQ?oc=5",
       "category": "MNC/Startup",
       "cost_hostel_status": "Delhi NCR commute",
@@ -13,7 +45,7 @@
       "eligibility": "",
       "first_seen": "2026-12-16T04:43:56+00:00",
       "id": "8abf661d390c5aa8781c79665af206994c0770bcc3a7e708a36d45c6ed22268d",
-      "last_seen": "2026-12-19T04:44:48+00:00",
+      "last_seen": "2026-12-19T11:46:09+00:00",
       "linkedin": true,
       "listed_locations": "",
       "location": "Gurugram",
@@ -23,7 +55,7 @@
       "posted_on": "2026-12-12",
       "review": "",
       "sort_date": "2026-12-12",
-      "source": "https://news.google.com/rss/search?q=site%3Alinkedin.com%2Fposts%2F+%28%22intern%22+OR+%22internship%22%29+%28%22VLSI%22+OR+%22embedded%22+OR+%22electrical%22+OR+%22FPGA%22%29+%28%22Delhi%22+OR+%22Noida%22+OR+%22Gurugram%22+OR+%22Gurgaon%22%29+when%3A30d&hl=en-IN&gl=IN&ceid=IN%3Aen",
+      "source": "https://news.google.com/rss/search?q=site%3Alinkedin.com%2Fposts%2F+%28%22intern%22+OR+%22internship%22%29+%28RTL+OR+Verilog+OR+ASIC+OR+firmware+OR+hardware+OR+%22power+electronics%22%29+%28%22Delhi%22+OR+%22Noida%22+OR+%22Gurugram%22+OR+%22Gurgaon%22%29+when%3A30d&hl=en-IN&gl=IN&ceid=IN%3Aen",
       "terms": {
         "fees": "",
         "hostel": "",
@@ -46,7 +78,7 @@
       "eligibility": "",
       "first_seen": "2026-12-14T16:14:34+00:00",
       "id": "698bc84eac7e3b70b17fc4e9cf6fc69e66a8a3b0e8a303c2a6f47405bd41bd94",
-      "last_seen": "2026-12-19T04:44:48+00:00",
+      "last_seen": "2026-12-19T11:46:09+00:00",
       "linkedin": true,
       "listed_locations": "",
       "location": "Noida",
@@ -78,7 +110,7 @@
       "eligibility": "",
       "first_seen": "2026-12-18T04:52:39+00:00",
       "id": "2182199ee016b47b761e434c997d5e3ba0cd05658f4d7ae1c334f903ed17159d",
-      "last_seen": "2026-12-19T04:44:48+00:00",
+      "last_seen": "2026-12-19T11:46:09+00:00",
       "linkedin": true,
       "listed_locations": "",
       "location": "Noida",
@@ -123,6 +155,7 @@
       "review": "",
       "sort_date": "2026-09-07",
       "source": "https://nxp.myworkdayjobs.com/wday/cxs/nxp/careers/jobs",
+      "stale": true,
       "terms": {
         "fees": "",
         "hostel": "",
@@ -284,7 +317,7 @@
       "kind": "html",
       "name": "NIT Delhi",
       "program": "Summer Internship",
-      "status": "ConnectTimeout",
+      "status": "ok",
       "url": "https://nitdelhi.ac.in/"
     },
     {
@@ -401,7 +434,7 @@
       "kind": "workday",
       "name": "NXP",
       "program": "",
-      "status": "ok",
+      "status": "HTTP 429",
       "url": "https://nxp.myworkdayjobs.com/wday/cxs/nxp/careers/jobs"
     },
     {
@@ -410,7 +443,7 @@
       "kind": "workday",
       "name": "NVIDIA",
       "program": "",
-      "status": "ok",
+      "status": "HTTP 429",
       "url": "https://nvidia.wd5.myworkdayjobs.com/wday/cxs/nvidia/NVIDIAExternalCareerSite/jobs"
     },
     {
@@ -630,5 +663,5 @@
       "url": "https://jobicy.com/?feed=job_feed&job_categories=engineering"
     }
   ],
-  "updated_at": "2026-12-19T04:44:48+00:00"
+  "updated_at": "2026-12-19T11:46:09+00:00"
 }
