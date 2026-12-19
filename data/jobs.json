@@ -13,7 +13,7 @@
       "eligibility": "📍 Location: Noida, Uttar Pradesh 🎓 Qualification: Bachelor’s in CS, IT, Electronics, Electrical, Instrumentation or Power Engineeri.",
       "first_seen": "2026-12-19T11:46:09+00:00",
       "id": "e922f51ddd7e3ff14dc517ca37d349a59dc7fd524791212132f30c79610ba7c6",
-      "last_seen": "2026-12-19T11:46:09+00:00",
+      "last_seen": "2026-12-19T16:50:37+00:00",
       "linkedin": true,
       "listed_locations": "",
       "location": "Noida",
@@ -45,7 +45,7 @@
       "eligibility": "",
       "first_seen": "2026-12-16T04:43:56+00:00",
       "id": "8abf661d390c5aa8781c79665af206994c0770bcc3a7e708a36d45c6ed22268d",
-      "last_seen": "2026-12-19T11:46:09+00:00",
+      "last_seen": "2026-12-19T16:50:37+00:00",
       "linkedin": true,
       "listed_locations": "",
       "location": "Gurugram",
@@ -78,7 +78,7 @@
       "eligibility": "",
       "first_seen": "2026-12-14T16:14:34+00:00",
       "id": "698bc84eac7e3b70b17fc4e9cf6fc69e66a8a3b0e8a303c2a6f47405bd41bd94",
-      "last_seen": "2026-12-19T11:46:09+00:00",
+      "last_seen": "2026-12-19T16:50:37+00:00",
       "linkedin": true,
       "listed_locations": "",
       "location": "Noida",
@@ -110,7 +110,7 @@
       "eligibility": "",
       "first_seen": "2026-12-18T04:52:39+00:00",
       "id": "2182199ee016b47b761e434c997d5e3ba0cd05658f4d7ae1c334f903ed17159d",
-      "last_seen": "2026-12-19T11:46:09+00:00",
+      "last_seen": "2026-12-19T16:50:37+00:00",
       "linkedin": true,
       "listed_locations": "",
       "location": "Noida",
@@ -144,7 +144,7 @@
       "eligibility": "Role Summary: We are looking for a Bachelor/Master degree student with Electronics and Communication Engineering, or related field.",
       "first_seen": "2026-12-14T11:52:00+00:00",
       "id": "a576a5acc2b7b1c2387f4103e38d9b2e24190e11095b34fea40df5735474c9e2",
-      "last_seen": "2026-12-19T04:44:48+00:00",
+      "last_seen": "2026-12-19T16:50:37+00:00",
       "linkedin": false,
       "listed_locations": "Bangalore Noida",
       "location": "Noida",
@@ -155,7 +155,6 @@
       "review": "",
       "sort_date": "2026-09-07",
       "source": "https://nxp.myworkdayjobs.com/wday/cxs/nxp/careers/jobs",
-      "stale": true,
       "terms": {
         "fees": "",
         "hostel": "",
@@ -371,7 +370,7 @@
       "kind": "html",
       "name": "IIT Kharagpur",
       "program": "GRISHMA",
-      "status": "ok",
+      "status": "ReadTimeout",
       "url": "https://kriti.iitkgp.ac.in/"
     },
     {
@@ -434,7 +433,7 @@
       "kind": "workday",
       "name": "NXP",
       "program": "",
-      "status": "HTTP 429",
+      "status": "ok",
       "url": "https://nxp.myworkdayjobs.com/wday/cxs/nxp/careers/jobs"
     },
     {
@@ -663,5 +662,5 @@
       "url": "https://jobicy.com/?feed=job_feed&job_categories=engineering"
     }
   ],
-  "updated_at": "2026-12-19T11:46:09+00:00"
+  "updated_at": "2026-12-19T16:50:37+00:00"
 }
