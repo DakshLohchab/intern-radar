@@ -13,7 +13,7 @@
       "eligibility": "📍 Location: Noida, Uttar Pradesh 🎓 Qualification: Bachelor’s in CS, IT, Electronics, Electrical, Instrumentation or Power Engineeri.",
       "first_seen": "2026-12-19T11:46:09+00:00",
       "id": "e922f51ddd7e3ff14dc517ca37d349a59dc7fd524791212132f30c79610ba7c6",
-      "last_seen": "2026-12-20T14:14:10+00:00",
+      "last_seen": "2026-12-20T19:53:22+00:00",
       "linkedin": true,
       "listed_locations": "",
       "location": "Noida",
@@ -45,7 +45,7 @@
       "eligibility": "",
       "first_seen": "2026-12-18T04:52:39+00:00",
       "id": "2182199ee016b47b761e434c997d5e3ba0cd05658f4d7ae1c334f903ed17159d",
-      "last_seen": "2026-12-20T14:14:10+00:00",
+      "last_seen": "2026-12-20T19:53:22+00:00",
       "linkedin": true,
       "listed_locations": "",
       "location": "Noida",
@@ -79,7 +79,7 @@
       "eligibility": "Role Summary: We are looking for a Bachelor/Master degree student with Electronics and Communication Engineering, or related field.",
       "first_seen": "2026-12-14T11:52:00+00:00",
       "id": "a576a5acc2b7b1c2387f4103e38d9b2e24190e11095b34fea40df5735474c9e2",
-      "last_seen": "2026-12-20T14:14:10+00:00",
+      "last_seen": "2026-12-20T19:53:22+00:00",
       "linkedin": false,
       "listed_locations": "Bangalore Noida",
       "location": "Noida",
@@ -305,7 +305,7 @@
       "kind": "html",
       "name": "IIT Kharagpur",
       "program": "GRISHMA",
-      "status": "ConnectTimeout",
+      "status": "ReadTimeout",
       "url": "https://kriti.iitkgp.ac.in/"
     },
     {
@@ -368,7 +368,7 @@
       "kind": "workday",
       "name": "NXP",
       "program": "",
-      "status": "HTTP 429",
+      "status": "ok",
       "url": "https://nxp.myworkdayjobs.com/wday/cxs/nxp/careers/jobs"
     },
     {
@@ -377,7 +377,7 @@
       "kind": "workday",
       "name": "NVIDIA",
       "program": "",
-      "status": "ok",
+      "status": "HTTP 429",
       "url": "https://nvidia.wd5.myworkdayjobs.com/wday/cxs/nvidia/NVIDIAExternalCareerSite/jobs"
     },
     {
@@ -386,7 +386,7 @@
       "kind": "workday",
       "name": "Intel",
       "program": "",
-      "status": "ok",
+      "status": "HTTP 429",
       "url": "https://intel.wd1.myworkdayjobs.com/wday/cxs/intel/External/jobs"
     },
     {
@@ -413,7 +413,7 @@
       "kind": "workday",
       "name": "Microchip",
       "program": "",
-      "status": "ok",
+      "status": "HTTP 429",
       "url": "https://microchiphr.wd5.myworkdayjobs.com/wday/cxs/microchiphr/External/jobs"
     },
     {
@@ -422,7 +422,7 @@
       "kind": "workday",
       "name": "GE Vernova",
       "program": "",
-      "status": "ok",
+      "status": "HTTP 429",
       "url": "https://gevernova.wd5.myworkdayjobs.com/wday/cxs/gevernova/Vernova_ExternalSite/jobs"
     },
     {
@@ -548,35 +548,43 @@
       "kind": "rss",
       "name": "Industry",
       "program": "",
-      "status": "HTTP 429",
+      "status": "ok",
       "url": "https://news.google.com/rss/search?q=%28%22Euler+Motors%22+OR+%22Exicom%22+OR+%22Okinawa%22+OR+%22Vecmocon%22+OR+%22Battery+Smart%22%29+%28intern+OR+internship%29+%28Delhi+OR+Noida+OR+Gurgaon+OR+Gurugram+OR+NCR%29+when%3A60d&hl=en-IN&gl=IN&ceid=IN%3Aen"
     },
     {
       "category": "MNC/Startup",
+      "city": "",
       "kind": "rss",
       "name": "Industry",
-      "status": "Rate limited",
+      "program": "",
+      "status": "ok",
       "url": "https://news.google.com/rss/search?q=%28%22Addverb%22+OR+%22ideaForge%22+OR+%22Havells%22%29+%28intern+OR+internship%29+%28Delhi+OR+Noida+OR+Gurgaon+OR+Gurugram+OR+NCR%29+when%3A60d&hl=en-IN&gl=IN&ceid=IN%3Aen"
     },
     {
       "category": "MNC/Startup",
+      "city": "",
       "kind": "rss",
       "name": "Industry",
-      "status": "Rate limited",
+      "program": "",
+      "status": "ok",
       "url": "https://news.google.com/rss/search?q=%28VLSI+OR+RTL+OR+Verilog+OR+ASIC+OR+FPGA%29+%28intern+OR+internship%29+%28Delhi+OR+Noida+OR+Gurgaon+OR+Gurugram+OR+NCR%29+when%3A60d&hl=en-IN&gl=IN&ceid=IN%3Aen"
     },
     {
       "category": "MNC/Startup",
+      "city": "",
       "kind": "rss",
       "name": "Industry",
-      "status": "Rate limited",
+      "program": "",
+      "status": "ok",
       "url": "https://news.google.com/rss/search?q=%28Embedded+OR+firmware+OR+hardware+OR+%22EV+startup%22%29+%28intern+OR+internship%29+%28Delhi+OR+Noida+OR+Gurgaon+OR+Gurugram+OR+NCR%29+when%3A60d&hl=en-IN&gl=IN&ceid=IN%3Aen"
     },
     {
       "category": "MNC/Startup",
+      "city": "",
       "kind": "rss",
       "name": "Industry",
-      "status": "Rate limited",
+      "program": "",
+      "status": "ok",
       "url": "https://news.google.com/rss/search?q=%28%22power+systems%22+OR+electrical%29+%28intern+OR+internship%29+%28Delhi+OR+Noida+OR+Gurgaon+OR+Gurugram+OR+NCR%29+when%3A60d&hl=en-IN&gl=IN&ceid=IN%3Aen"
     },
     {
@@ -589,5 +597,5 @@
       "url": "https://jobicy.com/?feed=job_feed&job_categories=engineering"
     }
   ],
-  "updated_at": "2026-12-20T14:14:10+00:00"
+  "updated_at": "2026-12-20T19:53:22+00:00"
 }
