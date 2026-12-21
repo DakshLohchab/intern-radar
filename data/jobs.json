@@ -13,7 +13,7 @@
       "eligibility": "📍 Location: Noida, Uttar Pradesh 🎓 Qualification: Bachelor’s in CS, IT, Electronics, Electrical, Instrumentation or Power Engineeri.",
       "first_seen": "2026-12-19T11:46:09+00:00",
       "id": "e922f51ddd7e3ff14dc517ca37d349a59dc7fd524791212132f30c79610ba7c6",
-      "last_seen": "2026-12-21T04:58:48+00:00",
+      "last_seen": "2026-12-21T14:47:27+00:00",
       "linkedin": true,
       "listed_locations": "",
       "location": "Noida",
@@ -34,38 +34,6 @@
     },
     {
       "application_note": "",
-      "apply_url": "https://news.google.com/rss/articles/CBMiygFBVV95cUxQaDM1NnFPLVgwWWNXU1dpWUhJWHZJbUg4Z1hZU0EtMVpIdGo0Ry1mZmZBOF9vZ0x0YUIzVkdodWJKRHl2b2ZKSHcyMVJMMVJMbmt3S2hOWm9lRW9OODVFSFFVNUh0NHRMalQtLWphdU12eTRIa2dnV1ZLWF96MTZVclpzdTE3Ti1yT1VUZENTUm9VTldkR2xuejVnclZxMHRYSUNzV0lBRV80TGxfZVNSYk54QmZuX1l6dWFEeE1kUEJsaGFlRW1fdHRn?oc=5",
-      "category": "MNC/Startup",
-      "cost_hostel_status": "Delhi NCR commute",
-      "deadline": null,
-      "domain_tags": [
-        "VLSI/RTL"
-      ],
-      "duration": "",
-      "eligibility": "",
-      "first_seen": "2026-12-18T04:52:39+00:00",
-      "id": "2182199ee016b47b761e434c997d5e3ba0cd05658f4d7ae1c334f903ed17159d",
-      "last_seen": "2026-12-21T04:58:48+00:00",
-      "linkedin": true,
-      "listed_locations": "",
-      "location": "Noida",
-      "match_score": 69,
-      "needs_dates": true,
-      "organization": "LinkedIn hiring post",
-      "posted_on": "2026-11-21",
-      "review": "",
-      "sort_date": "2026-11-21",
-      "source": "https://news.google.com/rss/search?q=site%3Alinkedin.com%2Fposts%2F+%28%22intern%22+OR+%22internship%22%29+%28%22VLSI%22+OR+%22embedded%22+OR+%22electrical%22+OR+%22FPGA%22%29+%28%22Delhi%22+OR+%22Noida%22+OR+%22Gurugram%22+OR+%22Gurgaon%22%29+when%3A30d&hl=en-IN&gl=IN&ceid=IN%3Aen",
-      "terms": {
-        "fees": "",
-        "hostel": "",
-        "stipend": ""
-      },
-      "title": "Online Internship/Training Program – VLSI Design Flow (RTL to GDS-II) NIELIT Centre of Excellence in Chip Design, Noida invites applications for the Online Internship/Training Program on VLSI Design Flow (RTL to GDS-II). 📅 Batch Start Date: • 01st Dec 202",
-      "zero_hostel_campus": false
-    },
-    {
-      "application_note": "",
       "apply_url": "https://nxp.myworkdayjobs.com/careers/job/Bangalore/Technical-Internship-2027_R-10066434",
       "category": "MNC/Startup",
       "cost_hostel_status": "Delhi NCR commute",
@@ -79,7 +47,7 @@
       "eligibility": "Role Summary: We are looking for a Bachelor/Master degree student with Electronics and Communication Engineering, or related field.",
       "first_seen": "2026-12-14T11:52:00+00:00",
       "id": "a576a5acc2b7b1c2387f4103e38d9b2e24190e11095b34fea40df5735474c9e2",
-      "last_seen": "2026-12-21T04:58:48+00:00",
+      "last_seen": "2026-12-21T14:47:27+00:00",
       "linkedin": false,
       "listed_locations": "Bangalore Noida",
       "location": "Noida",
@@ -305,7 +273,7 @@
       "kind": "html",
       "name": "IIT Kharagpur",
       "program": "GRISHMA",
-      "status": "ReadTimeout",
+      "status": "ok",
       "url": "https://kriti.iitkgp.ac.in/"
     },
     {
@@ -377,7 +345,7 @@
       "kind": "workday",
       "name": "NVIDIA",
       "program": "",
-      "status": "ok",
+      "status": "HTTP 429",
       "url": "https://nvidia.wd5.myworkdayjobs.com/wday/cxs/nvidia/NVIDIAExternalCareerSite/jobs"
     },
     {
@@ -386,7 +354,7 @@
       "kind": "workday",
       "name": "Intel",
       "program": "",
-      "status": "ok",
+      "status": "HTTP 429",
       "url": "https://intel.wd1.myworkdayjobs.com/wday/cxs/intel/External/jobs"
     },
     {
@@ -395,7 +363,7 @@
       "kind": "workday",
       "name": "Cadence",
       "program": "",
-      "status": "ok",
+      "status": "HTTP 429",
       "url": "https://cadence.wd1.myworkdayjobs.com/wday/cxs/cadence/External_Careers/jobs"
     },
     {
@@ -404,7 +372,7 @@
       "kind": "workday",
       "name": "Analog Devices",
       "program": "",
-      "status": "KeyError",
+      "status": "HTTP 429",
       "url": "https://analogdevices.wd1.myworkdayjobs.com/wday/cxs/analogdevices/External/jobs"
     },
     {
@@ -413,7 +381,7 @@
       "kind": "workday",
       "name": "Microchip",
       "program": "",
-      "status": "ok",
+      "status": "HTTP 429",
       "url": "https://microchiphr.wd5.myworkdayjobs.com/wday/cxs/microchiphr/External/jobs"
     },
     {
@@ -597,5 +565,5 @@
       "url": "https://jobicy.com/?feed=job_feed&job_categories=engineering"
     }
   ],
-  "updated_at": "2026-12-21T04:58:48+00:00"
+  "updated_at": "2026-12-21T14:47:27+00:00"
 }
