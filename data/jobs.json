@@ -13,7 +13,7 @@
       "eligibility": "📍 Location: Noida, Uttar Pradesh 🎓 Qualification: Bachelor’s in CS, IT, Electronics, Electrical, Instrumentation or Power Engineeri.",
       "first_seen": "2026-12-19T11:46:09+00:00",
       "id": "e922f51ddd7e3ff14dc517ca37d349a59dc7fd524791212132f30c79610ba7c6",
-      "last_seen": "2026-12-21T22:55:07+00:00",
+      "last_seen": "2026-12-22T06:17:39+00:00",
       "linkedin": true,
       "listed_locations": "",
       "location": "Noida",
@@ -47,7 +47,7 @@
       "eligibility": "Role Summary: We are looking for a Bachelor/Master degree student with Electronics and Communication Engineering, or related field.",
       "first_seen": "2026-12-14T11:52:00+00:00",
       "id": "a576a5acc2b7b1c2387f4103e38d9b2e24190e11095b34fea40df5735474c9e2",
-      "last_seen": "2026-12-21T22:55:07+00:00",
+      "last_seen": "2026-12-22T06:17:39+00:00",
       "linkedin": false,
       "listed_locations": "Bangalore Noida",
       "location": "Noida",
@@ -237,7 +237,7 @@
       "kind": "html",
       "name": "IIT Kanpur",
       "program": "SURGE",
-      "status": "ok",
+      "status": "ConnectTimeout",
       "url": "https://surge.iitk.ac.in/"
     },
     {
@@ -534,21 +534,25 @@
       "kind": "rss",
       "name": "Industry",
       "program": "",
-      "status": "HTTP 429",
+      "status": "ok",
       "url": "https://news.google.com/rss/search?q=%28VLSI+OR+RTL+OR+Verilog+OR+ASIC+OR+FPGA%29+%28intern+OR+internship%29+%28Delhi+OR+Noida+OR+Gurgaon+OR+Gurugram+OR+NCR%29+when%3A60d&hl=en-IN&gl=IN&ceid=IN%3Aen"
     },
     {
       "category": "MNC/Startup",
+      "city": "",
       "kind": "rss",
       "name": "Industry",
-      "status": "Rate limited",
+      "program": "",
+      "status": "ok",
       "url": "https://news.google.com/rss/search?q=%28Embedded+OR+firmware+OR+hardware+OR+%22EV+startup%22%29+%28intern+OR+internship%29+%28Delhi+OR+Noida+OR+Gurgaon+OR+Gurugram+OR+NCR%29+when%3A60d&hl=en-IN&gl=IN&ceid=IN%3Aen"
     },
     {
       "category": "MNC/Startup",
+      "city": "",
       "kind": "rss",
       "name": "Industry",
-      "status": "Rate limited",
+      "program": "",
+      "status": "ok",
       "url": "https://news.google.com/rss/search?q=%28%22power+systems%22+OR+electrical%29+%28intern+OR+internship%29+%28Delhi+OR+Noida+OR+Gurgaon+OR+Gurugram+OR+NCR%29+when%3A60d&hl=en-IN&gl=IN&ceid=IN%3Aen"
     },
     {
@@ -561,5 +565,5 @@
       "url": "https://jobicy.com/?feed=job_feed&job_categories=engineering"
     }
   ],
-  "updated_at": "2026-12-21T22:55:07+00:00"
+  "updated_at": "2026-12-22T06:17:39+00:00"
 }
