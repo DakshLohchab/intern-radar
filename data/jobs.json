@@ -13,7 +13,7 @@
       "eligibility": "📍 Location: Noida, Uttar Pradesh 🎓 Qualification: Bachelor’s in CS, IT, Electronics, Electrical, Instrumentation or Power Engineeri.",
       "first_seen": "2026-12-19T11:46:09+00:00",
       "id": "e922f51ddd7e3ff14dc517ca37d349a59dc7fd524791212132f30c79610ba7c6",
-      "last_seen": "2026-12-23T18:53:11+00:00",
+      "last_seen": "2026-12-24T00:06:13+00:00",
       "linkedin": true,
       "listed_locations": "",
       "location": "Noida",
@@ -58,6 +58,7 @@
       "review": "",
       "sort_date": "2026-09-07",
       "source": "https://nxp.myworkdayjobs.com/wday/cxs/nxp/careers/jobs",
+      "stale": true,
       "terms": {
         "fees": "",
         "hostel": "",
@@ -237,7 +238,7 @@
       "kind": "html",
       "name": "IIT Kanpur",
       "program": "SURGE",
-      "status": "ConnectTimeout",
+      "status": "ok",
       "url": "https://surge.iitk.ac.in/"
     },
     {
@@ -336,7 +337,7 @@
       "kind": "workday",
       "name": "NXP",
       "program": "",
-      "status": "ok",
+      "status": "HTTP 429",
       "url": "https://nxp.myworkdayjobs.com/wday/cxs/nxp/careers/jobs"
     },
     {
@@ -345,7 +346,7 @@
       "kind": "workday",
       "name": "NVIDIA",
       "program": "",
-      "status": "HTTP 429",
+      "status": "ok",
       "url": "https://nvidia.wd5.myworkdayjobs.com/wday/cxs/nvidia/NVIDIAExternalCareerSite/jobs"
     },
     {
@@ -565,5 +566,5 @@
       "url": "https://jobicy.com/?feed=job_feed&job_categories=engineering"
     }
   ],
-  "updated_at": "2026-12-23T18:53:11+00:00"
+  "updated_at": "2026-12-24T00:06:13+00:00"
 }
