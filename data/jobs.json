@@ -13,7 +13,7 @@
       "eligibility": "DRDO, Delhi, invites applications from final-year B.E./B.Tech., M.E./M.Tech.",
       "first_seen": "2026-12-25T13:27:22+00:00",
       "id": "1c9447018027a24a55af2b6f0002f3922751b14b859c1f04d7ba234b7427e0a2",
-      "last_seen": "2026-12-25T19:41:20+00:00",
+      "last_seen": "2026-12-25T23:49:11+00:00",
       "linkedin": true,
       "listed_locations": "",
       "location": "Delhi",
@@ -45,7 +45,7 @@
       "eligibility": "This role is ideal for recent B.Tech/M.Tech graduates in Electrical, Electronics, Power Electronics, o.",
       "first_seen": "2026-12-24T22:39:30+00:00",
       "id": "6277f64a6108f1800c9f74e00429d232018269d38bbb5caf7e395296323f425a",
-      "last_seen": "2026-12-25T19:41:20+00:00",
+      "last_seen": "2026-12-25T23:49:11+00:00",
       "linkedin": true,
       "listed_locations": "",
       "location": "Gurugram",
@@ -79,7 +79,7 @@
       "eligibility": "Role Summary: We are looking for a Bachelor/Master degree student with Electronics and Communication Engineering, or related field.",
       "first_seen": "2026-12-14T11:52:00+00:00",
       "id": "a576a5acc2b7b1c2387f4103e38d9b2e24190e11095b34fea40df5735474c9e2",
-      "last_seen": "2026-12-25T19:41:20+00:00",
+      "last_seen": "2026-12-25T23:49:11+00:00",
       "linkedin": false,
       "listed_locations": "Bangalore Noida",
       "location": "Noida",
@@ -269,7 +269,7 @@
       "kind": "html",
       "name": "IIT Kanpur",
       "program": "SURGE",
-      "status": "ConnectTimeout",
+      "status": "ok",
       "url": "https://surge.iitk.ac.in/"
     },
     {
@@ -305,7 +305,7 @@
       "kind": "html",
       "name": "IIT Kharagpur",
       "program": "GRISHMA",
-      "status": "ok",
+      "status": "ConnectTimeout",
       "url": "https://kriti.iitkgp.ac.in/"
     },
     {
@@ -597,5 +597,5 @@
       "url": "https://jobicy.com/?feed=job_feed&job_categories=engineering"
     }
   ],
-  "updated_at": "2026-12-25T19:41:20+00:00"
+  "updated_at": "2026-12-25T23:49:11+00:00"
 }
