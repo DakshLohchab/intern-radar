@@ -2,38 +2,6 @@
   "jobs": [
     {
       "application_note": "",
-      "apply_url": "https://news.google.com/rss/articles/CBMiuwFBVV95cUxNb2pUX2VURnk2bnVScTVTX2tSQmpnNHNmczV6NnlFcUFqd3BsQlpZbW5nM003cWVRQUlZZWpIM0s2aDQxLVh2Ym1wc0t3XzgzamdBd00zLVBtejkwWkVpbWIwMmR0OUoxajZUekYyWXlFR0JDWmVKWWlvWTZQQXZfei1xc01xUWVhaFlTSUZFYnZLNTVrZVJpVldIQUtkSW9iakNaTUc2Nk5udWRuUnJicTVJQncweVI3WFVv?oc=5",
-      "category": "MNC/Startup",
-      "cost_hostel_status": "Delhi NCR commute",
-      "deadline": null,
-      "domain_tags": [
-        "Power/EE"
-      ],
-      "duration": "",
-      "eligibility": "📍 Location: Noida, Uttar Pradesh 🎓 Qualification: Bachelor’s in CS, IT, Electronics, Electrical, Instrumentation or Power Engineeri.",
-      "first_seen": "2026-12-19T11:46:09+00:00",
-      "id": "e922f51ddd7e3ff14dc517ca37d349a59dc7fd524791212132f30c79610ba7c6",
-      "last_seen": "2026-12-24T22:39:30+00:00",
-      "linkedin": true,
-      "listed_locations": "",
-      "location": "Noida",
-      "match_score": 69,
-      "needs_dates": true,
-      "organization": "LinkedIn hiring post",
-      "posted_on": "2026-12-16",
-      "review": "",
-      "sort_date": "2026-12-16",
-      "source": "https://news.google.com/rss/search?q=site%3Alinkedin.com%2Fposts%2F+%28%22intern%22+OR+%22internship%22%29+%28%22VLSI%22+OR+%22embedded%22+OR+%22electrical%22+OR+%22FPGA%22%29+%28%22Delhi%22+OR+%22Noida%22+OR+%22Gurugram%22+OR+%22Gurgaon%22%29+when%3A30d&hl=en-IN&gl=IN&ceid=IN%3Aen",
-      "terms": {
-        "fees": "",
-        "hostel": "",
-        "stipend": ""
-      },
-      "title": "🚀 Hiring Alert | Emerson – Intern, Technology Emerson is hiring interns for its technology and industrial automation team in Noida. 📍 Location: Noida, Uttar Pradesh 🎓 Qualification: Bachelor’s in CS, IT, Electronics, Electrical, Instrumentation or Power Engine",
-      "zero_hostel_campus": false
-    },
-    {
-      "application_note": "",
       "apply_url": "https://news.google.com/rss/articles/CBMiuwFBVV95cUxNTHVBWFVPUXBpd2ZJbW1tMUZ4RTRHM1A1bVUxeWR0SU5FR1p1aGZtRkhVQWtUbFdlZ3A4bWpESzY4VEtkVGl0azNGeG45aG9vUzl3b2hDX3Rpem9JcUJkZ3gxU1BpVVpLWGFDdU1rQWFnV1UwQjBfamwycXJXeElhU2dibEFDakw3a05fam5nNTVlZ2xFcHJPRTdFQUlMSWFsTy05OGdoT1RaZ3Q5cWNtSmJMMDdmcnF3c0JF?oc=5",
       "category": "MNC/Startup",
       "cost_hostel_status": "Delhi NCR commute",
@@ -45,7 +13,7 @@
       "eligibility": "This role is ideal for recent B.Tech/M.Tech graduates in Electrical, Electronics, Power Electronics, o.",
       "first_seen": "2026-12-24T22:39:30+00:00",
       "id": "6277f64a6108f1800c9f74e00429d232018269d38bbb5caf7e395296323f425a",
-      "last_seen": "2026-12-24T22:39:30+00:00",
+      "last_seen": "2026-12-25T05:30:14+00:00",
       "linkedin": true,
       "listed_locations": "",
       "location": "Gurugram",
@@ -79,7 +47,7 @@
       "eligibility": "Role Summary: We are looking for a Bachelor/Master degree student with Electronics and Communication Engineering, or related field.",
       "first_seen": "2026-12-14T11:52:00+00:00",
       "id": "a576a5acc2b7b1c2387f4103e38d9b2e24190e11095b34fea40df5735474c9e2",
-      "last_seen": "2026-12-24T22:39:30+00:00",
+      "last_seen": "2026-12-25T05:30:14+00:00",
       "linkedin": false,
       "listed_locations": "Bangalore Noida",
       "location": "Noida",
@@ -269,7 +237,7 @@
       "kind": "html",
       "name": "IIT Kanpur",
       "program": "SURGE",
-      "status": "ok",
+      "status": "ConnectTimeout",
       "url": "https://surge.iitk.ac.in/"
     },
     {
@@ -548,43 +516,35 @@
       "kind": "rss",
       "name": "Industry",
       "program": "",
-      "status": "ok",
+      "status": "HTTP 429",
       "url": "https://news.google.com/rss/search?q=%28%22Euler+Motors%22+OR+%22Exicom%22+OR+%22Okinawa%22+OR+%22Vecmocon%22+OR+%22Battery+Smart%22%29+%28intern+OR+internship%29+%28Delhi+OR+Noida+OR+Gurgaon+OR+Gurugram+OR+NCR%29+when%3A60d&hl=en-IN&gl=IN&ceid=IN%3Aen"
     },
     {
       "category": "MNC/Startup",
-      "city": "",
       "kind": "rss",
       "name": "Industry",
-      "program": "",
-      "status": "ok",
+      "status": "Rate limited",
       "url": "https://news.google.com/rss/search?q=%28%22Addverb%22+OR+%22ideaForge%22+OR+%22Havells%22%29+%28intern+OR+internship%29+%28Delhi+OR+Noida+OR+Gurgaon+OR+Gurugram+OR+NCR%29+when%3A60d&hl=en-IN&gl=IN&ceid=IN%3Aen"
     },
     {
       "category": "MNC/Startup",
-      "city": "",
       "kind": "rss",
       "name": "Industry",
-      "program": "",
-      "status": "ok",
+      "status": "Rate limited",
       "url": "https://news.google.com/rss/search?q=%28VLSI+OR+RTL+OR+Verilog+OR+ASIC+OR+FPGA%29+%28intern+OR+internship%29+%28Delhi+OR+Noida+OR+Gurgaon+OR+Gurugram+OR+NCR%29+when%3A60d&hl=en-IN&gl=IN&ceid=IN%3Aen"
     },
     {
       "category": "MNC/Startup",
-      "city": "",
       "kind": "rss",
       "name": "Industry",
-      "program": "",
-      "status": "ok",
+      "status": "Rate limited",
       "url": "https://news.google.com/rss/search?q=%28Embedded+OR+firmware+OR+hardware+OR+%22EV+startup%22%29+%28intern+OR+internship%29+%28Delhi+OR+Noida+OR+Gurgaon+OR+Gurugram+OR+NCR%29+when%3A60d&hl=en-IN&gl=IN&ceid=IN%3Aen"
     },
     {
       "category": "MNC/Startup",
-      "city": "",
       "kind": "rss",
       "name": "Industry",
-      "program": "",
-      "status": "ok",
+      "status": "Rate limited",
       "url": "https://news.google.com/rss/search?q=%28%22power+systems%22+OR+electrical%29+%28intern+OR+internship%29+%28Delhi+OR+Noida+OR+Gurgaon+OR+Gurugram+OR+NCR%29+when%3A60d&hl=en-IN&gl=IN&ceid=IN%3Aen"
     },
     {
@@ -597,5 +557,5 @@
       "url": "https://jobicy.com/?feed=job_feed&job_categories=engineering"
     }
   ],
-  "updated_at": "2026-12-24T22:39:30+00:00"
+  "updated_at": "2026-12-25T05:30:14+00:00"
 }
