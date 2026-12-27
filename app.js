@@ -97,9 +97,10 @@ function jobCard(j){
     <div class="jobhead">${brand}<div><p>${esc(j.organization)} · ${esc(j.category)}</p><h3>${esc(j.title)}</h3></div>
     <button class="save" data-save="${esc(j.id)}" aria-pressed="${isSaved}" aria-label="${isSaved?"Unsave":"Save"} ${esc(j.title)}">${icon("save")}</button></div>
     <div class="meta"><span>${icon("pin")}${esc(j.location)}</span><span>${icon("calendar")}${j.deadline?"Apply by "+date(j.deadline):"Deadline not stated"}</span>
-    <span>${icon("clock")}${j.posted_on?"Posted "+date(j.posted_on):"Found "+date(j.first_seen)}</span></div>
+    <span>${icon("clock")}${j.posted_on?(j.publication_source?"Posted ":"Reported ")+date(j.posted_on):"Found "+date(j.first_seen)}</span></div>
     ${j.application_note?`<p class="apply-note">${esc(j.application_note)}</p>`:""}
     <div class="jobfoot"><div class="tags">
+    ${j.alert_status?`<span class="tag ${j.alert_status==="Fresh"?"green":"warm"}">${j.alert_status==="Fresh"?"Posted within 7 days":"Review only · "+esc(j.alert_status)}</span>`:""}
     ${j.stale?'<span class="tag warm">Source unavailable</span>':""}
     ${j.needs_dates?`<span class="tag warm">${icon("info")}Schedule to verify</span>`:`<span class="tag green">${j.match_score}/100 match</span>`}
     ${j.domain_tags.map(t=>`<span class="tag">${esc(t)}</span>`).join("")}
@@ -125,7 +126,7 @@ function empty(title,info,clear=false){
 function sourceCard(s){
   const u=new URL(s.url);
   const label=u.searchParams.get("q")||u.hostname+((s.kind==="html"||s.kind==="aicte")?u.pathname:"");
-  return `<div class="source"><div><a ${link(s.url)}>${esc(s.name)} · ${esc(s.kind.toUpperCase())} ${icon("arrow")}</a><small>${esc(label)}</small></div><span class="tag ${s.status==="ok"?"green":"warm"}">${s.status==="ok"?"Checked":esc(s.status==="ValueError"?"Unreadable":s.status)}</span></div>`;
+  return `<div class="source"><div><a ${link(s.url)}>${esc(s.name)} · ${esc(s.kind.toUpperCase())} ${icon("arrow")}</a><small>${esc(label)}${s.found!=null?` · ${esc(s.found)} found · ${esc(s.matched)} matched · ${esc(s.fresh)} fresh`:""}</small></div><span class="tag ${s.status==="ok"?"green":"warm"}">${s.status==="ok"?"Checked":esc(s.status==="ValueError"?"Unreadable":s.status)}</span></div>`;
 }
 function render(){
   if(!data)return;
@@ -137,8 +138,8 @@ function render(){
   const filter=j=>(!chosen.Category||j.category===chosen.Category)&&(!chosen.Domain||j.domain_tags.includes(chosen.Domain))&&
     (!chosen.Location||(chosen.Location==="Zero-Hostel Campus"?j.zero_hostel_campus:j.location.split(", ").includes(chosen.Location)))&&
     [j.organization,j.title,j.category,j.location,j.domain_tags?.join(" "),j.name,j.program,j.city,j.linkedin?"LinkedIn":"",j.application_note,sources?decodeURIComponent(j.url).replaceAll("+"," "):""].join(" ").toLowerCase().includes(q);
-  let rows=(sources?data.sources:jobs).filter(j=>filter(j)&&(view!=="saved"||saved.has(j.id)));
-  const label=sources?"Sources":view==="saved"?"Saved opportunities":"Opportunities";
+  let rows=(sources?data.sources:view==="review"?data.review:view==="saved"?jobs:data.jobs).filter(j=>filter(j)&&(view!=="saved"||saved.has(j.id)));
+  const label=sources?"Sources":view==="review"?"Review only":view==="saved"?"Saved opportunities":"Opportunities";
   $("heading").innerHTML=`${label} <b>${rows.length}</b>`;
   $("programs").innerHTML="";
   if(sources){
@@ -147,7 +148,7 @@ function render(){
   }
   const filtered=!!q||Object.keys(chosen).length>0;
   if(!rows.length){
-    $("results").innerHTML=filtered?empty("No results for these filters","Try another location, domain or search term.",true):view==="saved"?empty("No saved opportunities","Use the bookmark on a listing to save it on this device."):empty("No confirmed openings yet","Check the official programs below. New matches appear after each scan.");
+    $("results").innerHTML=filtered?empty("No results for these filters","Try another location, domain or search term.",true):view==="saved"?empty("No saved opportunities","Use the bookmark on a listing to save it on this device."):view==="review"?empty("No leads awaiting review","Undated or older matches appear here."):empty("No verified fresh matches","Check Review for older or undated leads. Only verified postings up to seven days old qualify for Telegram.");
   } else {
     rows.sort((a,b)=>sort==="Best match"?b.match_score-a.match_score:sort==="Deadline first"?(a.deadline||"9999").localeCompare(b.deadline||"9999"):(b.sort_date||b.first_seen).localeCompare(a.sort_date||a.first_seen));
     const active=rows.filter(j=>!j.needs_dates), leads=rows.filter(j=>j.needs_dates);
@@ -157,7 +158,7 @@ function render(){
     $("order").onchange=e=>{sort=e.target.value;render()};
   }
   if(view==="all"&&!filtered){
-    const portals=data.sources.filter(s=>s.program);
+    const portals=data.sources.filter(s=>s.program&&s.kind!=="web");
     if(portals.length)$("programs").innerHTML=`<div class="heading"><h2>Program watchlist</h2><span id="watchnote">Official portals · openings unconfirmed</span></div><div class="grid">${portals.map(programCard).join("")}</div>`;
   }
 }
@@ -179,6 +180,14 @@ async function load(){
     }
     if(!snapshot)throw Error();
     data={review:[],...snapshot};
+    // A cached or pre-upgrade scan may include now-expired jobs.
+    const day=new Intl.DateTimeFormat("sv-SE",{timeZone:"Asia/Kolkata"}).format(new Date());
+    data.jobs=data.jobs.filter(j=>{
+      const age=(Date.parse(day)-Date.parse(j.posted_on))/86400000;
+      if(j.alert_status==="Fresh"&&age>=0&&age<=7&&(!j.deadline||j.deadline>=day))return true;
+      data.review.push({...j,alert_status:"Needs fresh verification"});
+      return false;
+    });
     $("updated").innerHTML=icon("clock")+"Last updated "+(data.updated_at?date(data.updated_at,true)+" IST":"pending");
     $("health").textContent=`${data.sources.filter(s=>s.status==="ok").length}/${data.sources.length} source checks passed ↗`;
     render();

@@ -6,6 +6,7 @@ import io
 import ipaddress
 import json
 import logging
+import os
 import re
 import socket
 import time
@@ -19,7 +20,7 @@ import requests
 from bs4 import BeautifulSoup
 from pypdf import PdfReader
 
-from .rules import INTERN, NCR, Notice, clean
+from .rules import DATE, INTERN, NCR, Notice, clean, deadline
 from .sources import COMPANIES, INDUSTRY, PSUS, SOURCES
 
 log = logging.getLogger(__name__)
@@ -79,14 +80,145 @@ def visible(doc):
     return (text if len(text) > 90 else clean(doc.get_text(" ", strip=True)))[:80000]
 
 
+def pdf_text(data):
+    reader = PdfReader(io.BytesIO(data))
+    return clean(" ".join(page.extract_text() or "" for page in reader.pages[:10]))[
+        :80000
+    ]
+
+
 def detail(url):
     final, data = download(url)
     if data.startswith(b"%PDF"):
-        reader = PdfReader(io.BytesIO(data))
-        return clean(" ".join(page.extract_text() or "" for page in reader.pages[:10]))[
-            :80000
-        ], final
-    return visible(soup(data)), final
+        return pdf_text(data), final
+    doc = soup(data)
+    extra = ""
+    if urlsplit(final).hostname in ("drdo.gov.in", "www.drdo.gov.in"):
+        for link in doc.select("main a[href], article a[href], [role=main] a[href]"):
+            pdf = urljoin(final, link["href"])
+            if urlsplit(pdf).path.lower().endswith(".pdf") and urlsplit(
+                pdf
+            ).hostname in ("drdo.gov.in", "www.drdo.gov.in"):
+                try:
+                    extra = " " + pdf_text(download(pdf)[1])
+                except Exception:
+                    log.warning("DRDO PDF unavailable")
+                break
+    return visible(doc) + extra, final
+
+
+def published(text):
+    """Accept only explicit publication labels. Multiple different dates are ambiguous."""
+    values = set()
+    for match in re.finditer(
+        rf"\b(?:published date|publication date|date of (?:publication|issue|advertisement)|"
+        rf"advertisement date|posted(?: on)?|published(?: on)?|issued on)\s*[:–-]?\s*({DATE})",
+        text,
+        re.I,
+    ):
+        day = deadline("Deadline " + match[1])
+        if day:
+            values.add(day.isoformat())
+    return next(iter(values)) if len(values) == 1 else ""
+
+
+def structured(doc):
+    """Extract JobPosting records, including schema.org @graph containers."""
+
+    def walk(obj):
+        if isinstance(obj, list):
+            for item in obj:
+                yield from walk(item)
+        if isinstance(obj, dict):
+            if obj.get("@type") == "JobPosting":
+                yield obj
+            for key in ("@graph", "itemListElement", "item", "mainEntity"):
+                if key in obj:
+                    yield from walk(obj[key])
+
+    for tag in doc.select('script[type="application/ld+json"]'):
+        try:
+            yield from walk(json.loads(tag.get_text()))
+        except ValueError:
+            continue
+
+
+def listing(s, url, data, fallback):
+    doc = soup(data)
+    items = list(structured(doc))
+    if len(items) > 1:
+        return
+    if items:
+        item = items[0]
+        title = clean(item.get("title") or fallback)
+        if s.org == "Internshala" and not INTERN.search(title):
+            title += " Internship"
+        employer = item.get("hiringOrganization") or {}
+        locations = item.get("jobLocation") or []
+        if isinstance(locations, dict):
+            locations = [locations]
+        places = []
+        for place in locations:
+            addr = place.get("address", {})
+            if isinstance(addr, dict):
+                places.extend(
+                    str(addr.get(k) or "") for k in ("addressLocality", "addressRegion")
+                )
+        text = html_text(item.get("description"))
+        end = posting_day(item.get("validThrough"))
+        if end:
+            text += " Deadline " + end
+        return Notice(
+            s,
+            title,
+            url,
+            text,
+            clean(" ".join(places)),
+            employer.get("name", "") if isinstance(employer, dict) else "",
+            posted_on=posting_day(item.get("datePosted")),
+        )
+    body = visible(doc)
+    if len(body) < 90 or not INTERN.search(body):
+        return
+    return Notice(s, fallback, url, body, posted_on=published(body[:1800]))
+
+
+def careers(s):
+    base, data = download(s.url)
+    doc = soup(data)
+    links = {}
+    for a in doc.select("a[href]"):
+        url = urljoin(base, a["href"]).split("#")[0].split("?")[0]
+        if urlsplit(url).hostname != urlsplit(base).hostname:
+            continue
+        if s.org == "Internshala":
+            if "/internship/detail/" not in url:
+                continue
+        elif "/job/" not in url or not INTERN.search(clean(a.get_text(" "))):
+            continue
+        title = clean(a.get_text(" ")) or "Internship"
+        if not INTERN.search(title):
+            title += " Internship"
+        links.setdefault(url, title)
+    if not links:
+        raise ValueError("no readable listing links")
+    count = 0
+    for i, (url, title) in enumerate(list(links.items())[:8]):
+        if i:
+            time.sleep(1)
+        try:
+            final, page = download(url)
+            row = listing(s, final, page, title)
+            if row:
+                count += 1
+                yield row
+        except requests.HTTPError as exc:
+            if exc.response.status_code in (403, 429):
+                raise
+        except (ValueError, TypeError, AttributeError, requests.RequestException):
+            log.warning("%s detail unreadable", s.org)
+    if not count:
+        raise ValueError("no readable listing details")
 
 
 def official(s):
@@ -117,7 +249,13 @@ def official(s):
             ),
             "",
         )
-        yield Notice(s, f"{s.org} · {s.program} 2027", urljoin(base, link), body)
+        yield Notice(
+            s,
+            f"{s.org} · {s.program} 2027",
+            urljoin(base, link),
+            body,
+            posted_on=published(body),
+        )
     visited = set()
     for a in doc.select("a[href]"):
         href = a["href"].strip()
@@ -138,6 +276,11 @@ def official(s):
         )
         if not INTERN.search(title) or url in visited or url == base:
             continue
+        if s.category == "DRDO" and context:
+            # The list contains dates and advertisement numbers, not just titles.
+            title = re.split(r"Advertisement No|Published Date", title, flags=re.I)[
+                0
+            ].strip()
         if re.search(r"\b20(?:0\d|1\d|2[0-689])\b", title) and "2027" not in title:
             continue
         if re.search(
@@ -151,7 +294,10 @@ def official(s):
         visited.add(url)
         try:
             extra, final = detail(url)
-            yield Notice(s, title[:260], final, context + " " + extra)
+            text = context + " " + extra
+            if s.category == "DRDO":
+                text = re.sub(r"End Date", "Deadline", text, flags=re.I)
+            yield Notice(s, title[:260], final, text, posted_on=published(text))
         except Exception as exc:
             log.warning("%s detail unavailable (%s)", s.org, type(exc).__name__)
             if context and "2027" in context:
@@ -403,17 +549,66 @@ def workday(s):
                     info.get("externalUrl") or public + path,
                     text,
                     " ".join(locations),
-                    posted_on=posting_day(
-                        info.get("datePosted") or info.get("startDate")
-                    ),
+                    posted_on=posting_day(info.get("datePosted")),
                 )
             except Exception as exc:
                 log.warning("%s listing unavailable (%s)", s.org, type(exc).__name__)
 
 
+def web_search(s):
+    """Optional public web index. Never use snippets or indexing time as evidence."""
+    response = requests.get(
+        "https://api.search.brave.com/res/v1/web/search",
+        params={"q": s.program, "country": "IN", "freshness": "pw", "count": 10},
+        headers={"X-Subscription-Token": os.environ["BRAVE_SEARCH_API_KEY"]},
+        timeout=(5, 12),
+        allow_redirects=False,
+    )
+    response.raise_for_status()
+    results = response.json().get("web", {}).get("results", [])
+    attempted = set()
+    readable = 0
+    for item in results:
+        url = item.get("url", "")
+        host = urlsplit(url).hostname
+        if not host or host in attempted or not url.startswith("https://"):
+            continue
+        if len(attempted) >= 4:
+            break
+        attempted.add(host)
+        try:
+            final, data = download(url)
+            if data.startswith(b"%PDF"):
+                if not host.endswith((".gov.in", ".nic.in")):
+                    continue
+                body = pdf_text(data)
+                notice = Notice(
+                    s,
+                    clean(item.get("title")),
+                    final,
+                    body,
+                    organization=host,
+                    posted_on=published(body),
+                )
+            else:
+                doc = soup(data)
+                if not list(structured(doc)):
+                    continue
+                notice = listing(s, final, data, clean(item.get("title")))
+            if notice:
+                readable += 1
+                yield notice
+        except Exception as exc:
+            log.warning("Web listing skipped (%s)", type(exc).__name__)
+    if attempted and not readable:
+        raise ValueError("no verifiable detail pages")
+
+
 def collect(s):
     reader = {
         "aicte": aicte,
+        "careers": careers,
+        "web": web_search,
         "workday": workday,
         "greenhouse": board,
         "lever": board,
@@ -445,16 +640,25 @@ def collect(s):
 def collect_all(sources=SOURCES):
     # Space out shared Workday infrastructure even when tenants have different hosts.
     groups = {}
+    # Change tenant priority on each two-hour slot so one employer cannot
+    # always consume a shared rate limit before the others get checked.
     for source in sources:
         group = "workday" if source.kind == "workday" else urlsplit(source.url).hostname
         groups.setdefault(group, []).append(source)
 
+    if "workday" in groups:
+        tenants = groups["workday"]
+        start = int(time.time() // 7200) % len(tenants)
+        groups["workday"] = tenants[start:] + tenants[:start]
+
     def per_host(group):
+        started = time.monotonic()
         limited = set()
         records = []
         for i, s in enumerate(group):
             host = urlsplit(s.url).hostname
-            if host in limited:
+            exhausted = time.monotonic() - started > 480
+            if host in limited or exhausted:
                 records.append(
                     (
                         [],
@@ -463,15 +667,19 @@ def collect_all(sources=SOURCES):
                             category=s.category,
                             url=s.url,
                             kind=s.kind,
-                            status="Rate limited",
+                            status=(
+                                "Time budget"
+                                if exhausted
+                                else "Skipped after HTTP block"
+                            ),
                         ),
                     )
                 )
                 continue
             if i:
-                time.sleep(3 if s.kind == "rss" else 2 if s.kind == "workday" else 1)
+                time.sleep(3 if s.kind == "rss" else 6 if s.kind == "workday" else 1)
             rows, meta = collect(s)
-            if meta["status"] == "HTTP 429":
+            if meta["status"] in ("HTTP 429", "HTTP 403"):
                 limited.add(host)
             records.append((rows, meta))
         return records

@@ -23,7 +23,7 @@ TITLE = "FPGA Intern – Summer 2027"
 
 
 def role(title=TITLE, text="Apply by 1 April 2027", location="Noida"):
-    return Notice(ORG, title, URL, text, location)
+    return Notice(ORG, title, URL, text, location, posted_on=TODAY.isoformat())
 
 
 def campus(terms, city="Kanpur"):
@@ -239,6 +239,7 @@ class State(TestCase):
         self.addCleanup(folder.cleanup)
         self.enterContext(patch.object(scraper, "DATA", Path(folder.name)))
         self.enterContext(patch.dict(os.environ, {}, clear=True))
+        self.enterContext(patch.object(scraper, "current_day", return_value=TODAY))
         self.meta = dict(name="Test", url=URL, status="ok")
 
     def test_persistence(self):
@@ -280,6 +281,7 @@ class State(TestCase):
         fresh = role("RTL intern")
         fresh.posted_on = "2027-01-15"
         unknown = role("Embedded systems intern")
+        unknown.posted_on = ""
         matches = scraper.scan([([old, unknown, fresh], self.meta)], NOW)
         self.assertEqual(
             [job["title"] for job in matches], [fresh.title, unknown.title, old.title]

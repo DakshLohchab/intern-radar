@@ -4,13 +4,14 @@ import argparse
 import json
 import logging
 import time
-from datetime import UTC, datetime, timedelta
+from datetime import UTC, date, datetime, timedelta
 from pathlib import Path
 from zoneinfo import ZoneInfo
 
 import notifier
 from scrapers.fetch import collect_all
-from scrapers.rules import END, assess
+from scrapers.freshness import decision, today as current_day
+from scrapers.rules import END, assess, identity
 from scrapers.verify import summarize
 
 DATA = Path(__file__).resolve().parent / "data"
@@ -38,30 +39,75 @@ def scan(results, now):
     snapshot = read("jobs.json", {"jobs": []})
     previous = {j["id"]: j for j in snapshot["jobs"] + snapshot.get("review", [])}
     current, sources = {}, []
+    history = snapshot.get("lead_history", {})
+    pending = []
     for notices, source in results:
         sources.append(source)
-        for n in notices:
+        source.update(found=len(notices), matched=0, fresh=0)
+        for notice in notices:
+            pending.append((notice, source))
+    # Persist minimal identifiers before assessment. Never persist raw page text.
+    for n, _ in pending:
+        try:
+            key = identity(n.url, n.title)
+        except (ValueError, TypeError, AttributeError):
+            continue
+        entry = history.setdefault(
+            key, {"first_seen": previous.get(key, {}).get("first_seen", stamp)}
+        )
+        entry.update(last_seen=stamp, state="Pending")
+        if n.source.kind != "rss" and n.posted_on:
             try:
-                job = assess(n, today)
-                if not job:
-                    continue
-                key = job["id"]
-                if key in current:
-                    continue
-                old = previous.get(key, {})
-                job.update(
-                    posted_on=job.get("posted_on") or old.get("posted_on"),
-                    first_seen=old.get("first_seen", stamp),
-                    last_seen=stamp,
-                    review=old.get("review") or summarize(n),
-                )
-                current[key] = job
-            except Exception as exc:
-                logging.warning(
-                    "Skipped malformed %s notice (%s)",
-                    source["name"],
-                    type(exc).__name__,
-                )
+                published = date.fromisoformat(n.posted_on)
+                if published <= today:
+                    original = entry.setdefault("original_date", published.isoformat())
+                    if original != published.isoformat():
+                        entry["conflict"] = True
+            except (TypeError, ValueError):
+                pass
+    cutoff = (now - timedelta(days=45)).isoformat(timespec="seconds")
+    history = {k: v for k, v in history.items() if v["last_seen"] >= cutoff}
+    save("jobs.json", {**snapshot, "lead_history": history})
+    summaries_left = 5
+    for n, source in pending:
+        try:
+            entry = history[identity(n.url, n.title)]
+            entry["state"] = "Profile or availability filter"
+            job = assess(n, today)
+            if not job:
+                continue
+            key = job["id"]
+            old = previous.get(key, {})
+            source["matched"] += 1
+            evidence = "" if n.source.kind == "rss" else n.source.kind
+            job.update(
+                publication_source=evidence if job.get("posted_on") else "",
+                date_conflict=bool(entry.get("conflict"))
+                or bool(
+                    job.get("posted_on")
+                    and job["posted_on"]
+                    > datetime.fromisoformat(entry["first_seen"])
+                    .astimezone(IST)
+                    .date()
+                    .isoformat()
+                ),
+                first_seen=entry["first_seen"],
+                last_seen=stamp,
+                review=old.get("review", ""),
+            )
+            state = decision(job, today)
+            source["fresh"] += int(state == "Fresh")
+            if key in current and decision(current[key], today) == "Fresh":
+                continue
+            entry["state"] = state
+            if state == "Fresh" and not job["review"] and summaries_left:
+                summaries_left -= 1
+                job["review"] = summarize(n)
+            current[key] = job
+        except Exception as exc:
+            logging.warning(
+                "Skipped malformed %s notice (%s)", source["name"], type(exc).__name__
+            )
     # Briefly retain a previously active result when its source cannot be read.
     offline = {s["url"] for s in sources if s["status"] != "ok"}
     for key, old in previous.items():
@@ -72,6 +118,9 @@ def scan(results, now):
         if now - datetime.fromisoformat(old["last_seen"]) < timedelta(days=3):
             current[key] = dict(old, stale=True)
     for job in current.values():
+        job["alert_status"] = decision(job, today)
+        if job["id"] in history:
+            history[job["id"]]["state"] = job["alert_status"]
         found = (
             datetime.fromisoformat(job["first_seen"]).astimezone(IST).date().isoformat()
         )
@@ -86,7 +135,18 @@ def scan(results, now):
         ),
         reverse=True,
     )
-    save("jobs.json", dict(updated_at=stamp, jobs=jobs, review=[], sources=sources))
+    fresh = [j for j in jobs if j["alert_status"] == "Fresh"]
+    review = [j for j in jobs if j["alert_status"] != "Fresh"]
+    save(
+        "jobs.json",
+        dict(
+            updated_at=stamp,
+            jobs=fresh,
+            review=review,
+            sources=sources,
+            lead_history=history,
+        ),
+    )
     logging.info(
         "%d/%d source checks succeeded. %d active matches.",
         len(sources) - len(offline),
@@ -105,7 +165,7 @@ def reserve(jobs):
         )
         return claims
     for job in jobs:
-        if job["id"] not in seen and not job.get("stale"):
+        if job["id"] not in seen and decision(job, current_day()) == "Fresh":
             seen.add(job["id"])
             claims.append(job["id"])
     save("seen_ids.json", sorted(seen))
@@ -121,6 +181,10 @@ def deliver(claims):
             continue
         if i:
             time.sleep(1.1)
+        if decision(jobs[key], current_day()) != "Fresh":
+            seen.discard(key)
+            save("seen_ids.json", sorted(seen))
+            continue
         state = notifier.send(jobs[key])
         if state == "accepted":
             logging.info("Telegram accepted alert %s", key)
@@ -149,7 +213,8 @@ def main():
         args.deliver.unlink()
         deliver(claims)
         return
-    jobs = scan(collect_all(), datetime.now(UTC))
+    results = list(collect_all())
+    jobs = scan(results, datetime.now(UTC))
     claims = reserve(jobs)
     if args.reserve:
         args.reserve.write_text(json.dumps(claims))

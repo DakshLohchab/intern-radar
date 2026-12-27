@@ -1,5 +1,6 @@
 """Public endpoints and stable program links. No logins or private job feeds."""
 
+import os
 from dataclasses import dataclass
 from urllib.parse import urlencode
 
@@ -114,7 +115,49 @@ for org, tenant, cluster, board in [
         )
     )
 
+# Public notices and employer job pages. Login-only pages never count as matches.
+SOURCES.extend(
+    [
+        Source("DRDO", "DRDO", "https://drdo.gov.in/drdo/en/offerings/vacancies"),
+        Source(
+            "DRDO", "DRDO", "https://drdo.gov.in/drdo/en/offerings/vacancies?page=1"
+        ),
+        Source("MeitY", INDUSTRY, "https://intern.meity.gov.in/"),
+        Source("C-DOT", INDUSTRY, "https://paid-internship.cdot.in/"),
+        Source("BEL", "PSU", "https://bel-india.in/job-notifications/"),
+        Source("SECI", "PSU", "https://www.seci.co.in/jobs"),
+        Source("RailTel", "PSU", "https://www.railtel.in/current-job-openings.html"),
+        Source(
+            "Synopsys",
+            INDUSTRY,
+            "https://careers.synopsys.com/location/india-jobs/44408/1269750/2/1",
+            kind="careers",
+        ),
+        Source(
+            "Arm",
+            INDUSTRY,
+            "https://careers.arm.com/en/search-jobs?k=intern&l=India",
+            kind="careers",
+        ),
+    ]
+)
+for subject in ("embedded-systems", "electronics", "electrical-engineering", "vlsi"):
+    for city in ("delhi", "noida", "gurgaon"):
+        SOURCES.append(
+            Source(
+                "Internshala",
+                INDUSTRY,
+                f"https://internshala.com/internships/{subject}-internship-in-{city}/",
+                kind="careers",
+            )
+        )
+
 COMPANIES = [
+    "Marvell",
+    "Broadcom",
+    "Keysight",
+    "Arm",
+    "Silicon Labs",
     "Texas Instruments",
     "Qualcomm",
     "AMD",
@@ -148,8 +191,10 @@ LABS = ["SSPL", "SAG", "INMAS", "DIPAS", "ISSA", "CFEES", "DTRL", "LASTEC"]
 PSUS = [s.org for s in SOURCES if s.category == "PSU"] + ["PGCIL", "POSOCO"]
 
 
-def news(label, category, query, days=60):
-    params = urlencode(dict(q=query + f" when:{days}d", hl="en-IN", gl="IN", ceid="IN:en"))
+def news(label, category, query, days=7):
+    params = urlencode(
+        dict(q=query + f" when:{days}d", hl="en-IN", gl="IN", ceid="IN:en")
+    )
     SOURCES.append(
         Source(
             label, category, "https://news.google.com/rss/search?" + params, kind="rss"
@@ -161,11 +206,14 @@ def news(label, category, query, days=60):
 for keywords in [
     '("VLSI" OR "embedded" OR "electrical" OR "FPGA")',
     '(RTL OR Verilog OR ASIC OR firmware OR hardware OR "power electronics")',
-    '(electronics OR electrical OR embedded OR VLSI) (resume OR CV OR email)',
+    "(electronics OR electrical OR embedded OR VLSI) (resume OR CV OR email)",
 ]:
-    news("LinkedIn", INDUSTRY,
-         f'site:linkedin.com/posts/ ("intern" OR "internship") {keywords} ("Delhi" OR "Noida" OR "Gurugram" OR "Gurgaon")',
-         days=30)
+    news(
+        "LinkedIn",
+        INDUSTRY,
+        f'site:linkedin.com/posts/ ("intern" OR "internship") {keywords} ("Delhi" OR "Noida" OR "Gurugram" OR "Gurgaon")',
+        days=7,
+    )
 
 news(
     "Academic",
@@ -210,3 +258,70 @@ SOURCES.append(
         kind="rss",
     )
 )
+
+for domain in (
+    "internshala.com",
+    "unstop.com",
+    "wellfound.com",
+    "in.indeed.com",
+    "naukri.com",
+    "linkedin.com/jobs",
+    "myworkdayjobs.com",
+    "jobs.lever.co",
+    "job-boards.greenhouse.io",
+    "jobs.smartrecruiters.com",
+    "gov.in",
+    "nic.in",
+    "isro.gov.in",
+    "cdac.in",
+):
+    news(
+        domain,
+        INDUSTRY,
+        f"site:{domain} internship (electronics OR VLSI OR embedded OR electrical) (Delhi OR Noida OR Gurugram)",
+    )
+for domain in ("drdo.gov.in", "rac.gov.in"):
+    news(
+        "DRDO",
+        "DRDO",
+        f"site:{domain} (internship OR training) (SSPL OR Delhi OR INMAS OR SAG)",
+    )
+for name in (
+    "HAL",
+    "NHPC",
+    "SJVN",
+    "REC",
+    "PFC",
+    "Bharat Electronics",
+    "Bharat Dynamics",
+):
+    PSUS.append(name)
+    news("PSU", "PSU", f'"{name}" (internship OR "summer training") engineering')
+
+if os.environ.get("BRAVE_SEARCH_API_KEY"):
+    for category, query in [
+        (INDUSTRY, '("VLSI" OR FPGA OR ASIC OR RTL) internship Noida Delhi NCR'),
+        (
+            INDUSTRY,
+            '("embedded systems" OR firmware OR PCB) internship Delhi Gurgaon startup',
+        ),
+        (
+            INDUSTRY,
+            "site:internshala.com/internship/detail electronics internship Delhi Noida",
+        ),
+        ("DRDO", 'site:drdo.gov.in "internship" Delhi electronics 2027'),
+        (
+            "PSU",
+            '("NTPC" OR "BHEL" OR "POWERGRID" OR "BEL" OR "GAIL") summer internship 2027',
+        ),
+        (INDUSTRY, "electrical engineering internship Delhi summer 2027 careers"),
+    ]:
+        SOURCES.append(
+            Source(
+                "Web search",
+                category,
+                "https://search.brave.com/search?" + urlencode({"q": query}),
+                kind="web",
+                program=query,
+            )
+        )
