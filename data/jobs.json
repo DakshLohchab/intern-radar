@@ -1,5 +1,42 @@
 {
-  "jobs": [],
+  "jobs": [
+    {
+      "alert_status": "Fresh",
+      "application_note": "",
+      "apply_url": "https://internshala.com/internship/detail/autonomy-intern-internship-in-noida-at-dtown-robotics-private-limited1798290897",
+      "category": "MNC/Startup",
+      "cost_hostel_status": "Delhi NCR commute · Check stipend",
+      "date_conflict": false,
+      "deadline": "2027-01-25",
+      "domain_tags": [
+        "Embedded",
+        "Power/EE"
+      ],
+      "duration": "3 months",
+      "eligibility": "B.Tech/M.Tech students or recent graduates.",
+      "first_seen": "2026-12-27T18:48:54+00:00",
+      "id": "2acc235b348b3d158a8b980f33d9dd5c4d11049f10c5f4b2cdcaf03ebf4e2527",
+      "last_seen": "2027-01-01T02:41:09+00:00",
+      "linkedin": false,
+      "listed_locations": "Noida Uttar Pradesh",
+      "location": "Noida",
+      "match_score": 86,
+      "needs_dates": true,
+      "organization": "Dtown Robotics Private Limited",
+      "posted_on": "2026-12-26",
+      "publication_source": "careers",
+      "review": "",
+      "sort_date": "2026-12-26",
+      "source": "https://internshala.com/internships/electronics-internship-in-noida/",
+      "terms": {
+        "fees": "",
+        "hostel": "",
+        "stipend": "are Electronics Engineering students Stipend: INR₹ 5,000 - 15,000 /month Deadline: 2027-01-25 23:59:59 Other perks: Certificate, Letter of recommendation, Flexible "
+      },
+      "title": "Autonomy Intern - Internship",
+      "zero_hostel_campus": false
+    }
+  ],
   "lead_history": {
     "008207dcbd583be716110a6d1c2e31e5aef704553f167167ab317446e83dc078": {
       "first_seen": "2026-12-28T16:06:55+00:00",
@@ -92,6 +129,12 @@
       "last_seen": "2026-12-31T12:06:54+00:00",
       "state": "Profile or availability filter"
     },
+    "0a8dd7b6fa3a9810dcb7f373ccad16a87407e8fc621128b903a0ef11fd26b435": {
+      "first_seen": "2027-01-01T02:41:09+00:00",
+      "last_seen": "2027-01-01T02:41:09+00:00",
+      "original_date": "2026-12-16",
+      "state": "Profile or availability filter"
+    },
     "0bee44dd412ff513d42319b5d52f0bf1a6b8bf15311da28df4e545d7f61fff42": {
       "first_seen": "2026-12-27T12:59:02+00:00",
       "last_seen": "2026-12-29T01:43:26+00:00",
@@ -115,6 +158,12 @@
     "0d1366ccb7d6887e5ce99ad461c8d7fd1a9ed8457e5aa59f96613ee18acb91ea": {
       "first_seen": "2026-12-31T02:25:03+00:00",
       "last_seen": "2026-12-31T02:25:03+00:00",
+      "state": "Profile or availability filter"
+    },
+    "0d6559bc3bd614f536b9f940eaecc3f766e10aa046c0041366349fa29e7a5df0": {
+      "first_seen": "2027-01-01T02:41:09+00:00",
+      "last_seen": "2027-01-01T02:41:09+00:00",
+      "original_date": "2026-12-03",
       "state": "Profile or availability filter"
     },
     "0e2c3adeddaceb62ad7f761d067fe9cf034c3550aa700bcf24e94f2ff5b11b69": {
@@ -202,13 +251,13 @@
     },
     "11ed360a223722defde0631fb421712f0b4a472fd6a73742d4f5cd4c7e4515c3": {
       "first_seen": "2026-12-27T23:40:24+00:00",
-      "last_seen": "2026-12-31T20:53:29+00:00",
+      "last_seen": "2027-01-01T02:41:09+00:00",
       "original_date": "2026-12-06",
       "state": "Older than seven days"
     },
     "121b27ba571a20dd99d68f7dba453523d581f458a18d127cdd280e5c3c3ad25c": {
       "first_seen": "2026-12-31T20:53:29+00:00",
-      "last_seen": "2026-12-31T20:53:29+00:00",
+      "last_seen": "2027-01-01T02:41:09+00:00",
       "state": "Original date unverified"
     },
     "129613f5b3367c233de55a0d52f1f92c942447965536c192e2c3d7734dc3ee0e": {
@@ -331,7 +380,7 @@
     },
     "1ad9a3638516c71ba22763787fb6490e3eb830156de9f2055f38b27570b98d21": {
       "first_seen": "2026-12-31T20:53:29+00:00",
-      "last_seen": "2026-12-31T20:53:29+00:00",
+      "last_seen": "2027-01-01T02:41:09+00:00",
       "state": "Original date unverified"
     },
     "1b5cec0027f7c28e3cab09ac5deabe164325d4fb16b86f049c43f90d719c44de": {
@@ -362,7 +411,7 @@
     },
     "1df9e55bee29ba549ed2146c5d12f211918fa6e3820aa107efb163a8224822bc": {
       "first_seen": "2026-12-27T18:48:54+00:00",
-      "last_seen": "2026-12-31T20:53:29+00:00",
+      "last_seen": "2027-01-01T02:41:09+00:00",
       "original_date": "2026-12-12",
       "state": "Older than seven days"
     },
@@ -403,7 +452,7 @@
     },
     "208991a7b963103ae6493fb35ddbf4ddd6e20752fba4f2e43557766a009ec8dc": {
       "first_seen": "2026-12-29T01:43:26+00:00",
-      "last_seen": "2026-12-31T12:06:54+00:00",
+      "last_seen": "2027-01-01T02:41:09+00:00",
       "original_date": "2026-12-16",
       "state": "Profile or availability filter"
     },
@@ -576,9 +625,15 @@
       "last_seen": "2026-12-28T16:06:55+00:00",
       "state": "Profile or availability filter"
     },
+    "2a06557c7845dec0dcf59158f0c51a0560d0b99679c7fcde5e799303f13f2869": {
+      "first_seen": "2027-01-01T02:41:09+00:00",
+      "last_seen": "2027-01-01T02:41:09+00:00",
+      "original_date": "2026-12-28",
+      "state": "Profile or availability filter"
+    },
     "2acc235b348b3d158a8b980f33d9dd5c4d11049f10c5f4b2cdcaf03ebf4e2527": {
       "first_seen": "2026-12-27T18:48:54+00:00",
-      "last_seen": "2026-12-31T12:06:54+00:00",
+      "last_seen": "2027-01-01T02:41:09+00:00",
       "original_date": "2026-12-26",
       "state": "Fresh"
     },
@@ -697,7 +752,7 @@
     },
     "2fcd69421e9cf861a644f1d1461909c86a971ebda29a45a2aaeb240dcf8b8cde": {
       "first_seen": "2026-12-30T05:52:28+00:00",
-      "last_seen": "2026-12-31T20:53:29+00:00",
+      "last_seen": "2027-01-01T02:41:09+00:00",
       "original_date": "2026-12-30",
       "state": "Profile or availability filter"
     },
@@ -779,7 +834,7 @@
     },
     "354647e383a69d5c69f53cc7b5929c32961ca53a3c66c5910f20db9a52e23465": {
       "first_seen": "2026-12-27T12:59:02+00:00",
-      "last_seen": "2026-12-31T20:53:29+00:00",
+      "last_seen": "2027-01-01T02:41:09+00:00",
       "original_date": "2026-10-09",
       "state": "Profile or availability filter"
     },
@@ -821,7 +876,7 @@
     },
     "371c5bf1c6fadca0e91cc28b6161a1b332dc18e34c1dbf74ec88f70a83a763ef": {
       "first_seen": "2026-12-27T12:59:02+00:00",
-      "last_seen": "2026-12-31T20:53:29+00:00",
+      "last_seen": "2027-01-01T02:41:09+00:00",
       "original_date": "2026-09-30",
       "state": "Profile or availability filter"
     },
@@ -868,13 +923,13 @@
     },
     "39811a42dabc3bc0c3ca675c3882fd7a184e1e715ec1b0ec643a872a4437e8d2": {
       "first_seen": "2026-12-27T12:59:02+00:00",
-      "last_seen": "2026-12-31T20:53:29+00:00",
+      "last_seen": "2027-01-01T02:41:09+00:00",
       "original_date": "2026-11-17",
       "state": "Profile or availability filter"
     },
     "3a02878bdbfe83b404172adbe93bd6394644bb2d56047ed3310b30b4758653b9": {
       "first_seen": "2026-12-27T12:59:02+00:00",
-      "last_seen": "2026-12-31T20:53:29+00:00",
+      "last_seen": "2027-01-01T02:41:09+00:00",
       "state": "Profile or availability filter"
     },
     "3a2b058b086ecae229ba0f2a7c8a9c42c9cb6050c18da2546e5f1f801b6fc473": {
@@ -889,7 +944,7 @@
     },
     "3ab30cf3ca471f2e79295acb46967a151de7db80eb0caeeb4ef7668d6b35efe4": {
       "first_seen": "2026-12-30T05:52:28+00:00",
-      "last_seen": "2026-12-31T20:53:29+00:00",
+      "last_seen": "2027-01-01T02:41:09+00:00",
       "state": "Original date unverified"
     },
     "3b15d54289cfbe7ad92fd40a7a5960b485ea182126f8b451918a3dedd332bf2a": {
@@ -902,6 +957,12 @@
       "last_seen": "2026-12-28T16:06:55+00:00",
       "state": "Profile or availability filter"
     },
+    "3b8f0ee0005588da58128d1fb1b3726a7e9dff170c086d3794c05b5850eee531": {
+      "first_seen": "2027-01-01T02:41:09+00:00",
+      "last_seen": "2027-01-01T02:41:09+00:00",
+      "original_date": "2026-12-31",
+      "state": "Profile or availability filter"
+    },
     "3bc6072a286f662e3a7ec73d5f2deeea1a0c783e80d3c91c765cfc6bad5824ca": {
       "first_seen": "2026-12-30T05:52:28+00:00",
       "last_seen": "2026-12-31T02:25:03+00:00",
@@ -909,7 +970,7 @@
     },
     "3c99dcabd571e050269caaea4029ec835a9e624c1596fe33357fa5c6bad1386a": {
       "first_seen": "2026-12-30T05:52:28+00:00",
-      "last_seen": "2026-12-31T12:06:54+00:00",
+      "last_seen": "2027-01-01T02:41:09+00:00",
       "state": "Profile or availability filter"
     },
     "3cb73d4e25a0712e5ca77ac9d5edf855130cb5f228a94473827d57081a7d1383": {
@@ -969,7 +1030,7 @@
     },
     "40e132475922f25cec5fed7f509ca472e7039b574cacf1a4cd2a012ab3f4d7f1": {
       "first_seen": "2026-12-27T12:59:02+00:00",
-      "last_seen": "2026-12-31T20:53:29+00:00",
+      "last_seen": "2027-01-01T02:41:09+00:00",
       "state": "Profile or availability filter"
     },
     "419307a22823ef6b49ad10c264965fa6b3af708213fa4e4be7004e8957b28cc0": {
@@ -1126,7 +1187,7 @@
     },
     "4f2f8105c10febfb2ae27d4706ad0a1b45781c423f141a68e546dbeae21498c4": {
       "first_seen": "2026-12-27T12:59:02+00:00",
-      "last_seen": "2026-12-31T20:53:29+00:00",
+      "last_seen": "2027-01-01T02:41:09+00:00",
       "state": "Profile or availability filter"
     },
     "4fe776c853650688b6cd2a156fde9fc4ef86e1127e319f9d5089c8882e4afeef": {
@@ -1333,7 +1394,7 @@
     },
     "6228cbdd59a4fe4ae817182a265b7e2fb7c4fdf4f12bf80a7c3929c97f9b7550": {
       "first_seen": "2026-12-30T05:52:28+00:00",
-      "last_seen": "2026-12-31T20:53:29+00:00",
+      "last_seen": "2027-01-01T02:41:09+00:00",
       "original_date": "2026-12-30",
       "state": "Profile or availability filter"
     },
@@ -1344,7 +1405,7 @@
     },
     "626f5d82d971f316e87068b52423729272e862b99692190f27922a7eadf277a7": {
       "first_seen": "2026-12-27T12:59:02+00:00",
-      "last_seen": "2026-12-31T20:53:29+00:00",
+      "last_seen": "2027-01-01T02:41:09+00:00",
       "original_date": "2026-10-13",
       "state": "Profile or availability filter"
     },
@@ -1422,7 +1483,7 @@
     },
     "65f6dba736ec21907e4ecdf7c01881c4d20531616d0d228161d3aa82efe24611": {
       "first_seen": "2026-12-27T12:59:02+00:00",
-      "last_seen": "2026-12-31T12:06:54+00:00",
+      "last_seen": "2027-01-01T02:41:09+00:00",
       "state": "Profile or availability filter"
     },
     "660d24897e706e2449e704c18bf2513716fc47bec87bcfeeee248196a3bbaebb": {
@@ -1651,7 +1712,7 @@
     },
     "7638d94ca291e75ea3ad65af756a8d5ca090f3099b1c365c64efa4baa2d7fd24": {
       "first_seen": "2026-12-29T01:43:26+00:00",
-      "last_seen": "2026-12-30T20:42:22+00:00",
+      "last_seen": "2027-01-01T02:41:09+00:00",
       "original_date": "2026-12-04",
       "state": "Profile or availability filter"
     },
@@ -1662,7 +1723,7 @@
     },
     "767b5d99872e00c3c956deaf721cb252985f40cc16ff15eb15e00b8a178b66ea": {
       "first_seen": "2026-12-27T12:59:02+00:00",
-      "last_seen": "2026-12-31T20:53:29+00:00",
+      "last_seen": "2027-01-01T02:41:09+00:00",
       "state": "Profile or availability filter"
     },
     "777831597865be91d52a9b3b897e4338c74eb43a637c9cf59989512a9738cdf3": {
@@ -1737,7 +1798,7 @@
     },
     "7bdb296afe3d0ab6aac30db102790a9c4ffb10eaa2a09322165f8efa7cc14ce1": {
       "first_seen": "2026-12-27T12:59:02+00:00",
-      "last_seen": "2026-12-31T20:53:29+00:00",
+      "last_seen": "2027-01-01T02:41:09+00:00",
       "state": "Profile or availability filter"
     },
     "7bebbada3f6cbe435fabf5764c3676a11e8ef28891c3ba98cc3736d7e55a126e": {
@@ -1752,7 +1813,7 @@
     },
     "7c966afb66c4b7597f9f52fd09784a97cbfc05f27c9b381ee972bc24764e3971": {
       "first_seen": "2026-12-30T05:52:28+00:00",
-      "last_seen": "2026-12-31T20:53:29+00:00",
+      "last_seen": "2027-01-01T02:41:09+00:00",
       "state": "Original date unverified"
     },
     "7d47bcbff3ef4ea73fbb7e4a688c946b9eb8e6beb08ad85ea15abfae2dc6b8f7": {
@@ -1762,7 +1823,7 @@
     },
     "7d8fc8720467632b05c032ddc9c1aa0607509ed21ee4bf09a52b9a2404cb5160": {
       "first_seen": "2026-12-27T12:59:02+00:00",
-      "last_seen": "2026-12-31T20:53:29+00:00",
+      "last_seen": "2027-01-01T02:41:09+00:00",
       "state": "Profile or availability filter"
     },
     "7db3f6b8d83d5d6f9159af2595aaa055dbc0134a62a4f2fc6103487386f68d3c": {
@@ -1783,7 +1844,7 @@
     },
     "7eb389583217eeb9e94aa4a0f2b4a8348349a2c13d4a6ab7d1ac2d8369098e82": {
       "first_seen": "2026-12-27T12:59:02+00:00",
-      "last_seen": "2026-12-31T20:53:29+00:00",
+      "last_seen": "2027-01-01T02:41:09+00:00",
       "original_date": "2026-10-09",
       "state": "Profile or availability filter"
     },
@@ -1799,7 +1860,7 @@
     },
     "7fef1b1bcced1614ac46bf4244ddd9836f79593f960e24624eb067a1ccb10c8d": {
       "first_seen": "2026-12-31T20:53:29+00:00",
-      "last_seen": "2026-12-31T20:53:29+00:00",
+      "last_seen": "2027-01-01T02:41:09+00:00",
       "original_date": "2026-12-24",
       "state": "Profile or availability filter"
     },
@@ -1815,7 +1876,7 @@
     },
     "80e776c45a101c52623dc7771ababba8c510c7d184dc52112f2da773e058cb63": {
       "first_seen": "2026-12-27T12:59:02+00:00",
-      "last_seen": "2026-12-31T20:53:29+00:00",
+      "last_seen": "2027-01-01T02:41:09+00:00",
       "original_date": "2026-09-30",
       "state": "Profile or availability filter"
     },
@@ -1841,7 +1902,7 @@
     },
     "81f7bcc415ed214602084d5985534dd015513a0e6aff3a7be6feff0f982cd4e3": {
       "first_seen": "2026-12-27T23:40:24+00:00",
-      "last_seen": "2026-12-31T20:53:29+00:00",
+      "last_seen": "2027-01-01T02:41:09+00:00",
       "original_date": "2026-12-08",
       "state": "Older than seven days"
     },
@@ -1882,7 +1943,7 @@
     },
     "833443848e561954ac7f8e0da499067f505f320c27e0cfe33ffdd390d2452fbb": {
       "first_seen": "2026-12-27T18:48:54+00:00",
-      "last_seen": "2026-12-31T20:53:29+00:00",
+      "last_seen": "2027-01-01T02:41:09+00:00",
       "state": "Original date unverified"
     },
     "83ba19ca4631ab6b58b497da3e8c3dce5c219d2cb0472a40a1a65991088a10ab": {
@@ -1908,12 +1969,12 @@
     },
     "84a1583f0f6153ec7ea91a26a55a4dadf07cd6a10721b1e7c79aa478601de87d": {
       "first_seen": "2026-12-31T12:06:54+00:00",
-      "last_seen": "2026-12-31T20:53:29+00:00",
+      "last_seen": "2027-01-01T02:41:09+00:00",
       "state": "Profile or availability filter"
     },
     "84feb928bc453603a078dde0e1d06decf4aa4f9d3f9ce6af96020338b784c61a": {
       "first_seen": "2026-12-27T12:59:02+00:00",
-      "last_seen": "2026-12-31T20:53:29+00:00",
+      "last_seen": "2027-01-01T02:41:09+00:00",
       "original_date": "2026-12-02",
       "state": "Profile or availability filter"
     },
@@ -1962,13 +2023,13 @@
     },
     "87b5bfbe34c9741f6699052cb68bb889126138fa6b12c01b2a8976e1d0e2e1b6": {
       "first_seen": "2026-12-27T12:59:02+00:00",
-      "last_seen": "2026-12-31T20:53:29+00:00",
+      "last_seen": "2027-01-01T02:41:09+00:00",
       "original_date": "2026-03-10",
       "state": "Profile or availability filter"
     },
     "88159910960c62e4e154463d6b16730cd80968a4288b8e4ed2bb95300f622910": {
       "first_seen": "2026-12-27T12:59:02+00:00",
-      "last_seen": "2026-12-31T20:53:29+00:00",
+      "last_seen": "2027-01-01T02:41:09+00:00",
       "original_date": "2026-11-12",
       "state": "Profile or availability filter"
     },
@@ -2107,7 +2168,7 @@
     },
     "8e7db77cf40eac316a22eaa92aeb4804cb3e839aa7c9cc89c46d5b68dc3c49f5": {
       "first_seen": "2026-12-27T12:59:02+00:00",
-      "last_seen": "2026-12-31T20:53:29+00:00",
+      "last_seen": "2027-01-01T02:41:09+00:00",
       "state": "Profile or availability filter"
     },
     "8f87e833438e9b7790cfbae7a097ddc494fd44dcb35282d39d46cadbe37a5a82": {
@@ -2142,7 +2203,7 @@
     },
     "905a7036f24e2bbf2dab714f0ead3be659910f02fdfeae33b1eb3a6c12c72090": {
       "first_seen": "2026-12-27T18:48:54+00:00",
-      "last_seen": "2026-12-31T20:53:29+00:00",
+      "last_seen": "2027-01-01T02:41:09+00:00",
       "state": "Profile or availability filter"
     },
     "905c63c3a4d35db6d563a3b13cebbfa935b4bd0c48cffd72c57c420605d521b9": {
@@ -2187,7 +2248,7 @@
     },
     "92ecac54ffb7e30625985cbc6fb3551e8ec512a31f6ca3ba24ae0cdeaf3e8c23": {
       "first_seen": "2026-12-31T20:53:29+00:00",
-      "last_seen": "2026-12-31T20:53:29+00:00",
+      "last_seen": "2027-01-01T02:41:09+00:00",
       "original_date": "2026-12-31",
       "state": "Profile or availability filter"
     },
@@ -2213,7 +2274,7 @@
     },
     "94297f0e1fe00a6c3abbf24fb020919926867fae9ed9745db680adcbd6a90f90": {
       "first_seen": "2026-12-29T17:57:07+00:00",
-      "last_seen": "2026-12-31T20:53:29+00:00",
+      "last_seen": "2027-01-01T02:41:09+00:00",
       "state": "Original date unverified"
     },
     "9462adc7b7b60d4fa73973de7d457248204ce62226c7dfba98774ed53e86976b": {
@@ -2263,13 +2324,13 @@
     },
     "96e9008da7ce4a3f8321dad5511eb1435ba396a1cee499ced08d9cdc04a1f466": {
       "first_seen": "2026-12-27T18:48:54+00:00",
-      "last_seen": "2026-12-31T02:25:03+00:00",
+      "last_seen": "2027-01-01T02:41:09+00:00",
       "original_date": "2026-12-09",
       "state": "Older than seven days"
     },
     "96e9416dbbb5c082d67801e7ce665bceee40a563eed37978a10c1070d10895d0": {
       "first_seen": "2026-12-31T20:53:29+00:00",
-      "last_seen": "2026-12-31T20:53:29+00:00",
+      "last_seen": "2027-01-01T02:41:09+00:00",
       "original_date": "2026-12-31",
       "state": "Profile or availability filter"
     },
@@ -2422,7 +2483,7 @@
     },
     "a2b9d07d8f198a6cd57c592bf4a0b6d9dfa49553745e9c078a703de9a48078f3": {
       "first_seen": "2026-12-27T12:59:02+00:00",
-      "last_seen": "2026-12-31T20:53:29+00:00",
+      "last_seen": "2027-01-01T02:41:09+00:00",
       "state": "Profile or availability filter"
     },
     "a2ce45c13bf9ce18a7fa35d7ba46f276fe79311d8603be5570d42dbc0801b0a6": {
@@ -2483,7 +2544,7 @@
     },
     "a7c3a810a0171d0a6e52c03618a82d20e86a062fd169f795e68d491a8348ae7b": {
       "first_seen": "2026-12-31T12:06:54+00:00",
-      "last_seen": "2026-12-31T12:06:54+00:00",
+      "last_seen": "2027-01-01T02:41:09+00:00",
       "original_date": "2026-12-12",
       "state": "Profile or availability filter"
     },
@@ -2529,7 +2590,7 @@
     },
     "aa67cf2541886254068dd6be6b6ae8de8f795af58f912817cfc37694ad92b4af": {
       "first_seen": "2026-12-27T18:48:54+00:00",
-      "last_seen": "2026-12-31T20:53:29+00:00",
+      "last_seen": "2027-01-01T02:41:09+00:00",
       "state": "Profile or availability filter"
     },
     "aa707cc603af736349ed5e9d3387dd6a5f022ddbfa4234794b840e19519f625a": {
@@ -2620,7 +2681,7 @@
     },
     "afb9692fa6276aa4044099b5480e420c32af9e5a130593c589820fa6d16d52ed": {
       "first_seen": "2026-12-31T20:53:29+00:00",
-      "last_seen": "2026-12-31T20:53:29+00:00",
+      "last_seen": "2027-01-01T02:41:09+00:00",
       "original_date": "2026-12-31",
       "state": "Profile or availability filter"
     },
@@ -2657,7 +2718,7 @@
     },
     "b2744ec4d8eb1de68bee729a35a1369c49e2263736cbf01c86ad27cf2504fd23": {
       "first_seen": "2026-12-31T12:06:54+00:00",
-      "last_seen": "2026-12-31T20:53:29+00:00",
+      "last_seen": "2027-01-01T02:41:09+00:00",
       "original_date": "2026-12-31",
       "state": "Profile or availability filter"
     },
@@ -2668,7 +2729,7 @@
     },
     "b336c5751305b86736316643967d1ea807e4733364ad03ac84a4b3ac3036c0f0": {
       "first_seen": "2026-12-27T18:48:54+00:00",
-      "last_seen": "2026-12-31T20:53:29+00:00",
+      "last_seen": "2027-01-01T02:41:09+00:00",
       "state": "Original date unverified"
     },
     "b35368c2a5df7cb26b036f969493c87162dc37ea13baf1347d51c79f452e7ed8": {
@@ -2780,7 +2841,7 @@
     },
     "ba937b4f6effa1ff060cd82846aaab512ae1753e27511f3579397613bd71fc14": {
       "first_seen": "2026-12-31T20:53:29+00:00",
-      "last_seen": "2026-12-31T20:53:29+00:00",
+      "last_seen": "2027-01-01T02:41:09+00:00",
       "state": "Original date unverified"
     },
     "bacf97cd18f3b0a6ee4f8b3a8974edd91a3f94560a1971eb3b237f4885e0eeb5": {
@@ -3045,13 +3106,18 @@
     },
     "cb6ea97da01589d706bd924fff2b5a8f2aa967f3058a1b00726a2864adf6efb0": {
       "first_seen": "2026-12-30T14:00:21+00:00",
-      "last_seen": "2026-12-31T20:53:29+00:00",
+      "last_seen": "2027-01-01T02:41:09+00:00",
       "state": "Profile or availability filter"
     },
     "cbcf08b4fc71aa683df85526303cf050e8d1933c88736f2c3eaac414b0675c8f": {
       "first_seen": "2026-12-27T12:59:02+00:00",
       "last_seen": "2026-12-27T12:59:02+00:00",
       "state": "Profile or availability filter"
+    },
+    "cc2132f372c85ed363ccf1bcd2d705163b3969e9c64530d2eaa488506f9f4a28": {
+      "first_seen": "2027-01-01T02:41:09+00:00",
+      "last_seen": "2027-01-01T02:41:09+00:00",
+      "state": "Original date unverified"
     },
     "cc6504928e394b1c5146d74a29239f6b75911fe9a9eddf0ed4fa1df7935df56b": {
       "first_seen": "2026-12-27T12:59:02+00:00",
@@ -3164,7 +3230,7 @@
     },
     "d47bbdcfbc4dd3eeee9f25634294a077ae0b5ef7640c979803a9e6b108c43fcc": {
       "first_seen": "2026-12-27T18:48:54+00:00",
-      "last_seen": "2026-12-31T20:53:29+00:00",
+      "last_seen": "2027-01-01T02:41:09+00:00",
       "original_date": "2026-12-22",
       "state": "Older than seven days"
     },
@@ -3275,6 +3341,12 @@
       "last_seen": "2026-12-28T16:06:55+00:00",
       "state": "Profile or availability filter"
     },
+    "d9a278eba5cb74a9cd38e2c41950ab76d49318318f72b506d8cc1e5ddfca39a7": {
+      "first_seen": "2027-01-01T02:41:09+00:00",
+      "last_seen": "2027-01-01T02:41:09+00:00",
+      "original_date": "2026-12-31",
+      "state": "Profile or availability filter"
+    },
     "d9cb8c893b03d5dff580c57b52eca7eea5187b6b38e57bb6549df9aab1d96b2c": {
       "first_seen": "2026-12-27T12:59:02+00:00",
       "last_seen": "2026-12-30T05:52:28+00:00",
@@ -3365,7 +3437,7 @@
     },
     "debc28c10dad6f317a9919301f316549f8833071e94df0b6fb0aaeefb6988765": {
       "first_seen": "2026-12-27T23:40:24+00:00",
-      "last_seen": "2026-12-31T02:25:03+00:00",
+      "last_seen": "2027-01-01T02:41:09+00:00",
       "state": "Original date unverified"
     },
     "df8ce603bc213b3c0fa655ab6a8b3f5856665dd422718e56c49492ef4c0189ba": {
@@ -3375,8 +3447,13 @@
     },
     "dfa5c00ac3fb9cd4d35378eca94b4a9e2a5e4dd36eee45fc16d56a71e50d8516": {
       "first_seen": "2026-12-27T12:59:02+00:00",
-      "last_seen": "2026-12-31T20:53:29+00:00",
+      "last_seen": "2027-01-01T02:41:09+00:00",
       "state": "Profile or availability filter"
+    },
+    "dfb86d32c1ca122342eed78e37e2accf8946baa0a52a190747c49ead438f9ff9": {
+      "first_seen": "2027-01-01T02:41:09+00:00",
+      "last_seen": "2027-01-01T02:41:09+00:00",
+      "state": "Original date unverified"
     },
     "e00be1042bbcb57cb2dccecdbabc6b61fbac4dd33d36e73d4ddb76205631d826": {
       "first_seen": "2026-12-27T12:59:02+00:00",
@@ -3445,7 +3522,7 @@
     },
     "e3cf6f04ca6f49ff91811709d5f90905654c94ad63f094ced0c075f47cf687c7": {
       "first_seen": "2026-12-27T18:48:54+00:00",
-      "last_seen": "2026-12-31T20:53:29+00:00",
+      "last_seen": "2027-01-01T02:41:09+00:00",
       "state": "Original date unverified"
     },
     "e40e91e00c0f4776606fbe1dbba53a79fcf72a4f74f43152b3bfb825ae772855": {
@@ -3480,7 +3557,7 @@
     },
     "e4bfa3612357cd6ddf8dbb4084876b4ccb7ff3632fa0c8676026bc4338ef61a3": {
       "first_seen": "2026-12-31T20:53:29+00:00",
-      "last_seen": "2026-12-31T20:53:29+00:00",
+      "last_seen": "2027-01-01T02:41:09+00:00",
       "original_date": "2026-12-31",
       "state": "Profile or availability filter"
     },
@@ -3512,7 +3589,7 @@
     },
     "e752cc64df78ebc55248008171575bc4731c8d115e0152d98a50f3b34b07c3c1": {
       "first_seen": "2026-12-27T18:48:54+00:00",
-      "last_seen": "2026-12-31T20:53:29+00:00",
+      "last_seen": "2027-01-01T02:41:09+00:00",
       "state": "Original date unverified"
     },
     "e782b710a3e48241439f636f7550c34d6b5fece94dc54ff76a0f8c4a92199bc9": {
@@ -3562,7 +3639,7 @@
     },
     "e93a0e2d05e9df31b9fa95a33e27bda89a5ef11453dc8c65b872dc1839a59e7d": {
       "first_seen": "2026-12-30T05:52:28+00:00",
-      "last_seen": "2026-12-31T20:53:29+00:00",
+      "last_seen": "2027-01-01T02:41:09+00:00",
       "original_date": "2026-12-30",
       "state": "Profile or availability filter"
     },
@@ -3599,7 +3676,7 @@
     },
     "ec02c89ca215e5b956da7a6664f22c8f6423c40221b7f19f0cc0694057c79b11": {
       "first_seen": "2026-12-27T12:59:02+00:00",
-      "last_seen": "2026-12-31T20:53:29+00:00",
+      "last_seen": "2027-01-01T02:41:09+00:00",
       "original_date": "2026-10-16",
       "state": "Profile or availability filter"
     },
@@ -3610,7 +3687,7 @@
     },
     "ecaf3c8b62af9f5c3a7a5f9d3abac32b4d18787b69c09f14fa1eb71545c50986": {
       "first_seen": "2026-12-27T18:48:54+00:00",
-      "last_seen": "2026-12-31T20:53:29+00:00",
+      "last_seen": "2027-01-01T02:41:09+00:00",
       "original_date": "2026-12-24",
       "state": "Profile or availability filter"
     },
@@ -3806,7 +3883,7 @@
     },
     "f8d3a014ac7fe8c28fc011a6f59bb755264c8174c08a51b6812c2f58e225dbb1": {
       "first_seen": "2026-12-27T18:48:54+00:00",
-      "last_seen": "2026-12-31T20:53:29+00:00",
+      "last_seen": "2027-01-01T02:41:09+00:00",
       "state": "Original date unverified"
     },
     "f911e5fac723f31cf26bac96d8ec796c440ed5bd5c44648122d52064f01c8914": {
@@ -3816,7 +3893,7 @@
     },
     "f937bd99ee345361b7cf41eabd46739f2dbb0faaa24d397369838866462cb069": {
       "first_seen": "2026-12-31T20:53:29+00:00",
-      "last_seen": "2026-12-31T20:53:29+00:00",
+      "last_seen": "2027-01-01T02:41:09+00:00",
       "original_date": "2026-12-21",
       "state": "Profile or availability filter"
     },
@@ -3961,7 +4038,7 @@
     {
       "alert_status": "Original date unverified",
       "application_note": "",
-      "apply_url": "https://internshala.com/internship/detail/recruitment-consultant-internship-in-multiple-locations-at-reliable-allied-services1798720264",
+      "apply_url": "https://internshala.com/internship/detail/full-stack-development-internship-in-multiple-locations-at-codenap-professional-it-services1796814472",
       "category": "MNC/Startup",
       "cost_hostel_status": "Delhi NCR commute · Check stipend",
       "date_conflict": false,
@@ -3971,9 +4048,44 @@
       ],
       "duration": "6 Months",
       "eligibility": "What are the eligibility criteria for this internship? Please check the \"Who can apply\" section above for the detailed eligibility criteria for  … eck the \"Who can apply\" section above for the detailed eligibility criteria for this role.",
-      "first_seen": "2026-12-31T20:53:29+00:00",
-      "id": "121b27ba571a20dd99d68f7dba453523d581f458a18d127cdd280e5c3c3ad25c",
-      "last_seen": "2026-12-31T20:53:29+00:00",
+      "first_seen": "2027-01-01T02:41:09+00:00",
+      "id": "dfb86d32c1ca122342eed78e37e2accf8946baa0a52a190747c49ead438f9ff9",
+      "last_seen": "2027-01-01T02:41:09+00:00",
+      "linkedin": false,
+      "listed_locations": "",
+      "location": "Delhi, Gurugram, Noida",
+      "match_score": 69,
+      "needs_dates": true,
+      "organization": "Internshala",
+      "posted_on": null,
+      "publication_source": "",
+      "review": "",
+      "sort_date": "2027-01-01",
+      "source": "https://internshala.com/internships/embedded-systems-internship-in-noida/",
+      "terms": {
+        "fees": "",
+        "hostel": "",
+        "stipend": " Date Starts immediately Immediately Duration 6 Months Stipend ₹ 8,000 - 10,000 /month APPLY BY 8 Jan' 27 Posted 3 weeks ago Internship 148 applicants Share on WhatsApp Share on Link … kaansh Edutech Private Limited Delhi Duration 6 Months Stipend ₹ 10,000 - 15,000 /month Job offer starting ₹ 2LPA post internship View details Actively hiring Full Stack Development  … evelopment Curate IAS Delhi (Hybrid) Duration 6 Months Stipend ₹ 6,000 - 8,000 /month View details Actively hiring Full Stack Development DrMudhiwalla HealthTech Private Limited Delh"
+      },
+      "title": "Full Stack Development Internship",
+      "zero_hostel_campus": false
+    },
+    {
+      "alert_status": "Original date unverified",
+      "application_note": "",
+      "apply_url": "https://internshala.com/internship/detail/full-stack-development-internship-in-multiple-locations-at-allionx1797244455",
+      "category": "MNC/Startup",
+      "cost_hostel_status": "Delhi NCR commute · Check stipend",
+      "date_conflict": false,
+      "deadline": null,
+      "domain_tags": [
+        "Power/EE"
+      ],
+      "duration": "3 Months",
+      "eligibility": "What are the eligibility criteria for this internship? Please check the \"Who can apply\" section above for the detailed eligibility criteria for  … eck the \"Who can apply\" section above for the detailed eligibility criteria for this role.",
+      "first_seen": "2027-01-01T02:41:09+00:00",
+      "id": "cc2132f372c85ed363ccf1bcd2d705163b3969e9c64530d2eaa488506f9f4a28",
+      "last_seen": "2027-01-01T02:41:09+00:00",
       "linkedin": false,
       "listed_locations": "",
       "location": "Delhi, Noida, Gurugram",
@@ -3984,13 +4096,13 @@
       "publication_source": "",
       "review": "",
       "sort_date": "2027-01-01",
-      "source": "https://internshala.com/internships/electrical-engineering-internship-in-noida/",
+      "source": "https://internshala.com/internships/embedded-systems-internship-in-gurgaon/",
       "terms": {
         "fees": "",
         "hostel": "",
-        "stipend": " Date Starts immediately Immediately Duration 6 Months Stipend ₹ 9,500 - 21,000 /month APPLY BY 30 Jan' 27 Posted few hours ago Job offer upto ₹ 4.8LPA post internship Be an early ap … Stipend calculation: 1. … Fixed stipend is INR 6000 per month till your first four joinings are done."
+        "stipend": " Date Starts immediately Immediately Duration 3 Months Stipend ₹ 5,000 - 18,000 /month APPLY BY 13 Jan' 27 Posted 2 weeks ago Job offer upto ₹ 5LPA post internship 172 applicants Sha … evelopment Curate IAS Delhi (Hybrid) Duration 6 Months Stipend ₹ 6,000 - 8,000 /month View details Actively hiring Full Stack Development Ikaansh Edutech Private Limited Delhi Durati … kaansh Edutech Private Limited Delhi Duration 6 Months Stipend ₹ 10,000 - 15,000 /month Job offer starting ₹ 2LPA post internship View details Actively hiring Full Stack Development "
       },
-      "title": "Recruitment Consultant Internship",
+      "title": "Full Stack Development Internship",
       "zero_hostel_campus": false
     },
     {
@@ -4008,7 +4120,42 @@
       "eligibility": "What are the eligibility criteria for this internship? Please check the \"Who can apply\" section above for the detailed eligibility criteria for  … eck the \"Who can apply\" section above for the detailed eligibility criteria for this role.",
       "first_seen": "2026-12-31T20:53:29+00:00",
       "id": "ba937b4f6effa1ff060cd82846aaab512ae1753e27511f3579397613bd71fc14",
-      "last_seen": "2026-12-31T20:53:29+00:00",
+      "last_seen": "2027-01-01T02:41:09+00:00",
+      "linkedin": false,
+      "listed_locations": "",
+      "location": "Delhi, Noida, Gurugram",
+      "match_score": 69,
+      "needs_dates": true,
+      "organization": "Internshala",
+      "posted_on": null,
+      "publication_source": "",
+      "review": "",
+      "sort_date": "2027-01-01",
+      "source": "https://internshala.com/internships/electrical-engineering-internship-in-noida/",
+      "terms": {
+        "fees": "",
+        "hostel": "",
+        "stipend": " Date Starts immediately Immediately Duration 4 Months Stipend ₹ 5,000 - 12,000 /month APPLY BY 30 Jan' 27 Posted few hours ago Job offer upto ₹ 3LPA post internship Be an early appl … iring Graphic Design 4Diagonal Delhi Duration 6 Months Stipend ₹ 5,000 - 10,000 /month View details Actively hiring Graphic Design SeedWill Consulting Private Limited Gurgaon Duratio … l Consulting Private Limited Gurgaon Duration 6 Months Stipend ₹ 8,000 - 10,000 /month View details Graphic Design Why Shy? Gurgaon Duration 6 Months Stipend ₹ 8,000 - 10,000 /month "
+      },
+      "title": "Graphic Design Internship",
+      "zero_hostel_campus": false
+    },
+    {
+      "alert_status": "Original date unverified",
+      "application_note": "",
+      "apply_url": "https://internshala.com/internship/detail/recruitment-consultant-internship-in-multiple-locations-at-reliable-allied-services1798720264",
+      "category": "MNC/Startup",
+      "cost_hostel_status": "Delhi NCR commute · Check stipend",
+      "date_conflict": false,
+      "deadline": null,
+      "domain_tags": [
+        "Power/EE"
+      ],
+      "duration": "6 Months",
+      "eligibility": "What are the eligibility criteria for this internship? Please check the \"Who can apply\" section above for the detailed eligibility criteria for  … eck the \"Who can apply\" section above for the detailed eligibility criteria for this role.",
+      "first_seen": "2026-12-31T20:53:29+00:00",
+      "id": "121b27ba571a20dd99d68f7dba453523d581f458a18d127cdd280e5c3c3ad25c",
+      "last_seen": "2027-01-01T02:41:09+00:00",
       "linkedin": false,
       "listed_locations": "",
       "location": "Delhi, Noida, Gurugram",
@@ -4023,9 +4170,9 @@
       "terms": {
         "fees": "",
         "hostel": "",
-        "stipend": " Date Starts immediately Immediately Duration 4 Months Stipend ₹ 5,000 - 12,000 /month APPLY BY 30 Jan' 27 Posted few hours ago Job offer upto ₹ 3LPA post internship Be an early appl … iring Graphic Design 4Diagonal Delhi Duration 6 Months Stipend ₹ 5,000 - 10,000 /month View details Actively hiring Graphic Design SeedWill Consulting Private Limited Gurgaon Duratio … l Consulting Private Limited Gurgaon Duration 6 Months Stipend ₹ 8,000 - 10,000 /month View details Graphic Design Why Shy? Gurgaon Duration 6 Months Stipend ₹ 8,000 - 10,000 /month "
+        "stipend": " Date Starts immediately Immediately Duration 6 Months Stipend ₹ 9,500 - 21,000 /month APPLY BY 30 Jan' 27 Posted today Job offer upto ₹ 4.8LPA post internship Be an early applicant  … Stipend calculation: 1. … Fixed stipend is INR 6000 per month till your first four joinings are done."
       },
-      "title": "Graphic Design Internship",
+      "title": "Recruitment Consultant Internship",
       "zero_hostel_campus": false
     },
     {
@@ -4043,7 +4190,7 @@
       "eligibility": "What are the eligibility criteria for this internship? Please check the \"Who can apply\" section above for the detailed eligibility criteria for  … eck the \"Who can apply\" section above for the detailed eligibility criteria for this role.",
       "first_seen": "2026-12-31T20:53:29+00:00",
       "id": "1ad9a3638516c71ba22763787fb6490e3eb830156de9f2055f38b27570b98d21",
-      "last_seen": "2026-12-31T20:53:29+00:00",
+      "last_seen": "2027-01-01T02:41:09+00:00",
       "linkedin": false,
       "listed_locations": "",
       "location": "Gurugram, Delhi, Noida",
@@ -4058,44 +4205,9 @@
       "terms": {
         "fees": "",
         "hostel": "",
-        "stipend": " Date Starts immediately Immediately Duration 6 Months Stipend ₹ 2,000 - 12,000 /month APPLY BY 30 Jan' 27 Posted few hours ago Internship Part time Be an early applicant Share on Wh … Customer Support FraX Delhi, Gurgaon Duration 6 Months Stipend ₹ 10,000 - 20,000 /month View details Customer Service/Customer Support LeSwishin Private Limited Delhi Duration 6 Mont … port LeSwishin Private Limited Delhi Duration 6 Months Stipend ₹ 10,000 - 15,000 /month Job offer upto ₹ 3.6LPA post internship View details Customer Service/Customer Support Crafter"
+        "stipend": " Date Starts immediately Immediately Duration 6 Months Stipend ₹ 2,000 - 12,000 /month APPLY BY 30 Jan' 27 Posted today Internship Part time Be an early applicant Share on WhatsApp S … Customer Support FraX Delhi, Gurgaon Duration 6 Months Stipend ₹ 10,000 - 20,000 /month View details Customer Service/Customer Support LeSwishin Private Limited Delhi Duration 6 Mont … port LeSwishin Private Limited Delhi Duration 6 Months Stipend ₹ 10,000 - 15,000 /month Job offer upto ₹ 3.6LPA post internship View details Customer Service/Customer Support Crafter"
       },
       "title": "Freelance Operations & Customer Support (Elder And Community Assistance) Internship",
-      "zero_hostel_campus": false
-    },
-    {
-      "alert_status": "Original date unverified",
-      "application_note": "",
-      "apply_url": "https://internshala.com/internship/detail/travel-consultant-internship-in-multiple-locations-at-vibe-trip1798628203",
-      "category": "MNC/Startup",
-      "cost_hostel_status": "Delhi NCR commute · Check stipend",
-      "date_conflict": false,
-      "deadline": null,
-      "domain_tags": [
-        "Power/EE"
-      ],
-      "duration": "6 Months",
-      "eligibility": "What are the eligibility criteria for this internship? Please check the \"Who can apply\" section above for the detailed eligibility criteria for  … eck the \"Who can apply\" section above for the detailed eligibility criteria for this role.",
-      "first_seen": "2026-12-31T20:53:29+00:00",
-      "id": "59201f6373e28694348c12a6156f98001d70c5b7a5c37b4874f9c9b8e18918b2",
-      "last_seen": "2026-12-31T20:53:29+00:00",
-      "linkedin": false,
-      "listed_locations": "",
-      "location": "Delhi, Gurugram, Noida",
-      "match_score": 69,
-      "needs_dates": true,
-      "organization": "Internshala",
-      "posted_on": null,
-      "publication_source": "",
-      "review": "",
-      "sort_date": "2027-01-01",
-      "source": "https://internshala.com/internships/electrical-engineering-internship-in-gurgaon/",
-      "terms": {
-        "fees": "",
-        "hostel": "Stay Updated: Keep track of travel destinations, package offerings, pricing, seasonal trends, and new travel experiences.",
-        "stipend": " Date Starts immediately Immediately Duration 6 Months Stipend ₹ 10,000 - 15,000 /month APPLY BY 30 Jan' 27 Posted 1 day ago Job offer upto ₹ 4LPA post internship 31 applicants Share … TRAVELS ONLINE PRIVATE LIMITED Delhi Duration 3 Months Stipend ₹ 3,000 - 6,000 /month View details Travel Consultant PostcardTrip Delhi Duration 3 Months Stipend ₹ 8,000 - 8,001 /mon … Travel Consultant PostcardTrip Delhi Duration 3 Months Stipend ₹ 8,000 - 8,001 /month View details Travel Consultant DREAM VACATION PLANNER Delhi Duration 6 Months Stipend ₹ 10,000 -"
-      },
-      "title": "Travel Consultant Internship",
       "zero_hostel_campus": false
     },
     {
@@ -4137,6 +4249,41 @@
     {
       "alert_status": "Original date unverified",
       "application_note": "",
+      "apply_url": "https://internshala.com/internship/detail/part-time-cuet-exam-counseling-internship-in-multiple-locations-at-unimonks1798604760",
+      "category": "MNC/Startup",
+      "cost_hostel_status": "Delhi NCR commute · Check stipend",
+      "date_conflict": false,
+      "deadline": null,
+      "domain_tags": [
+        "Power/EE"
+      ],
+      "duration": "4 Months",
+      "eligibility": "What are the eligibility criteria for this internship? Please check the \"Who can apply\" section above for the detailed eligibility criteria for  … eck the \"Who can apply\" section above for the detailed eligibility criteria for this role.",
+      "first_seen": "2026-12-30T05:52:28+00:00",
+      "id": "7c966afb66c4b7597f9f52fd09784a97cbfc05f27c9b381ee972bc24764e3971",
+      "last_seen": "2027-01-01T02:41:09+00:00",
+      "linkedin": false,
+      "listed_locations": "",
+      "location": "Gurugram, Delhi, Noida",
+      "match_score": 69,
+      "needs_dates": true,
+      "organization": "Internshala",
+      "posted_on": null,
+      "publication_source": "",
+      "review": "",
+      "sort_date": "2026-12-30",
+      "source": "https://internshala.com/internships/electrical-engineering-internship-in-gurgaon/",
+      "terms": {
+        "fees": "",
+        "hostel": "",
+        "stipend": " Date Starts immediately Immediately Duration 4 Months Stipend ₹ 3,500 - 9,000 /month APPLY BY 29 Jan' 27 Posted 1 day ago Internship Part time 63 applicants Share on WhatsApp Share  … Customer Support FraX Delhi, Gurgaon Duration 6 Months Stipend ₹ 10,000 - 20,000 /month View details Customer Service/Customer Support PIE MATRIX Gurgaon Duration 6 Months Stipend ₹  … /Customer Support PIE MATRIX Gurgaon Duration 6 Months Stipend ₹ 15,000 /month View details Customer Service/Customer Support Crafter60 Gurgaon Duration 6 Months Stipend ₹ 5,000 - 10"
+      },
+      "title": "CUET Exam Counseling Internship",
+      "zero_hostel_campus": false
+    },
+    {
+      "alert_status": "Original date unverified",
+      "application_note": "",
       "apply_url": "https://internshala.com/internship/detail/reel-creation-internship-in-multiple-locations-at-unimonks1798603892",
       "category": "MNC/Startup",
       "cost_hostel_status": "Delhi NCR commute · Check stipend",
@@ -4149,7 +4296,7 @@
       "eligibility": "What are the eligibility criteria for this internship? Please check the \"Who can apply\" section above for the detailed eligibility criteria for  … eck the \"Who can apply\" section above for the detailed eligibility criteria for this role.",
       "first_seen": "2026-12-30T05:52:28+00:00",
       "id": "3ab30cf3ca471f2e79295acb46967a151de7db80eb0caeeb4ef7668d6b35efe4",
-      "last_seen": "2026-12-31T20:53:29+00:00",
+      "last_seen": "2027-01-01T02:41:09+00:00",
       "linkedin": false,
       "listed_locations": "",
       "location": "Gurugram, Delhi, Noida",
@@ -4167,41 +4314,6 @@
         "stipend": " Date Starts immediately Immediately Duration 4 Months Stipend ₹ 3,500 - 10,000 /month APPLY BY 29 Jan' 27 Posted 1 day ago Internship 39 applicants Share on WhatsApp Share on Linked … What is the stipend for the Reel Creation internship at Unimonks? The stipend for the role offers ₹ 3,500 - 10,000 per month. … pend for the Reel Creation internship at Unimonks? The stipend for the role offers ₹ 3,500 - 10,000 per month."
       },
       "title": "Reel Creation Internship",
-      "zero_hostel_campus": false
-    },
-    {
-      "alert_status": "Original date unverified",
-      "application_note": "",
-      "apply_url": "https://internshala.com/internship/detail/part-time-cuet-exam-counseling-internship-in-multiple-locations-at-unimonks1798604760",
-      "category": "MNC/Startup",
-      "cost_hostel_status": "Delhi NCR commute · Check stipend",
-      "date_conflict": false,
-      "deadline": null,
-      "domain_tags": [
-        "Power/EE"
-      ],
-      "duration": "4 Months",
-      "eligibility": "What are the eligibility criteria for this internship? Please check the \"Who can apply\" section above for the detailed eligibility criteria for  … eck the \"Who can apply\" section above for the detailed eligibility criteria for this role.",
-      "first_seen": "2026-12-30T05:52:28+00:00",
-      "id": "7c966afb66c4b7597f9f52fd09784a97cbfc05f27c9b381ee972bc24764e3971",
-      "last_seen": "2026-12-31T20:53:29+00:00",
-      "linkedin": false,
-      "listed_locations": "",
-      "location": "Gurugram, Delhi, Noida",
-      "match_score": 69,
-      "needs_dates": true,
-      "organization": "Internshala",
-      "posted_on": null,
-      "publication_source": "",
-      "review": "",
-      "sort_date": "2026-12-30",
-      "source": "https://internshala.com/internships/electrical-engineering-internship-in-gurgaon/",
-      "terms": {
-        "fees": "",
-        "hostel": "",
-        "stipend": " Date Starts immediately Immediately Duration 4 Months Stipend ₹ 3,500 - 9,000 /month APPLY BY 29 Jan' 27 Posted 1 day ago Internship Part time 60 applicants Share on WhatsApp Share  … /Customer Support PIE MATRIX Gurgaon Duration 6 Months Stipend ₹ 15,000 /month View details Customer Service/Customer Support Crafter60 Gurgaon Duration 6 Months Stipend ₹ 5,000 - 10 … e/Customer Support Crafter60 Gurgaon Duration 6 Months Stipend ₹ 5,000 - 10,000 /month View details Actively hiring Customer Service/Customer Support FraX Delhi, Gurgaon Duration 6 M"
-      },
-      "title": "CUET Exam Counseling Internship",
       "zero_hostel_campus": false
     },
     {
@@ -4255,7 +4367,7 @@
       "eligibility": "What are the eligibility criteria for this internship? Please check the \"Who can apply\" section above for the detailed eligibility criteria for  … eck the \"Who can apply\" section above for the detailed eligibility criteria for this role.",
       "first_seen": "2026-12-29T17:57:07+00:00",
       "id": "94297f0e1fe00a6c3abbf24fb020919926867fae9ed9745db680adcbd6a90f90",
-      "last_seen": "2026-12-31T20:53:29+00:00",
+      "last_seen": "2027-01-01T02:41:09+00:00",
       "linkedin": false,
       "listed_locations": "",
       "location": "Delhi, Gurugram, Noida",
@@ -4270,7 +4382,7 @@
       "terms": {
         "fees": "",
         "hostel": "",
-        "stipend": " Date Starts immediately Immediately Duration 4 Months Stipend ₹ 3,500 - 10,000 /month APPLY BY 28 Jan' 27 Posted 2 days ago Internship Be an early applicant Share on WhatsApp Share  …  Journalism The Hiring Company Delhi Duration 3 Months Stipend ₹ 18,000 - 20,000 /month View details Frequently asked questions Q. … What is the stipend for the Journalism internship at Unimonks? The stipend for the role offers ₹ 3,500 - 10,000 per month."
+        "stipend": " Date Starts immediately Immediately Duration 4 Months Stipend ₹ 3,500 - 10,000 /month APPLY BY 28 Jan' 27 Posted 2 days ago Internship 26 applicants Share on WhatsApp Share on Linke …  Journalism The Hiring Company Delhi Duration 3 Months Stipend ₹ 18,000 - 20,000 /month View details Frequently asked questions Q. … What is the stipend for the Journalism internship at Unimonks? The stipend for the role offers ₹ 3,500 - 10,000 per month."
       },
       "title": "Journalism Internship",
       "zero_hostel_campus": false
@@ -4278,7 +4390,7 @@
     {
       "alert_status": "Original date unverified",
       "application_note": "",
-      "apply_url": "https://internshala.com/internship/detail/embedded-systems-internship-in-multiple-locations-at-genelek-technologies-private-limited1797341630",
+      "apply_url": "https://internshala.com/internship/detail/mechatronics-internship-in-multiple-locations-at-divyastra-dynamics-private-limited1798103682",
       "category": "MNC/Startup",
       "cost_hostel_status": "Delhi NCR commute · Check stipend",
       "date_conflict": false,
@@ -4287,14 +4399,14 @@
         "Embedded",
         "Power/EE"
       ],
-      "duration": "2 Months",
+      "duration": "4 Months",
       "eligibility": "What are the eligibility criteria for this internship? Please check the \"Who can apply\" section above for the detailed eligibility criteria for  … eck the \"Who can apply\" section above for the detailed eligibility criteria for this role.",
-      "first_seen": "2026-12-27T18:48:54+00:00",
-      "id": "e3cf6f04ca6f49ff91811709d5f90905654c94ad63f094ced0c075f47cf687c7",
-      "last_seen": "2026-12-31T20:53:29+00:00",
+      "first_seen": "2026-12-27T23:40:24+00:00",
+      "id": "debc28c10dad6f317a9919301f316549f8833071e94df0b6fb0aaeefb6988765",
+      "last_seen": "2027-01-01T02:41:09+00:00",
       "linkedin": false,
       "listed_locations": "",
-      "location": "Delhi, Gurugram, Noida",
+      "location": "Gurugram, Delhi, Noida",
       "match_score": 81,
       "needs_dates": true,
       "organization": "Internshala",
@@ -4302,13 +4414,13 @@
       "publication_source": "",
       "review": "",
       "sort_date": "2026-12-28",
-      "source": "https://internshala.com/internships/electronics-internship-in-gurgaon/",
+      "source": "https://internshala.com/internships/vlsi-internship-in-gurgaon/",
       "terms": {
         "fees": "",
         "hostel": "",
-        "stipend": " Date Starts immediately Immediately Duration 2 Months Stipend ₹ 10,000 - 17,000 /month APPLY BY 14 Jan' 27 Posted 2 weeks ago Internship 460 applicants Share on WhatsApp Share on Li … What is the stipend for the Embedded Systems internship at GenElek Technologies Private Limited? The stipend for the role offers ₹ 10,000 - … nternship at GenElek Technologies Private Limited? The stipend for the role offers ₹ 10,000 - 17,000 per month."
+        "stipend": " Date Starts immediately Immediately Duration 4 Months Stipend ₹ 10,000 - 12,000 /month APPLY BY 23 Jan' 27 Posted 7 days ago Internship 104 applicants Share on WhatsApp Share on Lin … What is the stipend for the Mechatronics internship at Divyastra Dynamics Private Limited? The stipend for the role offers ₹ 10,000 - 12,00 …  internship at Divyastra Dynamics Private Limited? The stipend for the role offers ₹ 10,000 - 12,000 per month."
       },
-      "title": "Embedded Systems Internship",
+      "title": "Mechatronics Internship",
       "zero_hostel_campus": false
     },
     {
@@ -4327,7 +4439,7 @@
       "eligibility": "What are the eligibility criteria for this internship? Please check the \"Who can apply\" section above for the detailed eligibility criteria for  … eck the \"Who can apply\" section above for the detailed eligibility criteria for this role.",
       "first_seen": "2026-12-27T18:48:54+00:00",
       "id": "e752cc64df78ebc55248008171575bc4731c8d115e0152d98a50f3b34b07c3c1",
-      "last_seen": "2026-12-31T20:53:29+00:00",
+      "last_seen": "2027-01-01T02:41:09+00:00",
       "linkedin": false,
       "listed_locations": "",
       "location": "Delhi, Gurugram, Noida, NCR",
@@ -4342,9 +4454,81 @@
       "terms": {
         "fees": "",
         "hostel": "",
-        "stipend": " Date Starts immediately Immediately Duration 6 Months Stipend ₹ 6,000 - 8,000 /month APPLY BY 15 Jan' 27 Posted 2 weeks ago Internship 30 applicants Share on WhatsApp Share on Linke … orate Services Private Limited Delhi Duration 6 Months Stipend ₹ 2,001 - 10,000 /month View details Business Development (Sales) Ramp Asia Delhi Duration 6 Months Stipend ₹ 8,000 - 1 …  Development (Sales) Ramp Asia Delhi Duration 6 Months Stipend ₹ 8,000 - 10,000 /month View details Business Development (Sales) CaratOS Delhi Duration 3 Months Stipend ₹ 15,000 - 20"
+        "stipend": " Date Starts immediately Immediately Duration 6 Months Stipend ₹ 6,000 - 8,000 /month APPLY BY 15 Jan' 27 Posted 2 weeks ago Internship 30 applicants Share on WhatsApp Share on Linke …  Development (Sales) Ramp Asia Delhi Duration 6 Months Stipend ₹ 8,000 - 10,000 /month View details Business Development (Sales) Kavishala Labs Delhi, Gurgaon Duration 6 Months Stipe … Sales) Kavishala Labs Delhi, Gurgaon Duration 6 Months Stipend ₹ 5,000 - 8,000 /month Part time View details Business Development (Sales) Trifecta Records LLP Delhi (Hybrid) Duration"
       },
       "title": "Mechatronics & Technical Business Development Internship",
+      "zero_hostel_campus": false
+    },
+    {
+      "alert_status": "Original date unverified",
+      "application_note": "",
+      "apply_url": "https://internshala.com/internship/detail/embedded-systems-internship-in-multiple-locations-at-genelek-technologies-private-limited1797341630",
+      "category": "MNC/Startup",
+      "cost_hostel_status": "Delhi NCR commute · Check stipend",
+      "date_conflict": false,
+      "deadline": null,
+      "domain_tags": [
+        "Embedded",
+        "Power/EE"
+      ],
+      "duration": "2 Months",
+      "eligibility": "What are the eligibility criteria for this internship? Please check the \"Who can apply\" section above for the detailed eligibility criteria for  … eck the \"Who can apply\" section above for the detailed eligibility criteria for this role.",
+      "first_seen": "2026-12-27T18:48:54+00:00",
+      "id": "e3cf6f04ca6f49ff91811709d5f90905654c94ad63f094ced0c075f47cf687c7",
+      "last_seen": "2027-01-01T02:41:09+00:00",
+      "linkedin": false,
+      "listed_locations": "",
+      "location": "Delhi, Gurugram, Noida",
+      "match_score": 81,
+      "needs_dates": true,
+      "organization": "Internshala",
+      "posted_on": null,
+      "publication_source": "",
+      "review": "",
+      "sort_date": "2026-12-28",
+      "source": "https://internshala.com/internships/electronics-internship-in-gurgaon/",
+      "terms": {
+        "fees": "",
+        "hostel": "",
+        "stipend": " Date Starts immediately Immediately Duration 2 Months Stipend ₹ 10,000 - 17,000 /month APPLY BY 14 Jan' 27 Posted 2 weeks ago Internship 461 applicants Share on WhatsApp Share on Li … What is the stipend for the Embedded Systems internship at GenElek Technologies Private Limited? The stipend for the role offers ₹ 10,000 - … nternship at GenElek Technologies Private Limited? The stipend for the role offers ₹ 10,000 - 17,000 per month."
+      },
+      "title": "Embedded Systems Internship",
+      "zero_hostel_campus": false
+    },
+    {
+      "alert_status": "Original date unverified",
+      "application_note": "",
+      "apply_url": "https://internshala.com/internship/detail/makers-lab-internship-in-multiple-locations-at-masters-union1796193567",
+      "category": "MNC/Startup",
+      "cost_hostel_status": "Delhi NCR commute · Check stipend",
+      "date_conflict": false,
+      "deadline": null,
+      "domain_tags": [
+        "Embedded",
+        "Power/EE"
+      ],
+      "duration": "2 Months",
+      "eligibility": "Candidates in their 3rd year/Final year of Electronics/Mechatronics/Electricals. … What are the eligibility criteria for this internship? Please check the \"Who can apply\" section above for the detailed eligibility criteria for  … eck the \"Who can apply\" section above for the detailed eligibility criteria for this role.",
+      "first_seen": "2026-12-27T18:48:54+00:00",
+      "id": "f8d3a014ac7fe8c28fc011a6f59bb755264c8174c08a51b6812c2f58e225dbb1",
+      "last_seen": "2027-01-01T02:41:09+00:00",
+      "linkedin": false,
+      "listed_locations": "",
+      "location": "Delhi, Gurugram, Noida",
+      "match_score": 81,
+      "needs_dates": true,
+      "organization": "Internshala",
+      "posted_on": null,
+      "publication_source": "",
+      "review": "",
+      "sort_date": "2026-12-28",
+      "source": "https://internshala.com/internships/electronics-internship-in-gurgaon/",
+      "terms": {
+        "fees": "",
+        "hostel": "",
+        "stipend": " Date Starts immediately Immediately Duration 2 Months Stipend ₹ 15,000 /month APPLY BY 1 Jan' 27 Posted 3 weeks ago Internship 218 applicants Share on WhatsApp Share on LinkedIn Sha … What is the stipend for the Makers Lab internship at Masters' Union? The stipend for the role offers ₹ 15,000 per month. … d for the Makers Lab internship at Masters' Union? The stipend for the role offers ₹ 15,000 per month."
+      },
+      "title": "Makers Lab Internship",
       "zero_hostel_campus": false
     },
     {
@@ -4363,7 +4547,7 @@
       "eligibility": "What are the eligibility criteria for this internship? Please check the \"Who can apply\" section above for the detailed eligibility criteria for  … eck the \"Who can apply\" section above for the detailed eligibility criteria for this role.",
       "first_seen": "2026-12-27T18:48:54+00:00",
       "id": "833443848e561954ac7f8e0da499067f505f320c27e0cfe33ffdd390d2452fbb",
-      "last_seen": "2026-12-31T20:53:29+00:00",
+      "last_seen": "2027-01-01T02:41:09+00:00",
       "linkedin": false,
       "listed_locations": "",
       "location": "Delhi",
@@ -4386,77 +4570,6 @@
     {
       "alert_status": "Original date unverified",
       "application_note": "",
-      "apply_url": "https://internshala.com/internship/detail/makers-lab-internship-in-multiple-locations-at-masters-union1796193567",
-      "category": "MNC/Startup",
-      "cost_hostel_status": "Delhi NCR commute · Check stipend",
-      "date_conflict": false,
-      "deadline": null,
-      "domain_tags": [
-        "Embedded",
-        "Power/EE"
-      ],
-      "duration": "2 Months",
-      "eligibility": "Candidates in their 3rd year/Final year of Electronics/Mechatronics/Electricals. … What are the eligibility criteria for this internship? Please check the \"Who can apply\" section above for the detailed eligibility criteria for  … eck the \"Who can apply\" section above for the detailed eligibility criteria for this role.",
-      "first_seen": "2026-12-27T18:48:54+00:00",
-      "id": "f8d3a014ac7fe8c28fc011a6f59bb755264c8174c08a51b6812c2f58e225dbb1",
-      "last_seen": "2026-12-31T20:53:29+00:00",
-      "linkedin": false,
-      "listed_locations": "",
-      "location": "Delhi, Gurugram, Noida",
-      "match_score": 81,
-      "needs_dates": true,
-      "organization": "Internshala",
-      "posted_on": null,
-      "publication_source": "",
-      "review": "",
-      "sort_date": "2026-12-28",
-      "source": "https://internshala.com/internships/vlsi-internship-in-gurgaon/",
-      "terms": {
-        "fees": "",
-        "hostel": "",
-        "stipend": " Date Starts immediately Immediately Duration 2 Months Stipend ₹ 15,000 /month APPLY BY 1 Jan' 27 Posted 3 weeks ago Internship 218 applicants Share on WhatsApp Share on LinkedIn Sha … What is the stipend for the Makers Lab internship at Masters' Union? The stipend for the role offers ₹ 15,000 per month. … d for the Makers Lab internship at Masters' Union? The stipend for the role offers ₹ 15,000 per month."
-      },
-      "title": "Makers Lab Internship",
-      "zero_hostel_campus": false
-    },
-    {
-      "alert_status": "Original date unverified",
-      "application_note": "",
-      "apply_url": "https://internshala.com/internship/detail/annotation-internship-in-multiple-locations-at-cosmictech-builders-private-limited1797655915",
-      "category": "MNC/Startup",
-      "cost_hostel_status": "Delhi NCR commute · Check stipend",
-      "date_conflict": false,
-      "deadline": null,
-      "domain_tags": [
-        "Power/EE"
-      ],
-      "duration": "2 Months",
-      "eligibility": "What are the eligibility criteria for this internship? Please check the \"Who can apply\" section above for the detailed eligibility criteria for  … eck the \"Who can apply\" section above for the detailed eligibility criteria for this role.",
-      "first_seen": "2026-12-27T18:48:54+00:00",
-      "id": "82af0208452992cb121815154470af8292f8e56095063c9906e319f804964b50",
-      "last_seen": "2026-12-31T20:53:29+00:00",
-      "linkedin": false,
-      "listed_locations": "",
-      "location": "Delhi, Noida, Gurugram",
-      "match_score": 69,
-      "needs_dates": true,
-      "organization": "Internshala",
-      "posted_on": null,
-      "publication_source": "",
-      "review": "",
-      "sort_date": "2026-12-28",
-      "source": "https://internshala.com/internships/embedded-systems-internship-in-delhi/",
-      "terms": {
-        "fees": "",
-        "hostel": "",
-        "stipend": " Date Starts immediately Immediately Duration 2 Months Stipend ₹ 10,000 - 12,000 /month APPLY BY 18 Jan' 27 Posted 1 week ago Job offer upto ₹ 2.8LPA post internship 135 applicants S … What is the stipend for the Annotation internship at Cosmictech Builders Private Limited? The stipend for the role offers ₹ 10,000 - 12,000 … internship at Cosmictech Builders Private Limited? The stipend for the role offers ₹ 10,000 - 12,000 per month."
-      },
-      "title": "Annotation Internship",
-      "zero_hostel_campus": false
-    },
-    {
-      "alert_status": "Original date unverified",
-      "application_note": "",
       "apply_url": "https://internshala.com/internship/detail/electrical-engineering-internship-in-multiple-locations-at-advit-ventures1797676112",
       "category": "MNC/Startup",
       "cost_hostel_status": "Delhi NCR commute · Check stipend",
@@ -4469,7 +4582,7 @@
       "eligibility": "What are the eligibility criteria for this internship? Please check the \"Who can apply\" section above for the detailed eligibility criteria for  … eck the \"Who can apply\" section above for the detailed eligibility criteria for this role.",
       "first_seen": "2026-12-27T18:48:54+00:00",
       "id": "b336c5751305b86736316643967d1ea807e4733364ad03ac84a4b3ac3036c0f0",
-      "last_seen": "2026-12-31T20:53:29+00:00",
+      "last_seen": "2027-01-01T02:41:09+00:00",
       "linkedin": false,
       "listed_locations": "",
       "location": "Delhi, Gurugram, NCR, Noida",
@@ -4480,7 +4593,7 @@
       "publication_source": "",
       "review": "",
       "sort_date": "2026-12-28",
-      "source": "https://internshala.com/internships/vlsi-internship-in-noida/",
+      "source": "https://internshala.com/internships/vlsi-internship-in-gurgaon/",
       "terms": {
         "fees": "",
         "hostel": "",
@@ -4505,7 +4618,7 @@
       "eligibility": "B.E./B.Tech or M.E./M.Tech in electrical, electronics, instrumentation, mechatronics or power electronics.",
       "first_seen": "2026-12-27T18:48:54+00:00",
       "id": "d47bbdcfbc4dd3eeee9f25634294a077ae0b5ef7640c979803a9e6b108c43fcc",
-      "last_seen": "2026-12-31T20:53:29+00:00",
+      "last_seen": "2027-01-01T02:41:09+00:00",
       "linkedin": false,
       "listed_locations": "Delhi Delhi",
       "location": "Delhi",
@@ -4528,78 +4641,6 @@
     {
       "alert_status": "Older than seven days",
       "application_note": "",
-      "apply_url": "https://internshala.com/internship/detail/electronics-engineering-internship-in-delhi-at-swiss-auto-products1797409843",
-      "category": "MNC/Startup",
-      "cost_hostel_status": "Delhi NCR commute · Check stipend",
-      "date_conflict": false,
-      "deadline": "2027-01-15",
-      "domain_tags": [
-        "Embedded",
-        "Power/EE"
-      ],
-      "duration": "6 months",
-      "eligibility": "ect Documents QUALIFICATION:- Diploma in Electronics & B.Tech will be preferred About Company: SWISS is a name that is renowned worldwide for manufacturing and supplying automotive ",
-      "first_seen": "2026-12-27T18:48:54+00:00",
-      "id": "8a2adccd5e911e6c2ac58837671be69af82d779ce62e337200f5329b71aba8f8",
-      "last_seen": "2026-12-31T20:53:29+00:00",
-      "linkedin": false,
-      "listed_locations": "Delhi Delhi",
-      "location": "Delhi",
-      "match_score": 86,
-      "needs_dates": true,
-      "organization": "Swiss Auto Products",
-      "posted_on": "2026-12-16",
-      "publication_source": "careers",
-      "review": "",
-      "sort_date": "2026-12-16",
-      "source": "https://internshala.com/internships/vlsi-internship-in-gurgaon/",
-      "terms": {
-        "fees": "",
-        "hostel": "",
-        "stipend": "lls and interests are Electronics Engineering students Stipend: INR₹ 14,000 - 18,000 /month Deadline: 2027-01-15 23:59:59 Other perks: Certificate, Flexible work hours Skills require"
-      },
-      "title": "Electronics Engineering - Internship",
-      "zero_hostel_campus": false
-    },
-    {
-      "alert_status": "Older than seven days",
-      "application_note": "",
-      "apply_url": "https://internshala.com/internship/detail/embedded-systems-internship-in-delhi-at-xilir-technologies-llp1797315639",
-      "category": "MNC/Startup",
-      "cost_hostel_status": "Delhi NCR commute · Check stipend",
-      "date_conflict": false,
-      "deadline": "2027-01-14",
-      "domain_tags": [
-        "Embedded",
-        "Power/EE"
-      ],
-      "duration": "6 months",
-      "eligibility": "",
-      "first_seen": "2026-12-27T18:48:54+00:00",
-      "id": "b61873839b3b6d77b9fb5bad6cb3cd8db3daef70dc1132089d449ca7e121f1e9",
-      "last_seen": "2026-12-31T20:53:29+00:00",
-      "linkedin": false,
-      "listed_locations": "Delhi Delhi",
-      "location": "Delhi",
-      "match_score": 86,
-      "needs_dates": true,
-      "organization": "XiLiR Technologies LLP",
-      "posted_on": "2026-12-15",
-      "publication_source": "careers",
-      "review": "",
-      "sort_date": "2026-12-15",
-      "source": "https://internshala.com/internships/vlsi-internship-in-gurgaon/",
-      "terms": {
-        "fees": "",
-        "hostel": "",
-        "stipend": "ng students * Freshers looking for jobs may also apply Stipend: INR₹ 6,000 - 12,000 /month Deadline: 2027-01-14 23:59:59 Other perks: Certificate, Letter of recommendation, Informal  … Additional information: Stipend Structure: Fixed pay: ₹ 5,000 - 10,000 /month Incentive pay: ₹ 1,000 - 2,000 /month Job offer: On successful conversion"
-      },
-      "title": "Embedded Systems - Internship",
-      "zero_hostel_campus": false
-    },
-    {
-      "alert_status": "Older than seven days",
-      "application_note": "",
       "apply_url": "https://internshala.com/internship/detail/electrical-engineering-internship-in-noida-at-globenex-projects-pvt-ltd1797066752",
       "category": "MNC/Startup",
       "cost_hostel_status": "Delhi NCR commute · Check stipend",
@@ -4612,7 +4653,7 @@
       "eligibility": "",
       "first_seen": "2026-12-27T18:48:54+00:00",
       "id": "1df9e55bee29ba549ed2146c5d12f211918fa6e3820aa107efb163a8224822bc",
-      "last_seen": "2026-12-31T20:53:29+00:00",
+      "last_seen": "2027-01-01T02:41:09+00:00",
       "linkedin": false,
       "listed_locations": "Noida Uttar Pradesh",
       "location": "Noida",
@@ -4635,26 +4676,25 @@
     {
       "alert_status": "Older than seven days",
       "application_note": "",
-      "apply_url": "https://internshala.com/internship/detail/electronics-engineering-internship-in-delhi-at-identium-tech-solutions1796816159",
+      "apply_url": "https://internshala.com/internship/detail/engineer-electrical-internship-in-gurgaon-at-jay-switches-india-pvt-limited1796798571",
       "category": "MNC/Startup",
       "cost_hostel_status": "Delhi NCR commute · Check stipend",
       "date_conflict": false,
       "deadline": "2027-01-08",
       "domain_tags": [
-        "Embedded",
         "Power/EE"
       ],
       "duration": "6 months",
       "eligibility": "",
       "first_seen": "2026-12-27T18:48:54+00:00",
-      "id": "bfdb1d33f2128fb2c47982d5d99e8cf66a91e9b2def6d0398ae2cbe1664dfe4b",
-      "last_seen": "2026-12-31T20:53:29+00:00",
+      "id": "96e9008da7ce4a3f8321dad5511eb1435ba396a1cee499ced08d9cdc04a1f466",
+      "last_seen": "2027-01-01T02:41:09+00:00",
       "linkedin": false,
-      "listed_locations": "Delhi Delhi",
-      "location": "Delhi",
-      "match_score": 86,
+      "listed_locations": "Gurgaon Haryana",
+      "location": "Gurugram",
+      "match_score": 74,
       "needs_dates": true,
-      "organization": "Identium Tech Solutions",
+      "organization": "Jay switches India Pvt limited",
       "posted_on": "2026-12-09",
       "publication_source": "careers",
       "review": "",
@@ -4663,9 +4703,9 @@
       "terms": {
         "fees": "",
         "hostel": "",
-        "stipend": "lls and interests are Electronics Engineering students Stipend: INR₹ 12,000 - 15,000 /month Deadline: 2027-01-08 23:59:59 Other perks: Certificate, Free snacks & beverages Skills req"
+        "stipend": "are Mechanical Engineering students Stipend: INR₹ 15,000 /month Deadline: 2027-01-08 23:59:59 Other perks: Certificate, Letter of recommendation Skills required: P"
       },
-      "title": "Electronics Engineering - Internship",
+      "title": "Engineer Electrical - Internship",
       "zero_hostel_campus": false
     },
     {
@@ -4683,7 +4723,7 @@
       "eligibility": "",
       "first_seen": "2026-12-27T23:40:24+00:00",
       "id": "81f7bcc415ed214602084d5985534dd015513a0e6aff3a7be6feff0f982cd4e3",
-      "last_seen": "2026-12-31T20:53:29+00:00",
+      "last_seen": "2027-01-01T02:41:09+00:00",
       "linkedin": false,
       "listed_locations": "Delhi Delhi",
       "location": "Delhi",
@@ -4719,7 +4759,7 @@
       "eligibility": "Diploma, ITI, or B.Tech in electronics, instrumentation, electronics and communication, or a related field 2.",
       "first_seen": "2026-12-27T23:40:24+00:00",
       "id": "11ed360a223722defde0631fb421712f0b4a472fd6a73742d4f5cd4c7e4515c3",
-      "last_seen": "2026-12-31T20:53:29+00:00",
+      "last_seen": "2027-01-01T02:41:09+00:00",
       "linkedin": false,
       "listed_locations": "Delhi Delhi",
       "location": "Delhi",
@@ -4737,41 +4777,6 @@
         "stipend": "lls and interests are Electronics Engineering students Stipend: INR₹ 18,000 - 23,000 /month Deadline: 2027-01-05 23:59:59 Other perks: Certificate, Informal dress code Skills require"
       },
       "title": "Electronic Testing Assistant - Internship",
-      "zero_hostel_campus": false
-    },
-    {
-      "alert_status": "Older than seven days",
-      "application_note": "",
-      "apply_url": "https://internshala.com/internship/detail/python-development-internship-in-noida-at-mintoak-innovations-private-limited1796288734",
-      "category": "MNC/Startup",
-      "cost_hostel_status": "Delhi NCR commute · Check stipend",
-      "date_conflict": false,
-      "deadline": "2027-01-02",
-      "domain_tags": [
-        "Embedded"
-      ],
-      "duration": "6 months",
-      "eligibility": "",
-      "first_seen": "2026-12-31T12:06:54+00:00",
-      "id": "387e9d3865eb0a43704960fc45f01813a1d7d72c26f245a0d64f7c43a9b7d648",
-      "last_seen": "2026-12-31T20:53:29+00:00",
-      "linkedin": false,
-      "listed_locations": "Noida Uttar Pradesh",
-      "location": "Noida",
-      "match_score": 74,
-      "needs_dates": true,
-      "organization": "Mintoak Innovations Private Limited",
-      "posted_on": "2026-12-03",
-      "publication_source": "careers",
-      "review": "",
-      "sort_date": "2026-12-03",
-      "source": "https://internshala.com/internships/embedded-systems-internship-in-gurgaon/",
-      "terms": {
-        "fees": "",
-        "hostel": "",
-        "stipend": "nd interests are Computer Science Engineering students Stipend: INR₹ 15,000 /month Deadline: 2027-01-02 23:59:59 Other perks: Certificate, 5 days a week Skills required: Python and R"
-      },
-      "title": "Python Development - Internship",
       "zero_hostel_campus": false
     },
     {
@@ -4911,7 +4916,7 @@
     {
       "category": "PSU",
       "city": "",
-      "found": 2,
+      "found": 3,
       "fresh": 0,
       "kind": "html",
       "matched": 0,
@@ -5013,7 +5018,7 @@
       "matched": 0,
       "name": "NIT Delhi",
       "program": "Summer Internship",
-      "status": "ok",
+      "status": "ConnectTimeout",
       "url": "https://nitdelhi.ac.in/"
     },
     {
@@ -5167,42 +5172,6 @@
       "fresh": 0,
       "kind": "workday",
       "matched": 0,
-      "name": "Cadence",
-      "program": "",
-      "status": "HTTP 429",
-      "url": "https://cadence.wd1.myworkdayjobs.com/wday/cxs/cadence/External_Careers/jobs"
-    },
-    {
-      "category": "MNC/Startup",
-      "city": "",
-      "found": 0,
-      "fresh": 0,
-      "kind": "workday",
-      "matched": 0,
-      "name": "Analog Devices",
-      "program": "",
-      "status": "HTTP 429",
-      "url": "https://analogdevices.wd1.myworkdayjobs.com/wday/cxs/analogdevices/External/jobs"
-    },
-    {
-      "category": "MNC/Startup",
-      "city": "",
-      "found": 0,
-      "fresh": 0,
-      "kind": "workday",
-      "matched": 0,
-      "name": "Microchip",
-      "program": "",
-      "status": "HTTP 429",
-      "url": "https://microchiphr.wd5.myworkdayjobs.com/wday/cxs/microchiphr/External/jobs"
-    },
-    {
-      "category": "MNC/Startup",
-      "city": "",
-      "found": 0,
-      "fresh": 0,
-      "kind": "workday",
-      "matched": 0,
       "name": "GE Vernova",
       "program": "",
       "status": "HTTP 429",
@@ -5243,6 +5212,42 @@
       "program": "",
       "status": "HTTP 429",
       "url": "https://intel.wd1.myworkdayjobs.com/wday/cxs/intel/External/jobs"
+    },
+    {
+      "category": "MNC/Startup",
+      "city": "",
+      "found": 0,
+      "fresh": 0,
+      "kind": "workday",
+      "matched": 0,
+      "name": "Cadence",
+      "program": "",
+      "status": "HTTP 429",
+      "url": "https://cadence.wd1.myworkdayjobs.com/wday/cxs/cadence/External_Careers/jobs"
+    },
+    {
+      "category": "MNC/Startup",
+      "city": "",
+      "found": 0,
+      "fresh": 0,
+      "kind": "workday",
+      "matched": 0,
+      "name": "Analog Devices",
+      "program": "",
+      "status": "HTTP 429",
+      "url": "https://analogdevices.wd1.myworkdayjobs.com/wday/cxs/analogdevices/External/jobs"
+    },
+    {
+      "category": "MNC/Startup",
+      "city": "",
+      "found": 0,
+      "fresh": 0,
+      "kind": "workday",
+      "matched": 0,
+      "name": "Microchip",
+      "program": "",
+      "status": "HTTP 429",
+      "url": "https://microchiphr.wd5.myworkdayjobs.com/wday/cxs/microchiphr/External/jobs"
     },
     {
       "category": "DRDO",
@@ -5358,7 +5363,7 @@
       "found": 8,
       "fresh": 0,
       "kind": "careers",
-      "matched": 6,
+      "matched": 4,
       "name": "Internshala",
       "program": "",
       "status": "ok",
@@ -5370,7 +5375,7 @@
       "found": 8,
       "fresh": 0,
       "kind": "careers",
-      "matched": 6,
+      "matched": 4,
       "name": "Internshala",
       "program": "",
       "status": "ok",
@@ -5382,7 +5387,7 @@
       "found": 8,
       "fresh": 0,
       "kind": "careers",
-      "matched": 6,
+      "matched": 4,
       "name": "Internshala",
       "program": "",
       "status": "ok",
@@ -5404,7 +5409,7 @@
       "category": "MNC/Startup",
       "city": "",
       "found": 8,
-      "fresh": 0,
+      "fresh": 1,
       "kind": "careers",
       "matched": 8,
       "name": "Internshala",
@@ -5416,7 +5421,7 @@
       "category": "MNC/Startup",
       "city": "",
       "found": 8,
-      "fresh": 0,
+      "fresh": 1,
       "kind": "careers",
       "matched": 8,
       "name": "Internshala",
@@ -5442,7 +5447,7 @@
       "found": 8,
       "fresh": 0,
       "kind": "careers",
-      "matched": 4,
+      "matched": 3,
       "name": "Internshala",
       "program": "",
       "status": "ok",
@@ -5454,7 +5459,7 @@
       "found": 8,
       "fresh": 0,
       "kind": "careers",
-      "matched": 5,
+      "matched": 4,
       "name": "Internshala",
       "program": "",
       "status": "ok",
@@ -5464,7 +5469,7 @@
       "category": "MNC/Startup",
       "city": "",
       "found": 8,
-      "fresh": 0,
+      "fresh": 1,
       "kind": "careers",
       "matched": 8,
       "name": "Internshala",
@@ -5476,7 +5481,7 @@
       "category": "MNC/Startup",
       "city": "",
       "found": 8,
-      "fresh": 0,
+      "fresh": 1,
       "kind": "careers",
       "matched": 8,
       "name": "Internshala",
@@ -5488,7 +5493,7 @@
       "category": "MNC/Startup",
       "city": "",
       "found": 8,
-      "fresh": 0,
+      "fresh": 1,
       "kind": "careers",
       "matched": 8,
       "name": "Internshala",
@@ -5505,7 +5510,7 @@
       "matched": 0,
       "name": "LinkedIn",
       "program": "",
-      "status": "ok",
+      "status": "HTTP 503",
       "url": "https://news.google.com/rss/search?q=site%3Alinkedin.com%2Fposts%2F+%28%22intern%22+OR+%22internship%22%29+%28%22VLSI%22+OR+%22embedded%22+OR+%22electrical%22+OR+%22FPGA%22%29+%28%22Delhi%22+OR+%22Noida%22+OR+%22Gurugram%22+OR+%22Gurgaon%22%29+when%3A7d&hl=en-IN&gl=IN&ceid=IN%3Aen"
     },
     {
@@ -5517,7 +5522,7 @@
       "matched": 0,
       "name": "LinkedIn",
       "program": "",
-      "status": "ok",
+      "status": "HTTP 503",
       "url": "https://news.google.com/rss/search?q=site%3Alinkedin.com%2Fposts%2F+%28%22intern%22+OR+%22internship%22%29+%28RTL+OR+Verilog+OR+ASIC+OR+firmware+OR+hardware+OR+%22power+electronics%22%29+%28%22Delhi%22+OR+%22Noida%22+OR+%22Gurugram%22+OR+%22Gurgaon%22%29+when%3A7d&hl=en-IN&gl=IN&ceid=IN%3Aen"
     },
     {
@@ -5529,7 +5534,7 @@
       "matched": 0,
       "name": "LinkedIn",
       "program": "",
-      "status": "ok",
+      "status": "HTTP 503",
       "url": "https://news.google.com/rss/search?q=site%3Alinkedin.com%2Fposts%2F+%28%22intern%22+OR+%22internship%22%29+%28electronics+OR+electrical+OR+embedded+OR+VLSI%29+%28resume+OR+CV+OR+email%29+%28%22Delhi%22+OR+%22Noida%22+OR+%22Gurugram%22+OR+%22Gurgaon%22%29+when%3A7d&hl=en-IN&gl=IN&ceid=IN%3Aen"
     },
     {
@@ -5541,7 +5546,7 @@
       "matched": 0,
       "name": "Academic",
       "program": "",
-      "status": "ok",
+      "status": "HTTP 503",
       "url": "https://news.google.com/rss/search?q=%28%22IIT+Delhi%22+OR+%22NIT+Delhi%22+OR+%22IIIT+Delhi%22+OR+NSUT%29+%22summer+internship%22+when%3A7d&hl=en-IN&gl=IN&ceid=IN%3Aen"
     },
     {
@@ -5553,7 +5558,7 @@
       "matched": 0,
       "name": "Academic",
       "program": "",
-      "status": "ok",
+      "status": "HTTP 503",
       "url": "https://news.google.com/rss/search?q=%28%22IIT+Roorkee%22+OR+%22IIT+Madras%22+OR+%22IIT+Kanpur%22+OR+%22IIT+Kharagpur%22%29+%28internship+OR+%22summer+fellowship%22%29+when%3A7d&hl=en-IN&gl=IN&ceid=IN%3Aen"
     },
     {
@@ -5565,7 +5570,7 @@
       "matched": 0,
       "name": "AICTE",
       "program": "",
-      "status": "ok",
+      "status": "HTTP 503",
       "url": "https://news.google.com/rss/search?q=AICTE+internship+%28Delhi+OR+Noida+OR+Gurugram%29+%28electrical+OR+embedded+OR+VLSI%29+when%3A7d&hl=en-IN&gl=IN&ceid=IN%3Aen"
     },
     {
@@ -5577,7 +5582,7 @@
       "matched": 0,
       "name": "DRDO",
       "program": "",
-      "status": "ok",
+      "status": "HTTP 503",
       "url": "https://news.google.com/rss/search?q=%28DRDO+OR+SSPL+OR+SAG+OR+INMAS+OR+DIPAS+OR+ISSA+OR+CFEES+OR+DTRL+OR+LASTEC%29+internship+when%3A7d&hl=en-IN&gl=IN&ceid=IN%3Aen"
     },
     {
@@ -5589,307 +5594,367 @@
       "matched": 0,
       "name": "PSU",
       "program": "",
-      "status": "HTTP 429",
+      "status": "HTTP 503",
       "url": "https://news.google.com/rss/search?q=%28NTPC+OR+POWERGRID+OR+BHEL+OR+IOCL+OR+ONGC+OR+GAIL%29+%28internship+OR+%22summer+training%22%29+when%3A7d&hl=en-IN&gl=IN&ceid=IN%3Aen"
     },
     {
       "category": "PSU",
+      "city": "",
       "found": 0,
       "fresh": 0,
       "kind": "rss",
       "matched": 0,
       "name": "PSU",
-      "status": "Skipped after HTTP block",
+      "program": "",
+      "status": "HTTP 503",
       "url": "https://news.google.com/rss/search?q=%28Grid-India+OR+DMRC+OR+EIL+OR+NPCIL+OR+BEL+OR+SECI+OR+RailTel+OR+PGCIL+OR+POSOCO%29+%28internship+OR+%22summer+training%22%29+when%3A7d&hl=en-IN&gl=IN&ceid=IN%3Aen"
     },
     {
       "category": "MNC/Startup",
+      "city": "",
       "found": 0,
       "fresh": 0,
       "kind": "rss",
       "matched": 0,
       "name": "Industry",
-      "status": "Skipped after HTTP block",
+      "program": "",
+      "status": "HTTP 503",
       "url": "https://news.google.com/rss/search?q=%28%22Marvell%22+OR+%22Broadcom%22+OR+%22Keysight%22+OR+%22Arm%22+OR+%22Silicon+Labs%22%29+%28intern+OR+internship%29+%28Delhi+OR+Noida+OR+Gurgaon+OR+Gurugram+OR+NCR%29+when%3A7d&hl=en-IN&gl=IN&ceid=IN%3Aen"
     },
     {
       "category": "MNC/Startup",
+      "city": "",
       "found": 0,
       "fresh": 0,
       "kind": "rss",
       "matched": 0,
       "name": "Industry",
-      "status": "Skipped after HTTP block",
+      "program": "",
+      "status": "HTTP 503",
       "url": "https://news.google.com/rss/search?q=%28%22Texas+Instruments%22+OR+%22Qualcomm%22+OR+%22AMD%22+OR+%22Intel%22+OR+%22NVIDIA%22%29+%28intern+OR+internship%29+%28Delhi+OR+Noida+OR+Gurgaon+OR+Gurugram+OR+NCR%29+when%3A7d&hl=en-IN&gl=IN&ceid=IN%3Aen"
     },
     {
       "category": "MNC/Startup",
+      "city": "",
       "found": 0,
       "fresh": 0,
       "kind": "rss",
       "matched": 0,
       "name": "Industry",
-      "status": "Skipped after HTTP block",
+      "program": "",
+      "status": "HTTP 503",
       "url": "https://news.google.com/rss/search?q=%28%22Synopsys%22+OR+%22Cadence%22+OR+%22NXP%22+OR+%22STMicroelectronics%22+OR+%22MediaTek%22%29+%28intern+OR+internship%29+%28Delhi+OR+Noida+OR+Gurgaon+OR+Gurugram+OR+NCR%29+when%3A7d&hl=en-IN&gl=IN&ceid=IN%3Aen"
     },
     {
       "category": "MNC/Startup",
+      "city": "",
       "found": 0,
       "fresh": 0,
       "kind": "rss",
       "matched": 0,
       "name": "Industry",
-      "status": "Skipped after HTTP block",
+      "program": "",
+      "status": "HTTP 503",
       "url": "https://news.google.com/rss/search?q=%28%22Samsung+Semiconductor%22+OR+%22Renesas%22+OR+%22Infineon%22+OR+%22Analog+Devices%22+OR+%22Microchip%22%29+%28intern+OR+internship%29+%28Delhi+OR+Noida+OR+Gurgaon+OR+Gurugram+OR+NCR%29+when%3A7d&hl=en-IN&gl=IN&ceid=IN%3Aen"
     },
     {
       "category": "MNC/Startup",
+      "city": "",
       "found": 0,
       "fresh": 0,
       "kind": "rss",
       "matched": 0,
       "name": "Industry",
-      "status": "Skipped after HTTP block",
+      "program": "",
+      "status": "HTTP 503",
       "url": "https://news.google.com/rss/search?q=%28%22Siemens%22+OR+%22Schneider+Electric%22+OR+%22ABB%22+OR+%22GE+Vernova%22+OR+%22Hitachi+Energy%22%29+%28intern+OR+internship%29+%28Delhi+OR+Noida+OR+Gurgaon+OR+Gurugram+OR+NCR%29+when%3A7d&hl=en-IN&gl=IN&ceid=IN%3Aen"
     },
     {
       "category": "MNC/Startup",
+      "city": "",
       "found": 0,
       "fresh": 0,
       "kind": "rss",
       "matched": 0,
       "name": "Industry",
-      "status": "Skipped after HTTP block",
+      "program": "",
+      "status": "HTTP 503",
       "url": "https://news.google.com/rss/search?q=%28%22Euler+Motors%22+OR+%22Exicom%22+OR+%22Okinawa%22+OR+%22Vecmocon%22+OR+%22Battery+Smart%22%29+%28intern+OR+internship%29+%28Delhi+OR+Noida+OR+Gurgaon+OR+Gurugram+OR+NCR%29+when%3A7d&hl=en-IN&gl=IN&ceid=IN%3Aen"
     },
     {
       "category": "MNC/Startup",
+      "city": "",
       "found": 0,
       "fresh": 0,
       "kind": "rss",
       "matched": 0,
       "name": "Industry",
-      "status": "Skipped after HTTP block",
+      "program": "",
+      "status": "HTTP 503",
       "url": "https://news.google.com/rss/search?q=%28%22Addverb%22+OR+%22ideaForge%22+OR+%22Havells%22%29+%28intern+OR+internship%29+%28Delhi+OR+Noida+OR+Gurgaon+OR+Gurugram+OR+NCR%29+when%3A7d&hl=en-IN&gl=IN&ceid=IN%3Aen"
     },
     {
       "category": "MNC/Startup",
+      "city": "",
       "found": 0,
       "fresh": 0,
       "kind": "rss",
       "matched": 0,
       "name": "Industry",
-      "status": "Skipped after HTTP block",
+      "program": "",
+      "status": "HTTP 503",
       "url": "https://news.google.com/rss/search?q=%28VLSI+OR+RTL+OR+Verilog+OR+ASIC+OR+FPGA%29+%28intern+OR+internship%29+%28Delhi+OR+Noida+OR+Gurgaon+OR+Gurugram+OR+NCR%29+when%3A7d&hl=en-IN&gl=IN&ceid=IN%3Aen"
     },
     {
       "category": "MNC/Startup",
+      "city": "",
       "found": 0,
       "fresh": 0,
       "kind": "rss",
       "matched": 0,
       "name": "Industry",
-      "status": "Skipped after HTTP block",
+      "program": "",
+      "status": "HTTP 503",
       "url": "https://news.google.com/rss/search?q=%28Embedded+OR+firmware+OR+hardware+OR+%22EV+startup%22%29+%28intern+OR+internship%29+%28Delhi+OR+Noida+OR+Gurgaon+OR+Gurugram+OR+NCR%29+when%3A7d&hl=en-IN&gl=IN&ceid=IN%3Aen"
     },
     {
       "category": "MNC/Startup",
+      "city": "",
       "found": 0,
       "fresh": 0,
       "kind": "rss",
       "matched": 0,
       "name": "Industry",
-      "status": "Skipped after HTTP block",
+      "program": "",
+      "status": "HTTP 503",
       "url": "https://news.google.com/rss/search?q=%28%22power+systems%22+OR+electrical%29+%28intern+OR+internship%29+%28Delhi+OR+Noida+OR+Gurgaon+OR+Gurugram+OR+NCR%29+when%3A7d&hl=en-IN&gl=IN&ceid=IN%3Aen"
     },
     {
       "category": "MNC/Startup",
+      "city": "",
       "found": 0,
       "fresh": 0,
       "kind": "rss",
       "matched": 0,
       "name": "internshala.com",
-      "status": "Skipped after HTTP block",
+      "program": "",
+      "status": "HTTP 503",
       "url": "https://news.google.com/rss/search?q=site%3Ainternshala.com+internship+%28electronics+OR+VLSI+OR+embedded+OR+electrical%29+%28Delhi+OR+Noida+OR+Gurugram%29+when%3A7d&hl=en-IN&gl=IN&ceid=IN%3Aen"
     },
     {
       "category": "MNC/Startup",
+      "city": "",
       "found": 0,
       "fresh": 0,
       "kind": "rss",
       "matched": 0,
       "name": "unstop.com",
-      "status": "Skipped after HTTP block",
+      "program": "",
+      "status": "HTTP 503",
       "url": "https://news.google.com/rss/search?q=site%3Aunstop.com+internship+%28electronics+OR+VLSI+OR+embedded+OR+electrical%29+%28Delhi+OR+Noida+OR+Gurugram%29+when%3A7d&hl=en-IN&gl=IN&ceid=IN%3Aen"
     },
     {
       "category": "MNC/Startup",
+      "city": "",
       "found": 0,
       "fresh": 0,
       "kind": "rss",
       "matched": 0,
       "name": "wellfound.com",
-      "status": "Skipped after HTTP block",
+      "program": "",
+      "status": "HTTP 503",
       "url": "https://news.google.com/rss/search?q=site%3Awellfound.com+internship+%28electronics+OR+VLSI+OR+embedded+OR+electrical%29+%28Delhi+OR+Noida+OR+Gurugram%29+when%3A7d&hl=en-IN&gl=IN&ceid=IN%3Aen"
     },
     {
       "category": "MNC/Startup",
+      "city": "",
       "found": 0,
       "fresh": 0,
       "kind": "rss",
       "matched": 0,
       "name": "in.indeed.com",
-      "status": "Skipped after HTTP block",
+      "program": "",
+      "status": "HTTP 503",
       "url": "https://news.google.com/rss/search?q=site%3Ain.indeed.com+internship+%28electronics+OR+VLSI+OR+embedded+OR+electrical%29+%28Delhi+OR+Noida+OR+Gurugram%29+when%3A7d&hl=en-IN&gl=IN&ceid=IN%3Aen"
     },
     {
       "category": "MNC/Startup",
+      "city": "",
       "found": 0,
       "fresh": 0,
       "kind": "rss",
       "matched": 0,
       "name": "naukri.com",
-      "status": "Skipped after HTTP block",
+      "program": "",
+      "status": "HTTP 503",
       "url": "https://news.google.com/rss/search?q=site%3Anaukri.com+internship+%28electronics+OR+VLSI+OR+embedded+OR+electrical%29+%28Delhi+OR+Noida+OR+Gurugram%29+when%3A7d&hl=en-IN&gl=IN&ceid=IN%3Aen"
     },
     {
       "category": "MNC/Startup",
+      "city": "",
       "found": 0,
       "fresh": 0,
       "kind": "rss",
       "matched": 0,
       "name": "linkedin.com/jobs",
-      "status": "Skipped after HTTP block",
+      "program": "",
+      "status": "HTTP 503",
       "url": "https://news.google.com/rss/search?q=site%3Alinkedin.com%2Fjobs+internship+%28electronics+OR+VLSI+OR+embedded+OR+electrical%29+%28Delhi+OR+Noida+OR+Gurugram%29+when%3A7d&hl=en-IN&gl=IN&ceid=IN%3Aen"
     },
     {
       "category": "MNC/Startup",
+      "city": "",
       "found": 0,
       "fresh": 0,
       "kind": "rss",
       "matched": 0,
       "name": "myworkdayjobs.com",
-      "status": "Skipped after HTTP block",
+      "program": "",
+      "status": "HTTP 503",
       "url": "https://news.google.com/rss/search?q=site%3Amyworkdayjobs.com+internship+%28electronics+OR+VLSI+OR+embedded+OR+electrical%29+%28Delhi+OR+Noida+OR+Gurugram%29+when%3A7d&hl=en-IN&gl=IN&ceid=IN%3Aen"
     },
     {
       "category": "MNC/Startup",
+      "city": "",
       "found": 0,
       "fresh": 0,
       "kind": "rss",
       "matched": 0,
       "name": "jobs.lever.co",
-      "status": "Skipped after HTTP block",
+      "program": "",
+      "status": "HTTP 503",
       "url": "https://news.google.com/rss/search?q=site%3Ajobs.lever.co+internship+%28electronics+OR+VLSI+OR+embedded+OR+electrical%29+%28Delhi+OR+Noida+OR+Gurugram%29+when%3A7d&hl=en-IN&gl=IN&ceid=IN%3Aen"
     },
     {
       "category": "MNC/Startup",
+      "city": "",
       "found": 0,
       "fresh": 0,
       "kind": "rss",
       "matched": 0,
       "name": "job-boards.greenhouse.io",
-      "status": "Skipped after HTTP block",
+      "program": "",
+      "status": "HTTP 503",
       "url": "https://news.google.com/rss/search?q=site%3Ajob-boards.greenhouse.io+internship+%28electronics+OR+VLSI+OR+embedded+OR+electrical%29+%28Delhi+OR+Noida+OR+Gurugram%29+when%3A7d&hl=en-IN&gl=IN&ceid=IN%3Aen"
     },
     {
       "category": "MNC/Startup",
+      "city": "",
       "found": 0,
       "fresh": 0,
       "kind": "rss",
       "matched": 0,
       "name": "jobs.smartrecruiters.com",
-      "status": "Skipped after HTTP block",
+      "program": "",
+      "status": "HTTP 503",
       "url": "https://news.google.com/rss/search?q=site%3Ajobs.smartrecruiters.com+internship+%28electronics+OR+VLSI+OR+embedded+OR+electrical%29+%28Delhi+OR+Noida+OR+Gurugram%29+when%3A7d&hl=en-IN&gl=IN&ceid=IN%3Aen"
     },
     {
       "category": "MNC/Startup",
+      "city": "",
       "found": 0,
       "fresh": 0,
       "kind": "rss",
       "matched": 0,
       "name": "gov.in",
-      "status": "Skipped after HTTP block",
+      "program": "",
+      "status": "HTTP 503",
       "url": "https://news.google.com/rss/search?q=site%3Agov.in+internship+%28electronics+OR+VLSI+OR+embedded+OR+electrical%29+%28Delhi+OR+Noida+OR+Gurugram%29+when%3A7d&hl=en-IN&gl=IN&ceid=IN%3Aen"
     },
     {
       "category": "MNC/Startup",
+      "city": "",
       "found": 0,
       "fresh": 0,
       "kind": "rss",
       "matched": 0,
       "name": "nic.in",
-      "status": "Skipped after HTTP block",
+      "program": "",
+      "status": "HTTP 503",
       "url": "https://news.google.com/rss/search?q=site%3Anic.in+internship+%28electronics+OR+VLSI+OR+embedded+OR+electrical%29+%28Delhi+OR+Noida+OR+Gurugram%29+when%3A7d&hl=en-IN&gl=IN&ceid=IN%3Aen"
     },
     {
       "category": "MNC/Startup",
+      "city": "",
       "found": 0,
       "fresh": 0,
       "kind": "rss",
       "matched": 0,
       "name": "isro.gov.in",
-      "status": "Skipped after HTTP block",
+      "program": "",
+      "status": "HTTP 503",
       "url": "https://news.google.com/rss/search?q=site%3Aisro.gov.in+internship+%28electronics+OR+VLSI+OR+embedded+OR+electrical%29+%28Delhi+OR+Noida+OR+Gurugram%29+when%3A7d&hl=en-IN&gl=IN&ceid=IN%3Aen"
     },
     {
       "category": "MNC/Startup",
+      "city": "",
       "found": 0,
       "fresh": 0,
       "kind": "rss",
       "matched": 0,
       "name": "cdac.in",
-      "status": "Skipped after HTTP block",
+      "program": "",
+      "status": "HTTP 503",
       "url": "https://news.google.com/rss/search?q=site%3Acdac.in+internship+%28electronics+OR+VLSI+OR+embedded+OR+electrical%29+%28Delhi+OR+Noida+OR+Gurugram%29+when%3A7d&hl=en-IN&gl=IN&ceid=IN%3Aen"
     },
     {
       "category": "DRDO",
+      "city": "",
       "found": 0,
       "fresh": 0,
       "kind": "rss",
       "matched": 0,
       "name": "DRDO",
-      "status": "Skipped after HTTP block",
+      "program": "",
+      "status": "HTTP 503",
       "url": "https://news.google.com/rss/search?q=site%3Adrdo.gov.in+%28internship+OR+training%29+%28SSPL+OR+Delhi+OR+INMAS+OR+SAG%29+when%3A7d&hl=en-IN&gl=IN&ceid=IN%3Aen"
     },
     {
       "category": "DRDO",
+      "city": "",
       "found": 0,
       "fresh": 0,
       "kind": "rss",
       "matched": 0,
       "name": "DRDO",
-      "status": "Skipped after HTTP block",
+      "program": "",
+      "status": "HTTP 503",
       "url": "https://news.google.com/rss/search?q=site%3Arac.gov.in+%28internship+OR+training%29+%28SSPL+OR+Delhi+OR+INMAS+OR+SAG%29+when%3A7d&hl=en-IN&gl=IN&ceid=IN%3Aen"
     },
     {
       "category": "PSU",
+      "city": "",
       "found": 0,
       "fresh": 0,
       "kind": "rss",
       "matched": 0,
       "name": "PSU",
-      "status": "Skipped after HTTP block",
+      "program": "",
+      "status": "HTTP 503",
       "url": "https://news.google.com/rss/search?q=%22HAL%22+%28internship+OR+%22summer+training%22%29+engineering+when%3A7d&hl=en-IN&gl=IN&ceid=IN%3Aen"
     },
     {
       "category": "PSU",
+      "city": "",
       "found": 0,
       "fresh": 0,
       "kind": "rss",
       "matched": 0,
       "name": "PSU",
-      "status": "Skipped after HTTP block",
+      "program": "",
+      "status": "HTTP 503",
       "url": "https://news.google.com/rss/search?q=%22NHPC%22+%28internship+OR+%22summer+training%22%29+engineering+when%3A7d&hl=en-IN&gl=IN&ceid=IN%3Aen"
     },
     {
       "category": "PSU",
+      "city": "",
       "found": 0,
       "fresh": 0,
       "kind": "rss",
       "matched": 0,
       "name": "PSU",
-      "status": "Skipped after HTTP block",
+      "program": "",
+      "status": "HTTP 429",
       "url": "https://news.google.com/rss/search?q=%22SJVN%22+%28internship+OR+%22summer+training%22%29+engineering+when%3A7d&hl=en-IN&gl=IN&ceid=IN%3Aen"
     },
     {
@@ -5945,5 +6010,5 @@
       "url": "https://jobicy.com/?feed=job_feed&job_categories=engineering"
     }
   ],
-  "updated_at": "2026-12-31T20:53:29+00:00"
+  "updated_at": "2027-01-01T02:41:09+00:00"
 }
